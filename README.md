@@ -2,6 +2,8 @@
 
 [Academic profile](https://jdpelaez.github.io/) · [Academic CV](https://jdpelaez.github.io/academic-cv.html) · [Conference archive](https://jdpelaez.github.io/talks.html) · [ORCID](https://orcid.org/0000-0002-6372-4159)
 
+[Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://jdpelaez.github.io/malware2cti/es.html)
+
 ## Malware2CTI
 
 [Launch Malware2CTI](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html)
