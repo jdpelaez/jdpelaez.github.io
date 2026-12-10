@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+<title>Juan Delfín Peláez Álvarez — research and software</title>
+<subtitle>Selected academic outputs and research software updates</subtitle>
+<id>https://jdpelaez.github.io/research.atom</id>
+<link rel="self" href="https://jdpelaez.github.io/research.atom"/>
+<link rel="alternate" href="https://jdpelaez.github.io/"/>
+<updated>2026-12-10T18:00:00Z</updated>
+<author><name>Juan Delfín Peláez Álvarez</name><uri>https://orcid.org/0000-0002-6372-4159</uri></author>
+<entry><title>Malware2CTI v2.0.4 — research software</title><id>https://jdpelaez.github.io/malware2cti/about.html#v2.0.4</id><link href="https://jdpelaez.github.io/malware2cti/about.html"/><updated>2026-12-10T18:00:00Z</updated><summary>Research software documentation, citation information, and a fixed source archive. Independent live validation is not part of this release.</summary><category term="research software"/></entry>
+<entry><title>Malware2CTI research guide</title><id>https://jdpelaez.github.io/malware2cti/research-guide.html</id><link href="https://jdpelaez.github.io/malware2cti/research-guide.html"/><updated>2026-12-10T18:00:00Z</updated><summary>Practical guidance for reviewing evidence provenance, source limitations, and reproducibility.</summary><category term="documentation"/></entry>
+<entry><title>Selected academic publications and technical reports</title><id>https://jdpelaez.github.io/#publications</id><link href="https://jdpelaez.github.io/#publications"/><updated>2026-12-10T18:00:00Z</updated><summary>Bibliographic references to a book chapter, technical report and selected professional articles.</summary><category term="bibliography"/></entry>
+</feed>

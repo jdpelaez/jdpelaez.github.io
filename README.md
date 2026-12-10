@@ -19,6 +19,10 @@ Personal research software for multi-source malware intelligence discovery by fa
 
 The software license is scoped to the Malware2CTI project. This repository also hosts personal academic web content.
 
+## Citation and updates
+
+[Selected publications (BibTeX)](publications.bib) · [Research updates (Atom)](https://jdpelaez.github.io/research.atom)
+
 ## Site
 
 Public GitHub Pages site. [Sitemap](https://jdpelaez.github.io/sitemap.xml).
