@@ -1,0 +1,35 @@
+{
+  "title": "Malware2CTI: Malware Analysis and Cyber Threat Intelligence Search",
+  "upload_type": "software",
+  "publication_date": "2026-12-10",
+  "version": "2.0.4",
+  "creators": [
+    {
+      "name": "Peláez Álvarez, Juan Delfín",
+      "orcid": "0000-0002-6372-4159"
+    }
+  ],
+  "description": "Browser-based research software for searching malware families and exact file digests, reviewing reported metadata, documenting provenance and exporting structured evidence. The source documentation reports 268 model assertions passed; live provider availability and scientific accuracy have not been independently validated. External provider access is subject to applicable terms. The archived software files correspond to source commit 564af191cfdc8fd77ddbe7f27858271b92f51471.",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "malware analysis",
+    "cyber threat intelligence",
+    "digital forensics",
+    "research software",
+    "cybersecurity",
+    "provenance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jdpelaez/jdpelaez.github.io/tree/564af191cfdc8fd77ddbe7f27858271b92f51471/malware2cti",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://jdpelaez.github.io/malware2cti/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

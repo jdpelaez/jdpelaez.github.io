@@ -1,0 +1,273 @@
+{
+  "source_repository": "https://github.com/jdpelaez/jdpelaez.github.io",
+  "source_commit": "564af191cfdc8fd77ddbe7f27858271b92f51471",
+  "source_path": "malware2cti",
+  "version": "2.0.4",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 612,
+      "git_blob_sha1": "b50997aafeac2f4dd209c36034301d9fbda40d86"
+    },
+    {
+      "path": "CITATION.bib",
+      "bytes": 285,
+      "git_blob_sha1": "59f51b251d789567aa2f982dd6cdf04ea36015ad"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 663,
+      "git_blob_sha1": "a651f9c07a7265cbe59a1793e71babc749c2c263"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 693,
+      "git_blob_sha1": "bbb9c234630f4149b0c40d858f2a7a67870effef"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1086,
+      "git_blob_sha1": "35dae3dbee46bf6a13ba19f6b69c67aabb9431dc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2881,
+      "git_blob_sha1": "76de5b1675e9e435c0c9b5413a604c2fba33e399"
+    },
+    {
+      "path": "RELEASE-1.0.1.md",
+      "bytes": 749,
+      "git_blob_sha1": "0924e2b1552682646e9b8dfa269d58f747bada3a"
+    },
+    {
+      "path": "RELEASE-1.0.10.md",
+      "bytes": 748,
+      "git_blob_sha1": "d6844bf4923be243ce3097309b16322acd7001f7"
+    },
+    {
+      "path": "RELEASE-1.0.2.md",
+      "bytes": 1079,
+      "git_blob_sha1": "c66857101349216aeb3587d8f433cbbf2f3955b1"
+    },
+    {
+      "path": "RELEASE-1.0.3.md",
+      "bytes": 525,
+      "git_blob_sha1": "1d20c5ca9c22d6a94b255beb14972b7441cea5be"
+    },
+    {
+      "path": "RELEASE-1.0.4.md",
+      "bytes": 916,
+      "git_blob_sha1": "d7b326432f3a0c4202977a9903e31be725974d35"
+    },
+    {
+      "path": "RELEASE-1.0.5.md",
+      "bytes": 609,
+      "git_blob_sha1": "ef7ef718c9724cb3674e51d4d045b55fbe47cdb8"
+    },
+    {
+      "path": "RELEASE-1.0.6.md",
+      "bytes": 581,
+      "git_blob_sha1": "5371a47ee1f9e897028e565c7258569f4c1b8b1e"
+    },
+    {
+      "path": "RELEASE-1.0.7.md",
+      "bytes": 732,
+      "git_blob_sha1": "5bcda7e2f867fb5166802fb5fa3598776a937c3b"
+    },
+    {
+      "path": "RELEASE-1.0.8.md",
+      "bytes": 888,
+      "git_blob_sha1": "4eb2d9f1a9ae6891ec1e765708b05a4aeb38c3a5"
+    },
+    {
+      "path": "RELEASE-RC1.md",
+      "bytes": 1187,
+      "git_blob_sha1": "3045305a9b4065be077de22c424e4b745e3d8b06"
+    },
+    {
+      "path": "about.html",
+      "bytes": 6377,
+      "git_blob_sha1": "02d94229e764cdc4b0d61a91f98e8ab99be7ca4e"
+    },
+    {
+      "path": "assets/favicon.svg",
+      "bytes": 593,
+      "git_blob_sha1": "da1faced184938a403ae98172f7a317852699978"
+    },
+    {
+      "path": "assets/logo.svg",
+      "bytes": 551,
+      "git_blob_sha1": "673cf00eb0dcc6a2e22e1adf68f4dd57a2c0f04b"
+    },
+    {
+      "path": "backend/README.md",
+      "bytes": 5110,
+      "git_blob_sha1": "90cb7c76939bec409d75432dd2f6711605c7ed97"
+    },
+    {
+      "path": "backend/worker.mjs",
+      "bytes": 19287,
+      "git_blob_sha1": "b397f5be64b9e354177376a5abb1612939717008"
+    },
+    {
+      "path": "backend/wrangler.toml",
+      "bytes": 221,
+      "git_blob_sha1": "aee6855b6960fadc55e5e77bad27ed2a7865bed7"
+    },
+    {
+      "path": "build.mjs",
+      "bytes": 157,
+      "git_blob_sha1": "198202ff60ca220a1cffd6f38248e9cd8510953e"
+    },
+    {
+      "path": "index.html",
+      "bytes": 82335,
+      "git_blob_sha1": "71c9a14b731f53a52e2431618ad31a01f7805c94"
+    },
+    {
+      "path": "legacy/index.html",
+      "bytes": 72091,
+      "git_blob_sha1": "62cc2f8834c905e55d64d8b4e36fd30979493d87"
+    },
+    {
+      "path": "legacy/workspace.html",
+      "bytes": 17520,
+      "git_blob_sha1": "dc5b43cda174116959fc36cecb2d490d1f4e86f0"
+    },
+    {
+      "path": "preview/README.md",
+      "bytes": 4701,
+      "git_blob_sha1": "285928de4a126e6f802be53dd507fb375f73f58d"
+    },
+    {
+      "path": "preview/index.html",
+      "bytes": 83979,
+      "git_blob_sha1": "d1ed1c0f8c9badd6e95f9d927217f93e3cd3ac6a"
+    },
+    {
+      "path": "src/adapters.js",
+      "bytes": 10502,
+      "git_blob_sha1": "707649ce9810c23eb413a4278b9a72e74ba449db"
+    },
+    {
+      "path": "src/catalog.js",
+      "bytes": 24037,
+      "git_blob_sha1": "332fc2ad02e8240a5484aa5c812462e40e7ec80c"
+    },
+    {
+      "path": "src/model.js",
+      "bytes": 13332,
+      "git_blob_sha1": "c086f9f5c75148237bd2a342ff9460115209c2af"
+    },
+    {
+      "path": "src/template.html",
+      "bytes": 12624,
+      "git_blob_sha1": "9c783e12d83902b9b3ea3d132c4075f3d7657168"
+    },
+    {
+      "path": "src/ui.js",
+      "bytes": 23482,
+      "git_blob_sha1": "302704ebe7fee6edf1587ceb6cd9803054bc2364"
+    },
+    {
+      "path": "test-bazaar.mjs",
+      "bytes": 1530,
+      "git_blob_sha1": "25081d59a46a2e0b82a5ebac2a083acc31d3b409"
+    },
+    {
+      "path": "v1/index.html",
+      "bytes": 83979,
+      "git_blob_sha1": "d1ed1c0f8c9badd6e95f9d927217f93e3cd3ac6a"
+    },
+    {
+      "path": "v2/AUDIT-2026-12-10.md",
+      "bytes": 1580,
+      "git_blob_sha1": "31fc4985283e258bfe6e0d785ab50f8138669dd9"
+    },
+    {
+      "path": "v2/README.md",
+      "bytes": 396,
+      "git_blob_sha1": "913cdb095eb52318d527acd40f0d36b1daebaa99"
+    },
+    {
+      "path": "v2/RELEASE-2.0.0.md",
+      "bytes": 1650,
+      "git_blob_sha1": "dfd074f238eb00e9784929ce44d1f446d10d2914"
+    },
+    {
+      "path": "v2/RELEASE-2.0.1.md",
+      "bytes": 615,
+      "git_blob_sha1": "50ca141cf1891536c1be1ca9ecfc493e067a6e13"
+    },
+    {
+      "path": "v2/RELEASE-2.0.2.md",
+      "bytes": 483,
+      "git_blob_sha1": "831380c25344ca31d97c3dd88c4dae7696a2b6bf"
+    },
+    {
+      "path": "v2/RELEASE-2.0.3.md",
+      "bytes": 432,
+      "git_blob_sha1": "d81b3c17229bfcb534262ad2a77747283728a4b9"
+    },
+    {
+      "path": "v2/build.mjs",
+      "bytes": 359,
+      "git_blob_sha1": "bdea6a38570e3b6cf552249d36761aef9e5e0b2e"
+    },
+    {
+      "path": "v2/index.html",
+      "bytes": 82335,
+      "git_blob_sha1": "71c9a14b731f53a52e2431618ad31a01f7805c94"
+    },
+    {
+      "path": "v2/src/adapters.js",
+      "bytes": 11978,
+      "git_blob_sha1": "3333c98dae8eaed8c67b540c6957079bef5626e6"
+    },
+    {
+      "path": "v2/src/app.js",
+      "bytes": 4999,
+      "git_blob_sha1": "b1304e3079f7edd0fd07eac0427c7409b7097955"
+    },
+    {
+      "path": "v2/src/catalog.js",
+      "bytes": 24037,
+      "git_blob_sha1": "332fc2ad02e8240a5484aa5c812462e40e7ec80c"
+    },
+    {
+      "path": "v2/src/engine.js",
+      "bytes": 11473,
+      "git_blob_sha1": "225e9aeb0739397e6c5f21f52e42f8dd0d27ded3"
+    },
+    {
+      "path": "v2/src/model.js",
+      "bytes": 9693,
+      "git_blob_sha1": "d1f1d0c45e5bd8da7cd7240324a7f069ba9219c6"
+    },
+    {
+      "path": "v2/src/template.html",
+      "bytes": 10490,
+      "git_blob_sha1": "378d184f1b36a50a35e6cfd9a6d02170030142d6"
+    },
+    {
+      "path": "v2/src/view.js",
+      "bytes": 9658,
+      "git_blob_sha1": "6f19681da9c4ea1396b61a9087b004ea8b61966e"
+    },
+    {
+      "path": "v2/test.mjs",
+      "bytes": 3556,
+      "git_blob_sha1": "22a06c0eab6a4f5651f0c234d1c4cd0cb0928fe7"
+    },
+    {
+      "path": "vt_report.py",
+      "bytes": 3472,
+      "git_blob_sha1": "8ed0cd517a4e5df6ea937a21dff1c61ef40babe4"
+    },
+    {
+      "path": "workspace.html",
+      "bytes": 17475,
+      "git_blob_sha1": "1c062c9dde58c27885398fc7592f4b2a77acd535"
+    }
+  ]
+}
