@@ -4,7 +4,7 @@
 
 ## Malware2CTI
 
-[Launch Malware2CTI](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html)
+[Launch Malware2CTI](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html)
 
 Personal research software for multi-source malware intelligence discovery by family or exact file hash, supporting cybersecurity research, digital forensics and evidence review.
 
