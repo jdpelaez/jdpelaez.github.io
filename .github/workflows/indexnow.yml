@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'es.html'
+      - 'malware2cti/es.html'
       - 'academic-cv.html'
       - 'talks.html'
       - 'malware2cti/index.html'
@@ -29,7 +31,7 @@ jobs:
           set -euo pipefail
           for i in $(seq 1 24); do
             actual=$(curl -fsS --max-time 10 'https://jdpelaez.github.io/564af191cfdc8fd77ddbe7f27858271b9.txt' || true)
-            if [ "$actual" = '564af191cfdc8fd77ddbe7f27858271b9' ] && curl -fsS --max-time 10 'https://jdpelaez.github.io/sitemap.xml' | grep -q 'malware2cti/research-guide.html'; then
+            if [ "$actual" = '564af191cfdc8fd77ddbe7f27858271b9' ] && curl -fsS --max-time 10 'https://jdpelaez.github.io/sitemap.xml' | grep -q 'malware2cti/es.html'; then
               echo 'Public key and sitemap available.'
               exit 0
             fi
@@ -37,11 +39,11 @@ jobs:
           done
           echo 'Public key or sitemap not yet available; retry after Pages deployment.'
           exit 1
-      - name: Submit six canonical URLs
+      - name: Submit eight canonical URLs
         shell: bash
         run: |
           set -euo pipefail
-          code=$(curl -sS --max-time 30 -o response.txt -w '%{http_code}' -X POST 'https://api.indexnow.org/indexnow' -H 'Content-Type: application/json; charset=utf-8' --data '{"host":"jdpelaez.github.io","key":"564af191cfdc8fd77ddbe7f27858271b9","keyLocation":"https://jdpelaez.github.io/564af191cfdc8fd77ddbe7f27858271b9.txt","urlList":["https://jdpelaez.github.io/","https://jdpelaez.github.io/academic-cv.html","https://jdpelaez.github.io/talks.html","https://jdpelaez.github.io/malware2cti/","https://jdpelaez.github.io/malware2cti/about.html","https://jdpelaez.github.io/malware2cti/research-guide.html"]}')
+          code=$(curl -sS --max-time 30 -o response.txt -w '%{http_code}' -X POST 'https://api.indexnow.org/indexnow' -H 'Content-Type: application/json; charset=utf-8' --data '{"host":"jdpelaez.github.io","key":"564af191cfdc8fd77ddbe7f27858271b9","keyLocation":"https://jdpelaez.github.io/564af191cfdc8fd77ddbe7f27858271b9.txt","urlList":["https://jdpelaez.github.io/","https://jdpelaez.github.io/academic-cv.html","https://jdpelaez.github.io/talks.html","https://jdpelaez.github.io/malware2cti/","https://jdpelaez.github.io/malware2cti/about.html","https://jdpelaez.github.io/malware2cti/research-guide.html","https://jdpelaez.github.io/es.html","https://jdpelaez.github.io/malware2cti/es.html"]}')
           echo "IndexNow HTTP status: $code"
           cat response.txt
           case "$code" in 200|202) echo 'URLs received; indexing is not guaranteed.' ;; *) exit 1 ;; esac
