@@ -1034,6 +1034,71 @@
     "selected": false
   },
   {
+    "date": "2021-11-08/2021-11-13",
+    "year": "2021",
+    "event": "VII Congreso HoneyCON 2021",
+    "session": "Ponencia en HoneyCON 2021 (título concreto sin verificar)",
+    "city": "Guadalajara",
+    "country": "Spain",
+    "organizer": "HoneySEC y UNED Guadalajara",
+    "type": "Speaker",
+    "role": "Ponencia consignada en el CV profesional de septiembre de 2022",
+    "topic": "Cybersecurity education",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [
+      [
+        "Crónica del organizador",
+        "https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html"
+      ]
+    ],
+    "summary": "El CV profesional de septiembre de 2022 recoge una ponencia en HoneyCON 2021, aunque sitúa el congreso en octubre. La crónica publicada por HoneySEC confirma que la séptima edición tuvo lugar del 8 al 13 de noviembre de 2021 y que INCIBE realizó una presentación sobre Academia Hacker. No identifica nominalmente a Juan D. Peláez como ponente de esa sesión: quedan pendientes de confirmar el día y título exactos de su intervención.",
+    "selected": false
+  },
+  {
+    "date": "2021-07-07/2021-07-22",
+    "year": "2021",
+    "event": "CyberOps Associate — curso de extensión universitaria ULE 2021",
+    "session": "Curso preparatorio para Cisco Certified CyberOps Associate",
+    "city": "León / online",
+    "country": "Spain",
+    "organizer": "Universidad de León",
+    "type": "Guest lecturer",
+    "role": "Profesor del curso de extensión universitaria (ULE)",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme",
+    "people": "Ángel Manuel Guerrero Higueras; Pedro Juan Roig Roig; Alejandro Díez Rodríguez",
+    "sources": [
+      [
+        "Ficha oficial de extensión universitaria",
+        "https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2200"
+      ],
+      [
+        "Folleto original ULE",
+        "https://actividadesextensionuniversitaria.unileon.es/files/Cyber_Ops.pdf"
+      ]
+    ],
+    "summary": "La ficha institucional de la ULE identifica expresamente a Juan Delfín Peláez Álvarez como miembro del profesorado del curso desarrollado del 7 al 22 de julio de 2021. La duración global de la actividad fue de 72 horas, sin desglose público de horas individuales de cada docente.",
+    "selected": false
+  },
+  {
+    "date": "2021-03",
+    "year": "2021",
+    "event": "Colegio Sagrada Familia El Pilar — charla online 2021",
+    "session": "Orientación sobre empleo y salidas profesionales en ciberseguridad",
+    "city": "Valladolid / online",
+    "country": "Spain",
+    "organizer": "Colegio Sagrada Familia El Pilar (Valladolid)",
+    "type": "Speaker",
+    "role": "Charla online consignada en el CV profesional de septiembre de 2022",
+    "topic": "Awareness and skills",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV de septiembre de 2022 registra literalmente «Charla - Empleo en CS marzo 2021 Colegio El Pilar Valladolid Online». No se ha localizado un programa institucional público que confirme el día exacto; se incluye como mérito declarado en un CV histórico, no como participación verificada independientemente.",
+    "selected": false
+  },
+  {
     "date": "2020-11/2020-12",
     "year": "2020",
     "event": "Entrevista APIEM — Luces y Ondas",
