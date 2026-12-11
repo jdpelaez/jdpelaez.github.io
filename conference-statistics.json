@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-11",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.",
-  "contributions": 91,
-  "distinct_event_series_and_editions": 84,
+  "contributions": 93,
+  "distinct_event_series_and_editions": 86,
   "selected": 10,
   "by_year": {
     "2008": 1,
@@ -11,19 +11,19 @@
     "2016": 4,
     "2017": 7,
     "2018": 6,
-    "2019": 5,
+    "2019": 6,
     "2020": 7,
     "2021": 4,
     "2022": 8,
     "2023": 12,
     "2024": 18,
     "2025": 6,
-    "2026": 9
+    "2026": 10
   },
   "by_evidence": {
     "Announced programme in contemporary press": 1,
     "Archived organiser speaker biography": 1,
-    "Documented participation": 39,
+    "Documented participation": 41,
     "Historical CV (self-reported)": 8,
     "Institutional certificate (personal archive)": 2,
     "Original dated presentation (personal archive)": 1,
@@ -41,24 +41,24 @@
     "Media interview": 4,
     "Moderator": 2,
     "Opening speaker": 5,
-    "Panellist": 19,
-    "Speaker": 40,
+    "Panellist": 20,
+    "Speaker": 41,
     "Workshop instructor": 6
   },
   "by_country": {
     "Hungary": 1,
-    "Spain": 90
+    "Spain": 92
   },
   "by_topic": {
     "Artificial intelligence": 2,
-    "Awareness and skills": 18,
+    "Awareness and skills": 19,
     "Critical infrastructure": 1,
     "Cyber risk": 10,
     "Cybersecurity education": 25,
     "Digital forensics and threat analysis": 2,
     "Digital operational resilience": 4,
     "Financial cybersecurity": 12,
-    "Fraud prevention": 3,
+    "Fraud prevention": 4,
     "Identity and access management": 1,
     "Incident response": 4,
     "Industrial cybersecurity": 4,
