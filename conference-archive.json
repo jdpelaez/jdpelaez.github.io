@@ -940,6 +940,28 @@
     "selected": false
   },
   {
+    "date": "2023-06",
+    "year": "2023",
+    "event": "Proactivanet Day 2023",
+    "session": "Cybersecurity (topic)",
+    "city": "Gijón",
+    "country": "Spain",
+    "organizer": "Proactivanet",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "A public post by Proactivanet shared by the speaker describes his live intervention on cybersecurity during the event at Spaces in Gijón. The exact date and title have not been independently recovered.",
+    "sources": [
+      [
+        "Organiser post shared by the speaker",
+        "https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2023-05-25",
     "year": "2023",
     "event": "Revolution Banking 2023",
@@ -1161,6 +1183,28 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2022-07",
+    "year": "2022",
+    "event": "International Cybersecurity Summer BootCamp 2022",
+    "session": "Caza de amenazas: Análisis de familias ransomware con leaks en hidden sites de TOR",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "INCIBE / OAS",
+    "type": "Listed speaker",
+    "role": "Selected workshop proposal",
+    "topic": "Digital forensics and threat analysis",
+    "evidence": "Selected proposal and original presentation",
+    "people": "",
+    "summary": "Official FCS selection minutes identify the proposal 17_JDPA, scored 78.3/100 and ranked 19th in the selected list. The original signed presentation is retained privately, dated 12 July 2022 by file metadata. Exact delivery date and actual delivery remain unverified. Event dates: 5–15 July 2022.",
+    "sources": [
+      [
+        "Official evaluation minutes — proposal and ranking",
+        "https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc22/formularios/acta_csbc22_cfp_fcs_en.pdf#page=6"
+      ]
+    ],
     "selected": false
   },
   {
@@ -1646,6 +1690,23 @@
     "selected": true
   },
   {
+    "date": "2018-07-16",
+    "year": "2018",
+    "event": "International Cybersecurity Summer BootCamp 2018",
+    "session": "Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "INCIBE / OAS",
+    "type": "Workshop instructor",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme (personal archive)",
+    "people": "",
+    "summary": "The official detailed agenda retained in the personal archive assigns Juan Delfín Peláez to Group 14, Policy Makers, intensive level 1, on Monday 16 July 2018, 10:30–13:00. Separate session from T41 on 23 July. Public copy of the group 14 agenda not currently accessible.",
+    "sources": [],
+    "selected": false
+  },
+  {
     "date": "2018-06-01",
     "year": "2018",
     "event": "Cyberworking 2018",
@@ -2050,7 +2111,7 @@
     "year": "2015",
     "event": "CyberCamp 2015 — organización del evento",
     "session": "Colaboración en la organización de CyberCamp 2015",
-    "city": "León",
+    "city": "Madrid",
     "country": "Spain",
     "organizer": "INCIBE",
     "type": "Event organiser",
@@ -2058,8 +2119,13 @@
     "topic": "Cybersecurity education",
     "evidence": "Institutional certificate (personal archive)",
     "people": "",
-    "sources": [],
-    "summary": "Certificado emitido por INCIBE el 14 de diciembre de 2015, conservado en Drive, que acredita la participación de Juan Delfín Peláez Álvarez en la organización de CyberCamp 2015, celebrado el 27, 28 y 29 de noviembre, por 20 horas. El certificado no se publica por contener datos personales.",
+    "sources": [
+      [
+        "Contemporary report on CyberCamp locations",
+        "https://novaciencia.es/malaga-acogera-cybercamp-el-evento-de-ciberseguridad-del-incibe/"
+      ]
+    ],
+    "summary": "INCIBE certificate dated 14 December 2015 confirms 20 hours of attendance and event organisation on 27–29 November 2015. The event took place in Madrid; the certificate was issued in León. The certificate is retained privately and does not establish a speaking role.",
     "selected": false
   },
   {
