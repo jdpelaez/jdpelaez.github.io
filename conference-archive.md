@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-96 entries. Updated 11 December 2026.
+97 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -238,13 +238,15 @@ Session participants: Alberto J. Tapia Hermida
 
 [Official programme](https://ciadig.strategipp.es/wp-content/uploads/2024/04/Agenda_EncuentroAcademicos-2-1.pdf#page=2) · [Panellist’s account](https://ajtapia.com/2024/04/ciberseguridad-juridico-financiera-i-encuentro-de-academicos-sobre-ciberseguridad-y-derecho-organizado-por-el-incibe-en-leon-los-dias-4-y-5-de-abril-de-2024/)
 
-## 2024-03 · Cybersecurity: Bank, Insurance & Finance Summit 2024
+## 2024-03-12 · Cybersecurity: Bank, Insurance & Finance Summit 2024
 
 National cybersecurity coordination (topic)
 
 Madrid · Spain · MICE Global Solutions · Panellist · INCIBE · Financial cybersecurity · Documented participation
 
-[Source](https://ciberseguridad.euskadi.eus/impulso-empresas/presencia-congresos/cybersecurity-bank-insurance-finance-summit-2024/webcyb00-contevento/es/)
+The event listing identifies 12 March 2024 at El Beatriz Madrid. Cyberzaintza's account confirms the panel with Javier Diéguez and Javier Candau, moderated by Víctor Casado Saavedra.
+
+[Source](https://ciberseguridad.euskadi.eus/impulso-empresas/presencia-congresos/cybersecurity-bank-insurance-finance-summit-2024/webcyb00-contevento/es/) · [Event date and speaker listing](https://app.qwoted.com/opportunities/event-cybersecurity-bank-insurance-finance-summit-2024)
 
 ## 2024-02 · SHIFT, Commvault
 
@@ -917,3 +919,13 @@ Gijón · Spain · Proactivanet · Speaker · INCIBE · Cybersecurity education 
 An organiser post shared by the speaker describes his live intervention on cybersecurity at Spaces in Gijón. The LinkedIn activity ID encodes 28 June 2023 as the publication date; the live-event wording supports this as the likely event date. Exact title and date from an independent programme are not confirmed.
 
 [Organiser post shared by the speaker](https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV)
+
+## 2024-01-30 · I Cyber Resilience Forum
+
+Cyber resilience, business continuity, cyber crisis management, DORA and NIS2 (event themes)
+
+Madrid · Spain · ISMS Forum · Listed speaker · Responsable del Sector Estratégico Financiero y TIC, INCIBE · Digital operational resilience · Published programme
+
+The organiser's retrospective event page lists Juan Delfín among the speakers and includes his professional biography and photograph. The forum was held on 30 January 2024 at Espacio Bertelsmann, Madrid. Individual session title and actual delivery have not been independently recovered.
+
+[Official ISMS Forum event and speaker profile](https://master.ismsforum.es/evento/i-cyber-resilience-forum/)
