@@ -1,8 +1,8 @@
 # Conference archive
 
-Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
+Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-102 entries. Updated 11 December 2026.
+101 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -70,15 +70,6 @@ Session participants: Jorge Juan Pérez Rodríguez (Guardia Civil)
 
 [Organizer report](https://asociacioncci.es/jornada-presentacion-cibercomandancia-de-la-guardia-civil/) · [Organizer’s public post](https://es.linkedin.com/posts/centro-de-cooperaci%C3%B3n-interbancaria_ciberseguridad-cibercomandancia-prevenciondelfraude-activity-7442467762960158720-UOZQ)
 
-## 2026-03-16/2026-03-20 · Erasmus+ teaching at Ludovika University of Public Service
-
-Cybersecurity Strategy and Digital Transformation
-
-Budapest · Hungary · Ludovika University of Public Service and University of León · Guest lecturer · Profesor asociado, Universidad de León · Cybersecurity education · Speaker’s public account
-
-During my Erasmus+ teaching visit to Budapest, I worked with students on the relationship between digital transformation and cybersecurity strategy. We used differences in internet exposure between Spain and Hungary to discuss what a public observation can tell an analyst and where its limits lie. Tamás Szádeczky hosted the visit at Ludovika. The dates shown cover the certified mobility period. The session for the International Master in Cybersecurity took place on 17 March.
-
-[Public teaching-mobility account](https://www.linkedin.com/posts/juan-pelaez-alvarez_erasmus-budapest-vulnerabilities-activity-7440814680748605441-tq1H)
 
 ## 2026-02-25 · C1B3R5E6UR0S 2026
 
