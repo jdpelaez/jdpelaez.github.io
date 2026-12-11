@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-97 entries. Updated 11 December 2026.
+103 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -929,3 +929,63 @@ Madrid · Spain · ISMS Forum · Listed speaker · Responsable del Sector Estrat
 The organiser's retrospective event page lists Juan Delfín among the speakers and includes his professional biography and photograph. The forum was held on 30 January 2024 at Espacio Bertelsmann, Madrid. Individual session title and actual delivery have not been independently recovered.
 
 [Official ISMS Forum event and speaker profile](https://master.ismsforum.es/evento/i-cyber-resilience-forum/)
+
+## 2024-03-21 · Proyecto ATHENEA — jornada técnica inaugural
+
+Technical talk on cybersecurity for SMEs (topic)
+
+Pamplona · Spain · Confederación Empresarial Navarra / Guardia Civil / INCIBE / Fundación Hermes · Speaker · INCIBE · Awareness and skills · Documented participation
+
+The organiser's account of 21 March 2024 confirms a technical presentation by Juan Delfín from INCIBE at the CEN headquarters. Separate event from the April workshop.
+
+[Organiser report and photographs](https://www.cen.es/2024/03/21/la-confederacion-empresarial-navarra-guardia-civil-incibe-y-fundacion-hermes-se-unen-en-el-proyecto-athenea-para-fortalecer-la-ciberseguridad-de-las-pymes/)
+
+## 2024-10-14/2024-12-13 · CyberOps Associate — cuarta edición ULE
+
+Cisco Certified CyberOps Associate preparatory course
+
+León · Spain · Universidad de León · Guest lecturer · Certified lecturer · Cybersecurity education · Institutional certificate (personal archive)
+
+Certificate of participation as lecturer issued by ULE in May 2025. The course ran from 14 October to 13 December 2024, with 80 hours of total course duration; individual teaching hours are not inferred. Certificate retained privately.
+
+
+
+## 2024-10-14/2024-12-13 · CyberOps Associate para profesores — primera edición ULE
+
+Cisco Certified CyberOps Associate preparatory course for teachers
+
+León · Spain · Universidad de León · Guest lecturer · Certified lecturer · Cybersecurity education · Institutional certificate (personal archive)
+
+Separate first edition for teachers; certificate of participation as lecturer issued by ULE in May 2025. Course duration 80 hours; individual teaching hours are not inferred. Certificate retained privately.
+
+
+
+## 2024-11-11/2024-11-27 · Programa Interuniversitario de la Experiencia — 2024/25
+
+Ciberseguridad para seniors
+
+León · Spain · Universidad de León · Guest lecturer · University extension lecturer · Awareness and skills · Correspondence and teaching material (personal archive)
+
+Six teaching hours reported in correspondence with programme management in February 2025; workshop materials retained privately. Counted as one teaching series, not individual classes.
+
+
+
+## 2025-12-03/2026-01-26 · Programa Interuniversitario de la Experiencia — 2025/26
+
+Gestiona tus contraseñas de manera segura y protege tus cuentas de usuarios
+
+León · Spain · Universidad de León · Guest lecturer · University extension lecturer · Awareness and skills · Correspondence and teaching material (personal archive)
+
+Four scheduled sessions on 3 and 10 December 2025 and 19 and 26 January 2026; correspondence in January and December 2026 confirms teaching of the module. Counted as one teaching series, with year assigned to its start. Private correspondence and teaching materials are not published.
+
+
+
+## 2019-04-26 · UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad
+
+Descubre las oportunidades profesionales en Ciberseguridad
+
+Online · Spain · Universidad Internacional de La Rioja / COIE · Guest lecturer · Experto en Ciberseguridad, INCIBE · Awareness and skills · Documented participation
+
+UNIR's official video identifies Juan Delfín Peláez Álvarez as the guest speaker. The recorded session addresses professional profiles and employability. Date is the video publication date, not a separately verified live event date.
+
+[UNIR official video](https://www.youtube.com/watch?v=NIUTdPeB6JU)
