@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-75 entries. Updated 11 December 2026.
+76 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -600,12 +600,23 @@ El artículo de Navarra Capital del 1 de diciembre de 2017 atribuye a Juan Delf�
 
 ## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
 
-Cybersecurity for businesses in El Bierzo (topic)
+Situación actual de la ciberseguridad en las empresas españolas
 
-Ponferrada · Spain · BierzoPyme and INCIBE · Speaker · Experto en ciberseguridad de INCIBE · Awareness and skills · Documented participation
+Ponferrada · Spain · BierzoPyme e INCIBE · Speaker · Awareness and skills · Documented participation
 
-[Source](https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html)
+La prensa local del 29/06/2017 anunció una primera intervención de Juan D. Peláez sobre la situación de la ciberseguridad en las empresas españolas durante esta jornada organizada por BierzoPyme e INCIBE en Ponferrada. La misma noticia anticipa una segunda ponencia sobre cómo proteger los sistemas empresariales; se registran por separado conforme a la metodología del archivo.
 
+[Source](https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html) · [Programa de las dos ponencias anunciado en El Bierzo Digital](https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/)
+
+## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
+
+Qué puede hacer una empresa para proteger sus sistemas
+
+Ponferrada · Spain · BierzoPyme e INCIBE · Speaker · Awareness and skills · Announced programme in contemporary press
+
+El Bierzo Digital (29/06/2017) anunció expresamente una segunda ponencia de Juan D. Peláez en la misma Jornada de Ciberseguridad en el Bierzo, destinada a analizar qué puede hacer una empresa para proteger sus sistemas. La nota de prensa acredita la programación de esta charla, no incluye transcripción ni registro independiente de su impartición.
+
+[Programa de las dos ponencias anunciado en El Bierzo Digital](https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/)
 ## 2016-11 · Jornada SIGECO sobre resiliencia y cadena de suministro
 
 La resiliencia en la cadena de suministros e interdependencias
