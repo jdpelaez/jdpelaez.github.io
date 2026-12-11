@@ -1207,6 +1207,32 @@
     "selected": false
   },
   {
+    "date": "2023-05-25",
+    "year": "2023",
+    "event": "Revolution Banking 2023",
+    "session": "Entrevista Juan Delfin - Revolution Banking 2023",
+    "city": "Madrid",
+    "country": "Spain",
+    "organizer": "iKN Spain",
+    "type": "Media interview",
+    "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "Recorded interview at the ninth edition of Revolution Banking, held on 25 May 2023 at the Cívitas Metropolitano in Madrid. The video identifies the interviewee and his INCIBE role. Counted separately from the opening remarks, but within the same event.",
+    "sources": [
+      [
+        "Recorded interview",
+        "https://www.youtube.com/watch?v=HJ2FPtVGzpY"
+      ],
+      [
+        "Contemporary event report",
+        "https://www.merca2.es/2023/05/25/revolution-banking-bate-records-y-se-convierte-en-el-evento-de-banca-mas-grande-de-espana-1319350/"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2023-05-05/2023-05-07",
     "year": "2023",
     "event": "Hackén 2023",
