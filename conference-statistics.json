@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-11",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.",
-  "contributions": 96,
-  "distinct_event_series_and_editions": 88,
+  "contributions": 97,
+  "distinct_event_series_and_editions": 89,
   "selected": 10,
   "by_year": {
     "2008": 1,
@@ -16,7 +16,7 @@
     "2021": 4,
     "2022": 9,
     "2023": 13,
-    "2024": 18,
+    "2024": 19,
     "2025": 6,
     "2026": 10
   },
@@ -30,7 +30,7 @@
     "Original dated presentation + organiser recap": 1,
     "Original presentation and historical CV": 2,
     "Professional journal and historical CV": 1,
-    "Published programme": 30,
+    "Published programme": 31,
     "Speaker’s public account": 5,
     "Published programme (personal archive)": 1,
     "Selected proposal and original presentation": 1
@@ -39,7 +39,7 @@
     "Event organiser": 2,
     "Guest lecturer": 8,
     "Institutional opening": 4,
-    "Listed speaker": 2,
+    "Listed speaker": 3,
     "Media interview": 4,
     "Moderator": 2,
     "Opening speaker": 5,
@@ -49,7 +49,7 @@
   },
   "by_country": {
     "Hungary": 1,
-    "Spain": 95
+    "Spain": 96
   },
   "by_topic": {
     "Artificial intelligence": 2,
@@ -58,7 +58,7 @@
     "Cyber risk": 10,
     "Cybersecurity education": 27,
     "Digital forensics and threat analysis": 3,
-    "Digital operational resilience": 4,
+    "Digital operational resilience": 5,
     "Financial cybersecurity": 12,
     "Fraud prevention": 4,
     "Identity and access management": 1,
