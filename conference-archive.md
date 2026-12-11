@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-101 entries. Updated 11 December 2026.
+105 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -69,7 +69,6 @@ Spain · Centro de Cooperación Interbancaria (CCI) · Speaker · INCIBE · Fina
 Session participants: Jorge Juan Pérez Rodríguez (Guardia Civil)
 
 [Organizer report](https://asociacioncci.es/jornada-presentacion-cibercomandancia-de-la-guardia-civil/) · [Organizer’s public post](https://es.linkedin.com/posts/centro-de-cooperaci%C3%B3n-interbancaria_ciberseguridad-cibercomandancia-prevenciondelfraude-activity-7442467762960158720-UOZQ)
-
 
 ## 2026-02-25 · C1B3R5E6UR0S 2026
 
@@ -159,6 +158,16 @@ La publicación del ponente y la crónica de otro participante confirman su inte
 
 [Crónica del participante Luis Alfonso Rodríguez](https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO) · [Moderador del panel](https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY) · [Fecha — GMV](https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance)
 
+## 2025-02-06 · CIPFP Cheste — formación INCIBE
+
+CiberAmenazas de tipo RANSOMWARE
+
+Online (CIPFP Cheste, Valencia) · Spain · INCIBE / CIPFP Cheste · Listed speaker · INCIBE · Cybersecurity education · Scheduled invitation and original presentation (personal archive)
+
+INCIBE’s dated invitation scheduled the session on 6 February 2025, 09:45–11:15. The original signed presentation was prepared that morning. Actual delivery and public programme have not yet been independently confirmed. Private documents are not published.
+
+Evidence retained privately; no public link available.
+
 ## 2025-01-22 · Jornada de Ciberseguridad en el Sector Financiero
 
 DORA, fortaleciendo un marco sólido de resiliencia
@@ -166,6 +175,26 @@ DORA, fortaleciendo un marco sólido de resiliencia
 Madrid · Spain · Fundación Borredá and Red Seguridad · Opening speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Digital operational resilience · Documented participation
 
 [Source](https://www.seguritecnia.es/actualidad/reglamento-dora-una-cuestion-estrategica-para-las-entidades-financieras_20250123.html)
+
+## 2025-01-17 · INVERCO — DORA: día 1. Listos para el reto
+
+DORA: día 1. Listos para el reto
+
+Spain · INVERCO · Speaker · INCIBE · Digital operational resilience · Documented participation
+
+INVERCO’s public retrospective confirms the intervention on 17 January 2025, covering the four stages of cyber resilience and systematic information-sharing arrangements. The speaker’s same-day public account and original signed presentation corroborate the event.
+
+[Official INVERCO retrospective](https://es.linkedin.com/posts/inverco_dgsfp-inverco-dora-activity-7286021341030309890-kGhD) · [Speaker’s public account](https://es.linkedin.com/posts/juan-pelaez-alvarez_dgsfp-dora-ciberseguridad-activity-7285985476170190849-8a4A)
+
+## 2025-01 · Informe DORA — Afi y Kyndryl
+
+Expert interview contribution on cyber-threat information sharing
+
+Spain · Afi / Kyndryl · Media interview · INCIBE · Financial cybersecurity · Documented participation
+
+The January 2025 report attributes a named expert quotation about structured cyber-threat intelligence sharing to Juan Delfín Peláez Álvarez on printed page 43. The report is based on interviews with sector stakeholders. The month is publication date; the interview date is unknown. This is an expert contribution, not an authored research publication or a conference.
+
+[Published report, page 43](https://clubgestionriesgos.org/wp-content/uploads/Afi-Kyndryl-Informe-DORA-2025.pdf#page=43)
 
 ## 2024-12-18 · XI Congreso de Protección de Infraestructuras Críticas y Servicios Esenciales
 
@@ -186,6 +215,16 @@ IA en el puesto de trabajo
 Valladolid · Spain · Inetum and Castilla y León Económica · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Artificial intelligence · Published programme
 
 [Source](https://www.castillayleoneconomica.es/inetum-castilla-leon-economica-organizan-26-noviembre-entic-castilla-leon/)
+
+## 2024-11-22 · CyberWorking 2024 — CTF
+
+Academia Hacker INCIBE: Iniciación a retos tipo CTF
+
+Ponferrada · Spain · CyberWorking / INCIBE · Listed speaker · INCIBE · Cybersecurity education · Public agenda and original presentation
+
+The public agenda schedules an introductory CTF workshop on 22 November 2024, 09:30–11:30, at the vocational training centre. The original signed presentation with the matching topic was saved that morning. The public agenda does not identify the instructor; the attribution is inferred from the presentation, and actual delivery is not independently confirmed.
+
+[Official event agenda](https://cyberworking.es/ctf-cyberworking-2024/)
 
 ## 2024-11-21 · Cybersecurity & Identification 2024
 
