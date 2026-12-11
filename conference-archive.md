@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-106 entries. Updated 11 December 2026.
+108 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -588,6 +588,16 @@ Pamplona · Spain · Universidad Pyme Navarra · Opening speaker · Miembro del 
 
 [Source](https://navarracapital.es/nos-jugamos-el-siglo-xxi-en-cinco-anos/)
 
+## 2022-10-06 · V Ciberday Palencia
+
+Situación actual de la ciberseguridad
+
+Palencia · Spain · APETIC / Grupo CFI · Listed speaker · INCIBE · Cybersecurity education · Published programme
+
+The contemporaneous programme published by Palencia en la Red identifies Juan Delfín Peláez as the INCIBE speaker from 11:00 to 11:35. Cadena SER confirms the date and venue, Centro Cultural Provincial. The programme establishes the scheduled role; actual delivery has not been independently confirmed.
+
+[Contemporary programme — Palencia en la Red](https://www.palenciaenlared.es/v-ciberday-en-palencia/) · [Event date — Cadena SER](https://cadenaser.com/castillayleon/2022/10/04/palencia-acoge-el-v-ciberday-bajo-el-lema-gestionar-la-ciberseguridad-supera-el-reto-radio-palencia/)
+
 ## 2022-07 · International Cybersecurity Summer BootCamp 2022
 
 Caza de amenazas: Análisis de familias ransomware con leaks en hidden sites de TOR
@@ -739,6 +749,16 @@ Madrid · Spain · Guardia Civil / Instituto de Ciencias Forenses y de la Seguri
 El programa oficial del ICFS de la Universidad Autónoma de Madrid identifica nominalmente a Juan Delfín Peláez Álvarez como ponente de INCIBE de 11:30 a 12:00. El programa acredita la intervención prevista en esta sede de la primera liga.
 
 [Programa oficial ICFS-UAM](https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/)
+
+## 2019-09-17 · I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — Cáceres
+
+Oportunidades profesionales en Ciberseguridad
+
+Cáceres · Spain · Guardia Civil / Universidad de Extremadura · Listed speaker · INCIBE · Awareness and skills · Original dated presentation (personal archive)
+
+The original signed presentation, attached to correspondence dated 23 September 2019, names Juan Delfín Peláez Álvarez and the I Liga de Retos en el Ciberespacio; its filename specifies Cáceres, 17 September 2019. Public reporting confirms the competition and the participation of the University of Extremadura. The private presentation is not published; actual delivery has not been independently confirmed.
+
+[CUGC — competition context](https://cugc.es/noticias/noticias-por-categoria/investigacion/item/207-national-cyberleague-2019.html) · [Report on University of Extremadura team](https://onbranding.es/national-cyberleague-eclipse-caceres-ganador-legal/)
 
 ## 2019-07-04 · Jornadas Técnicas del sector IT
 
