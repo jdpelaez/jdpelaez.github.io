@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-63 entries. Updated 5 December 2026.
+66 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -407,6 +407,38 @@ Individual session title unavailable.
 Navarra · Spain · Veridas · Panellist · Experto en ciberseguridad en INCIBE · Cyber risk · Documented participation
 
 [Source](https://veridas.com/es/segunda-edicion-challenge-ctf-ciberseguridad/)
+
+## 2021-11-08/2021-11-13 · VII Congreso HoneyCON 2021
+
+Ponencia en HoneyCON 2021 (título concreto sin verificar)
+
+Guadalajara · Spain · HoneySEC y UNED Guadalajara · Speaker · Ponencia consignada en el CV profesional de septiembre de 2022 · Cybersecurity education · Historical CV (self-reported)
+
+El CV profesional de septiembre de 2022 recoge una ponencia en HoneyCON 2021, aunque sitúa el congreso en octubre. La crónica publicada por HoneySEC confirma que la séptima edición tuvo lugar del 8 al 13 de noviembre de 2021 y que INCIBE realizó una presentación sobre Academia Hacker. No identifica nominalmente a Juan D. Peláez como ponente de esa sesión: quedan pendientes de confirmar el día y título exactos de su intervención.
+
+[Crónica del organizador](https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html)
+
+## 2021-07-07/2021-07-22 · CyberOps Associate — curso de extensión universitaria ULE 2021
+
+Curso preparatorio para Cisco Certified CyberOps Associate
+
+León / online · Spain · Universidad de León · Guest lecturer · Profesor del curso de extensión universitaria (ULE) · Cybersecurity education · Published programme
+
+Session participants: Ángel Manuel Guerrero Higueras; Pedro Juan Roig Roig; Alejandro Díez Rodríguez
+
+La ficha institucional de la ULE identifica expresamente a Juan Delfín Peláez Álvarez como miembro del profesorado del curso desarrollado del 7 al 22 de julio de 2021. La duración global de la actividad fue de 72 horas, sin desglose público de horas individuales de cada docente.
+
+[Ficha oficial de extensión universitaria](https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2200) · [Folleto original ULE](https://actividadesextensionuniversitaria.unileon.es/files/Cyber_Ops.pdf)
+
+## 2021-03 · Colegio Sagrada Familia El Pilar — charla online 2021
+
+Orientación sobre empleo y salidas profesionales en ciberseguridad
+
+Valladolid / online · Spain · Colegio Sagrada Familia El Pilar (Valladolid) · Speaker · Charla online consignada en el CV profesional de septiembre de 2022 · Awareness and skills · Historical CV (self-reported)
+
+El CV de septiembre de 2022 registra literalmente «Charla - Empleo en CS marzo 2021 Colegio El Pilar Valladolid Online». No se ha localizado un programa institucional público que confirme el día exacto; se incluye como mérito declarado en un CV histórico, no como participación verificada independientemente.
+
+Fuente: CV profesional de septiembre de 2022 (archivo personal). Sin programa público independiente localizado.
 
 ## 2020-11/2020-12 · Entrevista APIEM — Luces y Ondas
 
