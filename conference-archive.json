@@ -248,6 +248,23 @@
     "selected": false
   },
   {
+    "date": "2025-12-03/2026-01-26",
+    "year": "2025",
+    "event": "Programa Interuniversitario de la Experiencia — 2025/26",
+    "session": "Gestiona tus contraseñas de manera segura y protege tus cuentas de usuarios",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "Universidad de León",
+    "type": "Guest lecturer",
+    "role": "University extension lecturer",
+    "topic": "Awareness and skills",
+    "evidence": "Correspondence and teaching material (personal archive)",
+    "people": "",
+    "summary": "Four scheduled sessions on 3 and 10 December 2025 and 19 and 26 January 2026; correspondence in January and December 2026 confirms teaching of the module. Counted as one teaching series, with year assigned to its start. Private correspondence and teaching materials are not published.",
+    "sources": [],
+    "selected": false
+  },
+  {
     "date": "2025-11-26",
     "year": "2025",
     "event": "Data Bank 2025",
@@ -514,6 +531,23 @@
     "selected": true
   },
   {
+    "date": "2024-11-11/2024-11-27",
+    "year": "2024",
+    "event": "Programa Interuniversitario de la Experiencia — 2024/25",
+    "session": "Ciberseguridad para seniors",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "Universidad de León",
+    "type": "Guest lecturer",
+    "role": "University extension lecturer",
+    "topic": "Awareness and skills",
+    "evidence": "Correspondence and teaching material (personal archive)",
+    "people": "",
+    "summary": "Six teaching hours reported in correspondence with programme management in February 2025; workshop materials retained privately. Counted as one teaching series, not individual classes.",
+    "sources": [],
+    "selected": false
+  },
+  {
     "date": "2024-10-17",
     "year": "2024",
     "event": "I Jornada de Regulación Financiera (elEconomista)",
@@ -533,6 +567,40 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2024-10-14/2024-12-13",
+    "year": "2024",
+    "event": "CyberOps Associate — cuarta edición ULE",
+    "session": "Cisco Certified CyberOps Associate preparatory course",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "Universidad de León",
+    "type": "Guest lecturer",
+    "role": "Certified lecturer",
+    "topic": "Cybersecurity education",
+    "evidence": "Institutional certificate (personal archive)",
+    "people": "",
+    "summary": "Certificate of participation as lecturer issued by ULE in May 2025. The course ran from 14 October to 13 December 2024, with 80 hours of total course duration; individual teaching hours are not inferred. Certificate retained privately.",
+    "sources": [],
+    "selected": false
+  },
+  {
+    "date": "2024-10-14/2024-12-13",
+    "year": "2024",
+    "event": "CyberOps Associate para profesores — primera edición ULE",
+    "session": "Cisco Certified CyberOps Associate preparatory course for teachers",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "Universidad de León",
+    "type": "Guest lecturer",
+    "role": "Certified lecturer",
+    "topic": "Cybersecurity education",
+    "evidence": "Institutional certificate (personal archive)",
+    "people": "",
+    "summary": "Separate first edition for teachers; certificate of participation as lecturer issued by ULE in May 2025. Course duration 80 hours; individual teaching hours are not inferred. Certificate retained privately.",
+    "sources": [],
     "selected": false
   },
   {
@@ -757,6 +825,28 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2024-03-21",
+    "year": "2024",
+    "event": "Proyecto ATHENEA — jornada técnica inaugural",
+    "session": "Technical talk on cybersecurity for SMEs (topic)",
+    "city": "Pamplona",
+    "country": "Spain",
+    "organizer": "Confederación Empresarial Navarra / Guardia Civil / INCIBE / Fundación Hermes",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "The organiser's account of 21 March 2024 confirms a technical presentation by Juan Delfín from INCIBE at the CEN headquarters. Separate event from the April workshop.",
+    "sources": [
+      [
+        "Organiser report and photographs",
+        "https://www.cen.es/2024/03/21/la-confederacion-empresarial-navarra-guardia-civil-incibe-y-fundacion-hermes-se-unen-en-el-proyecto-athenea-para-fortalecer-la-ciberseguridad-de-las-pymes/"
+      ]
+    ],
     "selected": false
   },
   {
@@ -1587,6 +1677,28 @@
       ]
     ],
     "summary": "El programa de EducaMadrid identifica a Juan Delfín Peláez, experto en ciberseguridad de INCIBE, en la mesa con representantes del SEPE, CCOO, INCUAL y la Asociación Española de Consultorías.",
+    "selected": false
+  },
+  {
+    "date": "2019-04-26",
+    "year": "2019",
+    "event": "UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad",
+    "session": "Descubre las oportunidades profesionales en Ciberseguridad",
+    "city": "Online",
+    "country": "Spain",
+    "organizer": "Universidad Internacional de La Rioja / COIE",
+    "type": "Guest lecturer",
+    "role": "Experto en Ciberseguridad, INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "UNIR's official video identifies Juan Delfín Peláez Álvarez as the guest speaker. The recorded session addresses professional profiles and employability. Date is the video publication date, not a separately verified live event date.",
+    "sources": [
+      [
+        "UNIR official video",
+        "https://www.youtube.com/watch?v=NIUTdPeB6JU"
+      ]
+    ],
     "selected": false
   },
   {
