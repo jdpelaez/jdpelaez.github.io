@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-111 entries. Updated 12 December 2026.
+112 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -500,6 +500,16 @@ Opening remarks on banking challenges and opportunities (topic)
 Madrid · Spain · iKN Spain · Opening speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
 
 [Source](https://www.merca2.es/2023/05/25/revolution-banking-bate-records-y-se-convierte-en-el-evento-de-banca-mas-grande-de-espana-1319350/)
+
+## 2023-05-25 · Revolution Banking 2023
+
+Entrevista Juan Delfin - Revolution Banking 2023
+
+Madrid · Spain · iKN Spain · Media interview · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
+
+Recorded interview at the ninth edition of Revolution Banking, held on 25 May 2023 at the Cívitas Metropolitano in Madrid. The video identifies the interviewee and his INCIBE role. Counted separately from the opening remarks, but within the same event.
+
+[Recorded interview](https://www.youtube.com/watch?v=HJ2FPtVGzpY) · [Contemporary event report](https://www.merca2.es/2023/05/25/revolution-banking-bate-records-y-se-convierte-en-el-evento-de-banca-mas-grande-de-espana-1319350/)
 
 ## 2023-05-05/2023-05-07 · Hackén 2023
 
