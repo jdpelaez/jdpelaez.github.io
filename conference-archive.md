@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-101 entries. Updated 11 December 2026.
+102 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -240,6 +240,18 @@ Spain · elEconomista · Opening speaker · INCIBE · Digital operational resili
 
 [Source](https://es.linkedin.com/posts/juan-pelaez-alvarez_bancodeespa%C3%B1a-dora-ciberresiliencia-activity-7252283381927845888-MxtB)
 
+## 2024-10-09 · Asturias Data Center — Impulsando el futuro digital de Asturias
+
+Panel 4: Ciberseguridad
+
+Mieres (Asturias) · Spain · Cluster TIC Asturias · Panellist · Responsable del Sector Estratégico Financiero y TIC, INCIBE · Cybersecurity education · Published programme
+
+Session participants: Miguel Lubián (CIES/Seresco), Adolfo Pérez (Duro Felguera), David López (Ricoh), Juan Partearroyo (Llool), Marco Prieto (ASAC), Miguel Calvo (Treelogic), Xabier Mitxelena (Cybasque)
+
+Seresco’s announcement dated 7 October 2024 names Juan D. Peláez as a participant in Panel 4 at the Edificio de Investigación, Campus de Mieres, Universidad de Oviedo, scheduled for 9 October. The announcement establishes the scheduled role; actual delivery has not been independently confirmed.
+
+[Seresco — announcement and panel details](https://seresco.es/seresco/seresco-en-asturias-data-center-impulsando-el-futuro-digital-de-asturias/) · [Seresco — public LinkedIn announcement](https://es.linkedin.com/posts/seresco_seresco-cies-gruposeresco-activity-7249074653321715712-pqTC)
+
 ## 2024-09-13 · Apertura de los convenios de colaboración INCIBE–Universidad de Zaragoza
 
 Acto de apertura de convenios de colaboración
@@ -302,7 +314,9 @@ Laboratorio de análisis de malware tipo ransomware
 
 Ávila · Spain · Policía Nacional · Workshop instructor · INCIBE · Digital forensics and threat analysis · Published programme
 
-[Source](https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2024.pdf#page=9)
+The official programme lists Juan Delfín (INCIBE) on Tuesday 18 June, 10:40–11:20, in Panel 4, Aula 7 (streaming).
+
+[Official programme, page 9](https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2024.pdf#page=9)
 
 ## 2024-04-29 · El Mundo — Finanzas para no financieros
 
@@ -408,13 +422,15 @@ An organiser post shared by the speaker describes his live intervention on cyber
 
 [Organiser post shared by the speaker](https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV)
 
-## 2023-06-21 · C1b3rwall
+## 2023-06-21 · C1b3rWall 2023
 
 Iniciación a retos de ciberseguridad tipo CTF de gestión de incidentes
 
 Ávila · Spain · Policía Nacional · Workshop instructor · INCIBE · Cybersecurity education · Published programme
 
-[Source](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-ctf-gesti%C3%B3ndeincidentes-activity-7075394436142145536-hMLm)
+The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–12:40 for Retos de ciberseguridad tipo CTF de gestión de incidentes. His public announcement identifies the same session and mentions returning as a speaker. Earlier editions have not yet been individually verified.
+
+[Official programme, page 20](https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2023.pdf#page=20) · [Speaker announcement](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-ctf-gesti%C3%B3ndeincidentes-activity-7075394436142145536-hMLm)
 
 ## 2023-06-13 · Espacio tiSec, Revista SIC
 
