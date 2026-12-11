@@ -1423,6 +1423,32 @@
     "selected": false
   },
   {
+    "date": "2022-10-06",
+    "year": "2022",
+    "event": "V Ciberday Palencia",
+    "session": "Situación actual de la ciberseguridad",
+    "city": "Palencia",
+    "country": "Spain",
+    "organizer": "APETIC / Grupo CFI",
+    "type": "Listed speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme",
+    "people": "",
+    "summary": "The contemporaneous programme published by Palencia en la Red identifies Juan Delfín Peláez as the INCIBE speaker from 11:00 to 11:35. Cadena SER confirms the date and venue, Centro Cultural Provincial. The programme establishes the scheduled role; actual delivery has not been independently confirmed.",
+    "sources": [
+      [
+        "Contemporary programme — Palencia en la Red",
+        "https://www.palenciaenlared.es/v-ciberday-en-palencia/"
+      ],
+      [
+        "Event date — Cadena SER",
+        "https://cadenaser.com/castillayleon/2022/10/04/palencia-acoge-el-v-ciberday-bajo-el-lema-gestionar-la-ciberseguridad-supera-el-reto-radio-palencia/"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2022-07",
     "year": "2022",
     "event": "International Cybersecurity Summer BootCamp 2022",
@@ -1751,6 +1777,32 @@
         "https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/"
       ]
     ]
+  },
+  {
+    "date": "2019-09-17",
+    "year": "2019",
+    "event": "I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — Cáceres",
+    "session": "Oportunidades profesionales en Ciberseguridad",
+    "city": "Cáceres",
+    "country": "Spain",
+    "organizer": "Guardia Civil / Universidad de Extremadura",
+    "type": "Listed speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Original dated presentation (personal archive)",
+    "people": "",
+    "summary": "The original signed presentation, attached to correspondence dated 23 September 2019, names Juan Delfín Peláez Álvarez and the I Liga de Retos en el Ciberespacio; its filename specifies Cáceres, 17 September 2019. Public reporting confirms the competition and the participation of the University of Extremadura. The private presentation is not published; actual delivery has not been independently confirmed.",
+    "sources": [
+      [
+        "CUGC — competition context",
+        "https://cugc.es/noticias/noticias-por-categoria/investigacion/item/207-national-cyberleague-2019.html"
+      ],
+      [
+        "Report on University of Extremadura team",
+        "https://onbranding.es/national-cyberleague-eclipse-caceres-ganador-legal/"
+      ]
+    ],
+    "selected": false
   },
   {
     "date": "2019-07-04",
