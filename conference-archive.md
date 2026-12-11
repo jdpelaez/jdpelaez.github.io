@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-76 entries. Updated 11 December 2026.
+83 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -700,3 +700,84 @@ El archivo oficial de II ENISE conserva una página individual de Juan Delfín P
 
 [Ficha original de ponente de II ENISE (Wayback Machine)](https://web.archive.org/web/20091213190839/https://2enise.inteco.es/component/content/article/31-juan-delfin-pelaez-alvarez) · [Acto histórico de presentación del catálogo, 21 octubre 2008](https://web.archive.org/web/20091115165105/http://2enise.inteco.es/lang-es/presentacion-catalogo)
 
+## 2017-03-19 · Curso Las TIC y la Ciberseguridad
+
+Las TIC y la Ciberseguridad (25 h; duración indicada en CV)
+
+Castilla y León · Spain · ECLAP — Junta de Castilla y León · Guest lecturer · INCIBE · Cybersecurity education · Historical CV (self-reported)
+
+El CV de septiembre de 2022 registra el curso de 25 horas con fecha 19/03/2017. La antigua ficha institucional no se ha podido recuperar; duración y función docente pendientes de acreditación independiente.
+
+
+
+CV profesional de septiembre de 2022 (archivo personal)
+
+## 2019-07-04 · Jornadas Técnicas del sector IT
+
+El papel de la Administración y de los agentes sociales
+
+Getafe · Spain · Centro de Referencia Nacional de Desarrollo Informático y Comunicaciones · Panellist · INCIBE · Awareness and skills · Published programme
+
+El programa de EducaMadrid identifica a Juan Delfín Peláez, experto en ciberseguridad de INCIBE, en la mesa con representantes del SEPE, CCOO, INCUAL y la Asociación Española de Consultorías.
+
+[Programa institucional](https://www.educa2.madrid.org/web/jrodriguezpascua/proyectos/planes-nacionales-sepe/jornadas-tecnicas-del-sector-it)
+
+## 2020-02 · Jornadas inspiracionales de talento — IES Trinidad Arroyo
+
+Orientación y talento en ciberseguridad
+
+Palencia · Spain · INCIBE · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.
+
+
+
+CV profesional de septiembre de 2022 (archivo personal)
+
+## 2020-02 · Jornadas inspiracionales de talento — IES Monte Naranco
+
+Orientación y talento en ciberseguridad
+
+Oviedo · Spain · INCIBE · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV histórico de septiembre de 2022 identifica este centro entre las actividades de febrero de 2020. Fecha exacta y título pendientes de corroboración.
+
+
+
+CV profesional de septiembre de 2022 (archivo personal)
+
+## 2020-02 · Jornadas inspiracionales de talento — Universidad de Salamanca
+
+Orientación y talento en ciberseguridad
+
+Salamanca · Spain · INCIBE / Departamento de Matemáticas · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV histórico de septiembre de 2022 recoge esta actividad en el departamento de Matemáticas. No se dispone aún de un programa público.
+
+
+
+CV profesional de septiembre de 2022 (archivo personal)
+
+## 2020-02 · Jornada de empleabilidad y talento — Fundación TAC
+
+Empleabilidad y Talento
+
+Gijón · Spain · Fundación TAC / Ayuntamiento de Gijón · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.
+
+
+
+CV profesional de septiembre de 2022 (archivo personal)
+
+## 2022-02 · VIII MorterueloCON
+
+flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE
+
+Cuenca · Spain · MorterueloCON · Speaker · INCIBE · Cybersecurity education · Original presentation and historical CV
+
+El CV de septiembre de 2022 registra una ponencia y taller en MorterueloCON en febrero de 2022. La presentación original INCIBE_Presentacion_MorterueloCON.pptx identifica nominalmente al ponente y trata de Academia Hacker y ejercicios prácticos. Falta localizar el programa nominal público para determinar el día exacto.
+
+[Web del organizador (no conserva aquí el programa de 2022)](https://www.morteruelo.net/)
+
+CV profesional de septiembre de 2022 (archivo personal)
