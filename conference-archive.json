@@ -200,6 +200,58 @@
     "selected": true
   },
   {
+    "date": "2026-01-16",
+    "year": "2026",
+    "event": "I Semiconductor Security Forum",
+    "session": "Mesa redonda sobre el ecosistema español de seguridad en semiconductores",
+    "city": "Murcia",
+    "country": "Spain",
+    "organizer": "Quantix Edge Security",
+    "type": "Panellist",
+    "role": "INCIBE",
+    "topic": "Sector cybersecurity",
+    "evidence": "Speaker’s public account",
+    "people": "",
+    "summary": "La SETT confirma la celebración del foro el 16 de enero de 2026. La publicación del ponente identifica su intervención en la mesa sobre el ecosistema español de seguridad en semiconductores, en representación de INCIBE.",
+    "sources": [
+      [
+        "SETT — crónica institucional",
+        "https://sett.gob.es/eventos/i-semiconductor-security-forum/"
+      ],
+      [
+        "Publicación del ponente",
+        "https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-semiconductorsecurityforum-activity-7418002109670854657-eXg-"
+      ]
+    ],
+    "selected": false
+  },
+  {
+    "date": "2025-11-26",
+    "year": "2025",
+    "event": "Data Bank 2025",
+    "session": "IA, Ciberseguridad y Resiliencia en la Banca: impacto 2025-2026",
+    "city": "Madrid",
+    "country": "Spain",
+    "organizer": "iKN Spain",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Published programme",
+    "people": "",
+    "summary": "El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista.",
+    "sources": [
+      [
+        "Programa de OPPLUS",
+        "https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/"
+      ],
+      [
+        "Ponentes iKN",
+        "https://www.revolutionbanking.es/data-bank-speakers-2025/"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2025-11-25",
     "year": "2025",
     "event": "Open Class, CSIC postgraduate training",
@@ -267,6 +319,40 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2025-03-13",
+    "year": "2025",
+    "event": "Cybersecurity: Bank, Insurance & Finance Summit 2025",
+    "session": "Panel 8 — cumplimiento normativo DORA y NIS2 y entornos multicloud/híbridos",
+    "city": "Spain",
+    "country": "Spain",
+    "organizer": "MICE Global Solutions",
+    "type": "Panellist",
+    "role": "INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "La publicación del ponente y la crónica de otro participante confirman su intervención en el panel 8. El moderador Luis Battistello y GMV confirman la fecha del 13 de marzo de 2025.",
+    "sources": [
+      [
+        "Crónica del participante Luis Alfonso Rodríguez",
+        "https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO"
+      ],
+      [
+        "Moderador del panel",
+        "https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk"
+      ],
+      [
+        "Publicación del ponente",
+        "https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY"
+      ],
+      [
+        "Fecha — GMV",
+        "https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance"
+      ]
+    ],
     "selected": false
   },
   {
@@ -469,6 +555,72 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2024-09",
+    "year": "2024",
+    "event": "Jornada de Tarlogic sobre DORA y TLPT",
+    "session": "Marco normativo DORA y pruebas de penetración basadas en amenazas",
+    "city": "Spain",
+    "country": "Spain",
+    "organizer": "Tarlogic Security",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "La crónica del organizador, fechada el 25/09/2024, identifica al ponente de INCIBE junto a Silvia Senabre, del Banco de España, e incluye una fotografía. No se ha confirmado el día exacto de celebración.",
+    "sources": [
+      [
+        "Crónica y fotografías del organizador",
+        "https://www.tarlogic.com/es/actualidad/bancos-aseguradoras-pruebas-externas-estructuras-ciberseguridad/"
+      ]
+    ],
+    "selected": false
+  },
+  {
+    "date": "2024-07-08",
+    "year": "2024",
+    "event": "Seminario de ciberseguridad universitaria",
+    "session": "NIS2 y medidas de gestión de riesgos de ciberseguridad",
+    "city": "Salamanca",
+    "country": "Spain",
+    "organizer": "Fundación General de la Universidad de Salamanca",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Cyber risk",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "La crónica de Antonio Arias del 13/07/2024 identifica la intervención de Juan Delfín Peláez Álvarez durante el seminario del 8 de julio. Incluye fotografía con Juan Antonio González y Javier Candau en remoto, además de material de la presentación.",
+    "sources": [
+      [
+        "Crónica y fotografías",
+        "https://fiscalizacion.es/2024/07/13/ciberseguriad-esperanza/"
+      ]
+    ],
+    "selected": false
+  },
+  {
+    "date": "2024-07-04",
+    "year": "2024",
+    "event": "Webinar Economist & Jurist",
+    "session": "Inteligencia artificial y ciberseguridad",
+    "city": "Online",
+    "country": "Spain",
+    "organizer": "Economist & Jurist",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Artificial intelligence",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "La hemeroteca de webinars del organizador registra nominalmente a Juan Delfín Peláez Álvarez y Eduardo Novella como ponentes de la sesión del 4 de julio de 2024.",
+    "sources": [
+      [
+        "Hemeroteca del organizador",
+        "https://www.economistjurist.es/hemeroteca-webinar/"
+      ]
+    ],
     "selected": false
   },
   {
@@ -832,6 +984,28 @@
     "selected": false
   },
   {
+    "date": "2023-02-13/2023-04-17",
+    "year": "2023",
+    "event": "CyberOps Associate — tercera edición ULE",
+    "session": "Curso preparatorio para Cisco Certified CyberOps Associate",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "Universidad de León",
+    "type": "Guest lecturer",
+    "role": "University of León",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme",
+    "people": "",
+    "summary": "La ficha institucional del curso concluido identifica a Juan Delfín Peláez Álvarez como codirector y docente. El programa consta de 80 horas totales (36 de clase y 44 de trabajo autónomo); no se atribuyen todas las horas al profesor.",
+    "sources": [
+      [
+        "Ficha institucional ULE",
+        "https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2629"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2023-01-13",
     "year": "2023",
     "event": "Cyberworking 2023",
@@ -1157,6 +1331,28 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2020-02-17/2020-06-17",
+    "year": "2020",
+    "event": "Curso técnico especialista en Ciberseguridad",
+    "session": "Formación en ciberseguridad para personal militar",
+    "city": "Online",
+    "country": "Spain",
+    "organizer": "Universidad de León / Ministerio de Defensa",
+    "type": "Guest lecturer",
+    "role": "University of León",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme",
+    "people": "",
+    "summary": "La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.",
+    "sources": [
+      [
+        "Ficha institucional ULE",
+        "https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909"
+      ]
+    ],
     "selected": false
   },
   {
