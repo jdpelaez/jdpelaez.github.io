@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-83 entries. Updated 11 December 2026.
+91 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -781,3 +781,83 @@ El CV de septiembre de 2022 registra una ponencia y taller en MorterueloCON en f
 [Web del organizador (no conserva aquí el programa de 2022)](https://www.morteruelo.net/)
 
 CV profesional de septiembre de 2022 (archivo personal)
+
+## 2026-01-16 · I Semiconductor Security Forum
+
+Mesa redonda sobre el ecosistema español de seguridad en semiconductores
+
+Murcia · Spain · Quantix Edge Security · Panellist · INCIBE · Sector cybersecurity · Speaker’s public account
+
+La SETT confirma la celebración del foro el 16 de enero de 2026. La publicación del ponente identifica su intervención en la mesa sobre el ecosistema español de seguridad en semiconductores, en representación de INCIBE.
+
+[SETT — crónica institucional](https://sett.gob.es/eventos/i-semiconductor-security-forum/) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-semiconductorsecurityforum-activity-7418002109670854657-eXg-)
+
+## 2025-11-26 · Data Bank 2025
+
+IA, Ciberseguridad y Resiliencia en la Banca: impacto 2025-2026
+
+Madrid · Spain · iKN Spain · Speaker · INCIBE · Financial cybersecurity · Published programme
+
+El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista.
+
+[Programa de OPPLUS](https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/) · [Ponentes iKN](https://www.revolutionbanking.es/data-bank-speakers-2025/)
+
+## 2025-03-13 · Cybersecurity: Bank, Insurance & Finance Summit 2025
+
+Panel 8 — cumplimiento normativo DORA y NIS2 y entornos multicloud/híbridos
+
+Spain · Spain · MICE Global Solutions · Panellist · INCIBE · Financial cybersecurity · Documented participation
+
+La publicación del ponente y la crónica de otro participante confirman su intervención en el panel 8. El moderador Luis Battistello y GMV confirman la fecha del 13 de marzo de 2025.
+
+[Crónica del participante Luis Alfonso Rodríguez](https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO) · [Moderador del panel](https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY) · [Fecha — GMV](https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance)
+
+## 2024-09 · Jornada de Tarlogic sobre DORA y TLPT
+
+Marco normativo DORA y pruebas de penetración basadas en amenazas
+
+Spain · Spain · Tarlogic Security · Speaker · INCIBE · Financial cybersecurity · Documented participation
+
+La crónica del organizador, fechada el 25/09/2024, identifica al ponente de INCIBE junto a Silvia Senabre, del Banco de España, e incluye una fotografía. No se ha confirmado el día exacto de celebración.
+
+[Crónica y fotografías del organizador](https://www.tarlogic.com/es/actualidad/bancos-aseguradoras-pruebas-externas-estructuras-ciberseguridad/)
+
+## 2024-07-08 · Seminario de ciberseguridad universitaria
+
+NIS2 y medidas de gestión de riesgos de ciberseguridad
+
+Salamanca · Spain · Fundación General de la Universidad de Salamanca · Speaker · INCIBE · Cyber risk · Documented participation
+
+La crónica de Antonio Arias del 13/07/2024 identifica la intervención de Juan Delfín Peláez Álvarez durante el seminario del 8 de julio. Incluye fotografía con Juan Antonio González y Javier Candau en remoto, además de material de la presentación.
+
+[Crónica y fotografías](https://fiscalizacion.es/2024/07/13/ciberseguriad-esperanza/)
+
+## 2024-07-04 · Webinar Economist & Jurist
+
+Inteligencia artificial y ciberseguridad
+
+Online · Spain · Economist & Jurist · Speaker · INCIBE · Artificial intelligence · Documented participation
+
+La hemeroteca de webinars del organizador registra nominalmente a Juan Delfín Peláez Álvarez y Eduardo Novella como ponentes de la sesión del 4 de julio de 2024.
+
+[Hemeroteca del organizador](https://www.economistjurist.es/hemeroteca-webinar/)
+
+## 2023-02-13/2023-04-17 · CyberOps Associate — tercera edición ULE
+
+Curso preparatorio para Cisco Certified CyberOps Associate
+
+León · Spain · Universidad de León · Guest lecturer · University of León · Cybersecurity education · Published programme
+
+La ficha institucional del curso concluido identifica a Juan Delfín Peláez Álvarez como codirector y docente. El programa consta de 80 horas totales (36 de clase y 44 de trabajo autónomo); no se atribuyen todas las horas al profesor.
+
+[Ficha institucional ULE](https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2629)
+
+## 2020-02-17/2020-06-17 · Curso técnico especialista en Ciberseguridad
+
+Formación en ciberseguridad para personal militar
+
+Online · Spain · Universidad de León / Ministerio de Defensa · Guest lecturer · University of León · Cybersecurity education · Published programme
+
+La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.
+
+[Ficha institucional ULE](https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909)
