@@ -1425,7 +1425,7 @@
     "date": "2017-06-29",
     "year": "2017",
     "event": "Jornada de Ciberseguridad en El Bierzo",
-    "session": "Cybersecurity for businesses in El Bierzo (topic)",
+    "session": "Situación actual de la ciberseguridad en las empresas españolas",
     "city": "Ponferrada",
     "country": "Spain",
     "organizer": "BierzoPyme and INCIBE",
@@ -1438,9 +1438,35 @@
       [
         "Source",
         "https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html"
+      ],
+      [
+        "Programa de las dos ponencias anunciado en El Bierzo Digital",
+        "https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/"
       ]
     ],
-    "summary": "",
+    "summary": "La prensa local del 29/06/2017 anunció una primera intervención de Juan D. Peláez sobre la situación de la ciberseguridad en las empresas españolas durante esta jornada organizada por BierzoPyme e INCIBE en Ponferrada. La misma noticia anticipa una segunda ponencia sobre cómo proteger los sistemas empresariales; se registran por separado conforme a la metodología del archivo.",
+    "selected": false
+  },
+  {
+    "date": "2017-06-29",
+    "year": "2017",
+    "event": "Jornada de Ciberseguridad en El Bierzo",
+    "session": "Qué puede hacer una empresa para proteger sus sistemas",
+    "city": "Ponferrada",
+    "country": "Spain",
+    "organizer": "BierzoPyme and INCIBE",
+    "type": "Speaker",
+    "role": "Experto en ciberseguridad de INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Announced programme in contemporary press",
+    "people": "",
+    "sources": [
+      [
+        "Programa de las dos ponencias anunciado en El Bierzo Digital",
+        "https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/"
+      ]
+    ],
+    "summary": "El Bierzo Digital (29/06/2017) anunció expresamente una segunda ponencia de Juan D. Peláez en la misma Jornada de Ciberseguridad en el Bierzo, destinada a analizar qué puede hacer una empresa para proteger sus sistemas. La nota de prensa acredita la programación de esta charla, no incluye transcripción ni registro independiente de su impartición.",
     "selected": false
   },
   {
