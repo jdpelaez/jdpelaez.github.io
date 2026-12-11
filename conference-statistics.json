@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.",
-  "contributions": 108,
-  "distinct_event_series_and_editions": 100,
+  "contributions": 110,
+  "distinct_event_series_and_editions": 102,
   "selected": 9,
   "by_year": {
     "2008": 1,
@@ -11,11 +11,11 @@
     "2016": 4,
     "2017": 7,
     "2018": 7,
-    "2019": 8,
+    "2019": 9,
     "2020": 7,
     "2021": 3,
     "2022": 10,
-    "2023": 14,
+    "2023": 15,
     "2024": 24,
     "2025": 10,
     "2026": 9
@@ -23,7 +23,7 @@
   "by_evidence": {
     "Announced programme in contemporary press": 1,
     "Archived organiser speaker biography": 1,
-    "Documented participation": 47,
+    "Documented participation": 49,
     "Historical CV (self-reported)": 8,
     "Institutional certificate (personal archive)": 2,
     "Original dated presentation (personal archive)": 2,
@@ -46,19 +46,19 @@
     "Media interview": 5,
     "Moderator": 2,
     "Opening speaker": 5,
-    "Panellist": 21,
+    "Panellist": 22,
     "Speaker": 45,
-    "Workshop instructor": 8
+    "Workshop instructor": 9
   },
   "by_country": {
-    "Spain": 108
+    "Spain": 110
   },
   "by_topic": {
     "Artificial intelligence": 2,
     "Awareness and skills": 26,
     "Critical infrastructure": 1,
     "Cyber risk": 10,
-    "Cybersecurity education": 29,
+    "Cybersecurity education": 31,
     "Digital forensics and threat analysis": 3,
     "Digital operational resilience": 6,
     "Financial cybersecurity": 13,
