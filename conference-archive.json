@@ -230,23 +230,6 @@
     "selected": false
   },
   {
-    "date": "2025-12-03/2026-01-26",
-    "year": "2025",
-    "event": "Programa Interuniversitario de la Experiencia — 2025/26",
-    "session": "Gestiona tus contraseñas de manera segura y protege tus cuentas de usuarios",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "Universidad de León",
-    "type": "Guest lecturer",
-    "role": "University extension lecturer",
-    "topic": "Awareness and skills",
-    "evidence": "Correspondence and teaching material (personal archive)",
-    "people": "",
-    "summary": "Four scheduled sessions on 3 and 10 December 2025 and 19 and 26 January 2026; correspondence in January and December 2026 confirms teaching of the module. Counted as one teaching series, with year assigned to its start. Private correspondence and teaching materials are not published.",
-    "sources": [],
-    "selected": false
-  },
-  {
     "date": "2025-11-26",
     "year": "2025",
     "event": "Data Bank 2025",
@@ -385,23 +368,6 @@
     "selected": false
   },
   {
-    "date": "2025-02-06",
-    "year": "2025",
-    "event": "CIPFP Cheste — formación INCIBE",
-    "session": "CiberAmenazas de tipo RANSOMWARE",
-    "city": "Online (CIPFP Cheste, Valencia)",
-    "country": "Spain",
-    "organizer": "INCIBE / CIPFP Cheste",
-    "type": "Listed speaker",
-    "role": "INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Scheduled invitation and original presentation (personal archive)",
-    "people": "",
-    "summary": "INCIBE’s dated invitation scheduled the session on 6 February 2025, 09:45–11:15. The original signed presentation was prepared that morning. Actual delivery and public programme have not yet been independently confirmed. Private documents are not published.",
-    "sources": [],
-    "selected": false
-  },
-  {
     "date": "2025-01-22",
     "year": "2025",
     "event": "Jornada de Ciberseguridad en el Sector Financiero",
@@ -520,28 +486,6 @@
     "selected": false
   },
   {
-    "date": "2024-11-22",
-    "year": "2024",
-    "event": "CyberWorking 2024 — CTF",
-    "session": "Academia Hacker INCIBE: Iniciación a retos tipo CTF",
-    "city": "Ponferrada",
-    "country": "Spain",
-    "organizer": "CyberWorking / INCIBE",
-    "type": "Listed speaker",
-    "role": "INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Public agenda and original presentation",
-    "people": "",
-    "summary": "The public agenda schedules an introductory CTF workshop on 22 November 2024, 09:30–11:30, at the vocational training centre. The original signed presentation with the matching topic was saved that morning. The public agenda does not identify the instructor; the attribution is inferred from the presentation, and actual delivery is not independently confirmed.",
-    "sources": [
-      [
-        "Official event agenda",
-        "https://cyberworking.es/ctf-cyberworking-2024/"
-      ]
-    ],
-    "selected": false
-  },
-  {
     "date": "2024-11-21",
     "year": "2024",
     "event": "Cybersecurity & Identification 2024",
@@ -609,23 +553,6 @@
       ]
     ],
     "summary": "",
-    "selected": false
-  },
-  {
-    "date": "2024-11-11/2024-11-27",
-    "year": "2024",
-    "event": "Programa Interuniversitario de la Experiencia — 2024/25",
-    "session": "Ciberseguridad para seniors",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "Universidad de León",
-    "type": "Guest lecturer",
-    "role": "University extension lecturer",
-    "topic": "Awareness and skills",
-    "evidence": "Correspondence and teaching material (personal archive)",
-    "people": "",
-    "summary": "Six teaching hours reported in correspondence with programme management in February 2025; workshop materials retained privately. Counted as one teaching series, not individual classes.",
-    "sources": [],
     "selected": false
   },
   {
@@ -828,32 +755,6 @@
       ]
     ],
     "summary": "The official programme lists Juan Delfín (INCIBE) on Tuesday 18 June, 10:40–11:20, in Panel 4, Aula 7 (streaming).",
-    "selected": false
-  },
-  {
-    "date": "2024-06-12",
-    "year": "2024",
-    "event": "Proyecto ATHENEA — taller de junio",
-    "session": "INCIBE en beneficio de las PYMES",
-    "city": "Pamplona",
-    "country": "Spain",
-    "organizer": "Confederación Empresarial Navarra / Guardia Civil / INCIBE / Fundación Hermes",
-    "type": "Listed speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Public agenda and original presentation",
-    "people": "",
-    "summary": "The June agenda of the Colegio de Economistas de Navarra lists a distinct ATHENEA workshop on 12 June 2024, 12:30–14:30, at CEN headquarters in Pamplona. A matching signed presentation and an email attaching it on the morning of 12 June corroborate the planned contribution. Individual speaker attribution is supported by personal records, rather than the public agenda; actual delivery has not been independently confirmed. The private email and presentation are not published.",
-    "sources": [
-      [
-        "Public agenda — Colegio de Economistas de Navarra",
-        "https://www.colegiodeeconomistasdenavarra.com/eventos/lista/p%C3%A1gina/13/?tribe-bar-date=2023-11-23"
-      ],
-      [
-        "Project context — Fundación Hermes",
-        "https://fundacionhermes.org/que-hacemos/proyectos/athenea/"
-      ]
-    ],
     "selected": false
   },
   {
@@ -1543,28 +1444,6 @@
     "selected": false
   },
   {
-    "date": "2022-07",
-    "year": "2022",
-    "event": "International Cybersecurity Summer BootCamp 2022",
-    "session": "Caza de amenazas: Análisis de familias ransomware con leaks en hidden sites de TOR",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "INCIBE / OAS",
-    "type": "Listed speaker",
-    "role": "Selected workshop proposal",
-    "topic": "Digital forensics and threat analysis",
-    "evidence": "Selected proposal and original presentation",
-    "people": "",
-    "summary": "Official FCS selection minutes identify the proposal 17_JDPA, scored 78.3/100 and ranked 19th in the selected list. The original signed presentation is retained privately, dated 12 July 2022 by file metadata. Exact delivery date and actual delivery remain unverified. Event dates: 5–15 July 2022.",
-    "sources": [
-      [
-        "Official evaluation minutes — proposal and ranking",
-        "https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc22/formularios/acta_csbc22_cfp_fcs_en.pdf#page=6"
-      ]
-    ],
-    "selected": false
-  },
-  {
     "date": "2022-05-21",
     "year": "2022",
     "event": "OSINTomático Conference 2022",
@@ -1617,28 +1496,6 @@
     "selected": false
   },
   {
-    "date": "2022-02",
-    "year": "2022",
-    "event": "VIII MorterueloCON",
-    "session": "flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE",
-    "city": "Cuenca",
-    "country": "Spain",
-    "organizer": "MorterueloCON",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Original presentation and historical CV",
-    "people": "",
-    "sources": [
-      [
-        "Web del organizador (no conserva aquí el programa de 2022)",
-        "https://www.morteruelo.net/"
-      ]
-    ],
-    "summary": "El CV de septiembre de 2022 registra una ponencia y taller en MorterueloCON en febrero de 2022. La presentación original INCIBE_Presentacion_MorterueloCON.pptx identifica nominalmente al ponente y trata de Academia Hacker y ejercicios prácticos. Falta localizar el programa nominal público para determinar el día exacto.",
-    "selected": false
-  },
-  {
     "date": "2022",
     "year": "2022",
     "event": "Challenge CTF Ciberseguridad Veridas",
@@ -1680,40 +1537,6 @@
       ]
     ],
     "summary": "La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y creada el 11 de noviembre de 2021, identifica a Juan Delfín Peláez como ponente y trata sobre el programa Academia Hacker. La crónica oficial de HoneySEC documenta que INCIBE abrió las charlas técnicas de HoneyCON el viernes 12 de noviembre de 2021 para presentar Academia Hacker. La correspondencia entre ambos documentos permite identificar la sesión con un respaldo más sólido que la referencia genérica en el CV de 2022. El programa público consultado no atribuye nominalmente esa charla, por lo que la vinculación personal se apoya en las diapositivas originales del ponente.",
-    "selected": false
-  },
-  {
-    "date": "2021-04-05",
-    "year": "2021",
-    "event": "MIOTI – Máster IoT, Ecosystem Ciberseguridad",
-    "session": "Ecosystem – Ciberseguridad. Sesión 1",
-    "city": "Madrid / online",
-    "country": "Spain",
-    "organizer": "MIOTI",
-    "type": "Guest lecturer",
-    "role": "Docente y ponente invitado; Experto en Ciberseguridad de INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Original dated presentation (personal archive)",
-    "people": "",
-    "sources": [],
-    "summary": "La presentación original «ECS1 Ecossystem - Ciberseguridad - 2021», conservada en el Drive personal, lleva en portada la fecha 5 de abril de 2021, el nombre Juan Delfín Peláez Álvarez y la identificación «Máster IoT - Ciberseguridad». Es una evidencia primaria del material docente preparado para la sesión; no se ha localizado aún un programa público que corrobore independientemente su impartición.",
-    "selected": false
-  },
-  {
-    "date": "2021-03",
-    "year": "2021",
-    "event": "Colegio Sagrada Familia El Pilar — charla online 2021",
-    "session": "Orientación sobre empleo y salidas profesionales en ciberseguridad",
-    "city": "Valladolid / online",
-    "country": "Spain",
-    "organizer": "Colegio Sagrada Familia El Pilar (Valladolid)",
-    "type": "Speaker",
-    "role": "Charla online consignada en el CV profesional de septiembre de 2022",
-    "topic": "Awareness and skills",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV de septiembre de 2022 registra literalmente «Charla - Empleo en CS marzo 2021 Colegio El Pilar Valladolid Online». No se ha localizado un programa institucional público que confirme el día exacto; se incluye como mérito declarado en un CV histórico, no como participación verificada independientemente.",
     "selected": false
   },
   {
@@ -1783,74 +1606,6 @@
     "selected": false
   },
   {
-    "date": "2020-02",
-    "year": "2020",
-    "event": "Jornada de empleabilidad y talento — Fundación TAC",
-    "session": "Empleabilidad y Talento",
-    "city": "Gijón",
-    "country": "Spain",
-    "organizer": "Fundación TAC / Ayuntamiento de Gijón",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.",
-    "selected": false
-  },
-  {
-    "date": "2020-02",
-    "year": "2020",
-    "event": "Jornadas inspiracionales de talento — IES Monte Naranco",
-    "session": "Orientación y talento en ciberseguridad",
-    "city": "Oviedo",
-    "country": "Spain",
-    "organizer": "INCIBE",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV histórico de septiembre de 2022 identifica este centro entre las actividades de febrero de 2020. Fecha exacta y título pendientes de corroboración.",
-    "selected": false
-  },
-  {
-    "date": "2020-02",
-    "year": "2020",
-    "event": "Jornadas inspiracionales de talento — IES Trinidad Arroyo",
-    "session": "Orientación y talento en ciberseguridad",
-    "city": "Palencia",
-    "country": "Spain",
-    "organizer": "INCIBE",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.",
-    "selected": false
-  },
-  {
-    "date": "2020-02",
-    "year": "2020",
-    "event": "Jornadas inspiracionales de talento — Universidad de Salamanca",
-    "session": "Orientación y talento en ciberseguridad",
-    "city": "Salamanca",
-    "country": "Spain",
-    "organizer": "INCIBE / Departamento de Matemáticas",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV histórico de septiembre de 2022 recoge esta actividad en el departamento de Matemáticas. No se dispone aún de un programa público.",
-    "selected": false
-  },
-  {
     "date": "2019-11-07",
     "year": "2019",
     "event": "I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — UAM",
@@ -1871,32 +1626,6 @@
         "https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/"
       ]
     ]
-  },
-  {
-    "date": "2019-09-17",
-    "year": "2019",
-    "event": "I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — Cáceres",
-    "session": "Oportunidades profesionales en Ciberseguridad",
-    "city": "Cáceres",
-    "country": "Spain",
-    "organizer": "Guardia Civil / Universidad de Extremadura",
-    "type": "Listed speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Original dated presentation (personal archive)",
-    "people": "",
-    "summary": "The original signed presentation, attached to correspondence dated 23 September 2019, names Juan Delfín Peláez Álvarez and the I Liga de Retos en el Ciberespacio; its filename specifies Cáceres, 17 September 2019. Public reporting confirms the competition and the participation of the University of Extremadura. The private presentation is not published; actual delivery has not been independently confirmed.",
-    "sources": [
-      [
-        "CUGC — competition context",
-        "https://cugc.es/noticias/noticias-por-categoria/investigacion/item/207-national-cyberleague-2019.html"
-      ],
-      [
-        "Report on University of Extremadura team",
-        "https://onbranding.es/national-cyberleague-eclipse-caceres-ganador-legal/"
-      ]
-    ],
-    "selected": false
   },
   {
     "date": "2019-07-04",
@@ -2105,23 +1834,6 @@
     ],
     "summary": "The Summer BootCamp brought policy makers and cybersecurity professionals to León for international training organised by INCIBE and the Organization of American States. The detailed schedule for the Spanish-language policy group names me as the instructor for its introductory cybersecurity workshop. It identifies the group, the workshop code and the session’s place in the programme. The linked schedule is the public evidence for this teaching assignment.",
     "selected": true
-  },
-  {
-    "date": "2018-07-16",
-    "year": "2018",
-    "event": "International Cybersecurity Summer BootCamp 2018",
-    "session": "Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "INCIBE / OAS",
-    "type": "Workshop instructor",
-    "role": "INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Published programme (personal archive)",
-    "people": "",
-    "summary": "The official detailed agenda retained in the personal archive assigns Juan Delfín Peláez to Group 14, Policy Makers, intensive level 1, on Monday 16 July 2018, 10:30–13:00. Separate session from T41 on 23 July. Public copy of the group 14 agenda not currently accessible.",
-    "sources": [],
-    "selected": false
   },
   {
     "date": "2018-06-01",
@@ -2368,83 +2080,6 @@
     "selected": false
   },
   {
-    "date": "2017-03-19",
-    "year": "2017",
-    "event": "Curso Las TIC y la Ciberseguridad",
-    "session": "Las TIC y la Ciberseguridad (25 h; duración indicada en CV)",
-    "city": "Castilla y León",
-    "country": "Spain",
-    "organizer": "ECLAP — Junta de Castilla y León",
-    "type": "Guest lecturer",
-    "role": "INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV de septiembre de 2022 registra el curso de 25 horas con fecha 19/03/2017. La antigua ficha institucional no se ha podido recuperar; duración y función docente pendientes de acreditación independiente.",
-    "selected": false
-  },
-  {
-    "date": "2017-01-27",
-    "year": "2017",
-    "event": "Sh3llCON — Foro de Ciberseguridad para Directivos",
-    "session": "Intervención en Congreso de Seguridad Informática Sh3llCON (título no recuperado)",
-    "city": "Cantabria",
-    "country": "Spain",
-    "organizer": "Sh3llCON",
-    "type": "Speaker",
-    "role": "Ponencia indicada en el CV antiguo de 2021",
-    "topic": "Cybersecurity education",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El anexo del CV histórico de 2021 identifica literalmente una ponencia el 27/01/2017 en Sh3llCON, Cantabria, y conserva la antigua dirección de un foro para directivos. También existe un archivo documental en Drive llamado «028-CongresoSh3llcon-JuanP.pdf», pero su texto no ha podido extraerse ni corroborarse con el programa público. Pendiente de recuperar título de charla y programa.",
-    "selected": false
-  },
-  {
-    "date": "2016-12-01/2016-12-04",
-    "year": "2016",
-    "event": "CyberCamp 2016 — organización del evento",
-    "session": "Colaboración en la organización de CyberCamp 2016",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "INCIBE",
-    "type": "Event organiser",
-    "role": "Colaborador de organización acreditado con certificado INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Institutional certificate (personal archive)",
-    "people": "",
-    "sources": [],
-    "summary": "Certificado emitido por INCIBE el 11 de enero de 2017 y conservado en el Drive personal: acredita la participación de Juan Delfín Peláez Álvarez en la organización de CyberCamp 2016, los días 1 a 4 de diciembre de 2016, por 15 horas. El certificado no se reproduce en abierto por contener datos personales.",
-    "selected": false
-  },
-  {
-    "date": "2016-11-24",
-    "year": "2016",
-    "event": "Jornada SIGECO sobre resiliencia y cadena de suministro",
-    "session": "La resiliencia en la cadena de suministros e interdependencias",
-    "city": "Tres Cantos (Madrid)",
-    "country": "Spain",
-    "organizer": "SIGECO / Ayuntamiento de Tres Cantos / Continuam",
-    "type": "Speaker",
-    "role": "Ponencia recogida en dos currículums históricos",
-    "topic": "Cyber risk",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [
-      [
-        "Instituto de Continuidad — histórico de conferencias",
-        "https://institutodecontinuidad.es/conferencias/"
-      ],
-      [
-        "Red Seguridad n.º 75 — agenda de 2016, p. 82",
-        "https://revista.redseguridad.com/075/82/"
-      ]
-    ],
-    "summary": "Los currículums históricos de 2021 y septiembre de 2022 registran esta ponencia. El histórico público del Instituto de Continuidad y la agenda de Red Seguridad n.º 75, página 82, corroboran la fecha de la jornada, el 24 de noviembre de 2016, y sus organizadores. Las fuentes públicas recuperadas no identifican nominalmente al ponente; la atribución procede de los CV y del recuerdo del autor. El programa original de SIGECO no se ha podido recuperar.",
-    "selected": false
-  },
-  {
     "date": "2016-11-04",
     "year": "2016",
     "event": "II Edición LexDatum — Derecho para profesionales de la informática",
@@ -2534,28 +2169,6 @@
       ]
     ],
     "summary": "",
-    "selected": false
-  },
-  {
-    "date": "2015-11-27/2015-11-29",
-    "year": "2015",
-    "event": "CyberCamp 2015 — organización del evento",
-    "session": "Colaboración en la organización de CyberCamp 2015",
-    "city": "Madrid",
-    "country": "Spain",
-    "organizer": "INCIBE",
-    "type": "Event organiser",
-    "role": "Colaborador de organización acreditado con certificado INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Institutional certificate (personal archive)",
-    "people": "",
-    "sources": [
-      [
-        "Contemporary report on CyberCamp locations",
-        "https://novaciencia.es/malaga-acogera-cybercamp-el-evento-de-ciberseguridad-del-incibe/"
-      ]
-    ],
-    "summary": "INCIBE certificate dated 14 December 2015 confirms 20 hours of attendance and event organisation on 27–29 November 2015. The event took place in Madrid; the certificate was issued in León. The certificate is retained privately and does not establish a speaking role.",
     "selected": false
   },
   {
