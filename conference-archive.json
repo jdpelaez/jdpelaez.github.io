@@ -578,6 +578,32 @@
     "selected": false
   },
   {
+    "date": "2024-10-09",
+    "year": "2024",
+    "event": "Asturias Data Center — Impulsando el futuro digital de Asturias",
+    "session": "Panel 4: Ciberseguridad",
+    "city": "Mieres (Asturias)",
+    "country": "Spain",
+    "organizer": "Cluster TIC Asturias",
+    "type": "Panellist",
+    "role": "Responsable del Sector Estratégico Financiero y TIC, INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme",
+    "people": "Miguel Lubián (CIES/Seresco), Adolfo Pérez (Duro Felguera), David López (Ricoh), Juan Partearroyo (Llool), Marco Prieto (ASAC), Miguel Calvo (Treelogic), Xabier Mitxelena (Cybasque)",
+    "summary": "Seresco’s announcement dated 7 October 2024 names Juan D. Peláez as a participant in Panel 4 at the Edificio de Investigación, Campus de Mieres, Universidad de Oviedo, scheduled for 9 October. The announcement establishes the scheduled role; actual delivery has not been independently confirmed.",
+    "sources": [
+      [
+        "Seresco — announcement and panel details",
+        "https://seresco.es/seresco/seresco-en-asturias-data-center-impulsando-el-futuro-digital-de-asturias/"
+      ],
+      [
+        "Seresco — public LinkedIn announcement",
+        "https://es.linkedin.com/posts/seresco_seresco-cies-gruposeresco-activity-7249074653321715712-pqTC"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2024-09-13",
     "year": "2024",
     "event": "Apertura de los convenios de colaboración INCIBE–Universidad de Zaragoza",
@@ -724,11 +750,11 @@
     "people": "",
     "sources": [
       [
-        "Source",
+        "Official programme, page 9",
         "https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2024.pdf#page=9"
       ]
     ],
-    "summary": "",
+    "summary": "The official programme lists Juan Delfín (INCIBE) on Tuesday 18 June, 10:40–11:20, in Panel 4, Aula 7 (streaming).",
     "selected": false
   },
   {
@@ -988,7 +1014,7 @@
   {
     "date": "2023-06-21",
     "year": "2023",
-    "event": "C1b3rwall",
+    "event": "C1b3rWall 2023",
     "session": "Iniciación a retos de ciberseguridad tipo CTF de gestión de incidentes",
     "city": "Ávila",
     "country": "Spain",
@@ -1000,11 +1026,15 @@
     "people": "",
     "sources": [
       [
-        "Source",
+        "Official programme, page 20",
+        "https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2023.pdf#page=20"
+      ],
+      [
+        "Speaker announcement",
         "https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-ctf-gesti%C3%B3ndeincidentes-activity-7075394436142145536-hMLm"
       ]
     ],
-    "summary": "",
+    "summary": "The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–12:40 for Retos de ciberseguridad tipo CTF de gestión de incidentes. His public announcement identifies the same session and mentions returning as a speaker. Earlier editions have not yet been individually verified.",
     "selected": false
   },
   {
