@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-11",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.",
-  "contributions": 101,
-  "distinct_event_series_and_editions": 93,
+  "contributions": 105,
+  "distinct_event_series_and_editions": 97,
   "selected": 9,
   "by_year": {
     "2008": 1,
@@ -16,14 +16,14 @@
     "2021": 3,
     "2022": 9,
     "2023": 14,
-    "2024": 22,
-    "2025": 7,
+    "2024": 23,
+    "2025": 10,
     "2026": 9
   },
   "by_evidence": {
     "Announced programme in contemporary press": 1,
     "Archived organiser speaker biography": 1,
-    "Documented participation": 45,
+    "Documented participation": 47,
     "Historical CV (self-reported)": 8,
     "Institutional certificate (personal archive)": 2,
     "Original dated presentation (personal archive)": 1,
@@ -34,32 +34,34 @@
     "Speaker’s public account": 5,
     "Published programme (personal archive)": 1,
     "Selected proposal and original presentation": 1,
-    "Correspondence and teaching material (personal archive)": 2
+    "Correspondence and teaching material (personal archive)": 2,
+    "Scheduled invitation and original presentation (personal archive)": 1,
+    "Public agenda and original presentation": 1
   },
   "by_type": {
     "Event organiser": 2,
     "Guest lecturer": 8,
     "Institutional opening": 4,
-    "Listed speaker": 3,
-    "Media interview": 4,
+    "Listed speaker": 5,
+    "Media interview": 5,
     "Moderator": 2,
     "Opening speaker": 5,
     "Panellist": 21,
-    "Speaker": 44,
+    "Speaker": 45,
     "Workshop instructor": 8
   },
   "by_country": {
-    "Spain": 101
+    "Spain": 105
   },
   "by_topic": {
     "Artificial intelligence": 2,
     "Awareness and skills": 24,
     "Critical infrastructure": 1,
     "Cyber risk": 10,
-    "Cybersecurity education": 26,
+    "Cybersecurity education": 28,
     "Digital forensics and threat analysis": 3,
-    "Digital operational resilience": 5,
-    "Financial cybersecurity": 12,
+    "Digital operational resilience": 6,
+    "Financial cybersecurity": 13,
     "Fraud prevention": 4,
     "Identity and access management": 1,
     "Incident response": 4,
