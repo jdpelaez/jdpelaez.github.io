@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-91 entries. Updated 11 December 2026.
+93 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -392,13 +392,15 @@ Burgos / online · Spain · CIFP Juan de Colonia · Workshop instructor · Técn
 
 [Source](https://juandecolonia.es/wp-content/uploads/2023/05/anuario2021-22.pdf#page=24)
 
-## 2022-05 · OSINTomático Conference 2022
+## 2022-05-21 · OSINTomático Conference 2022
 
 Academia Hacker INCIBE
 
-Madrid · Spain · OSINTomático · Speaker · INCIBE · Cybersecurity education · Published programme
+Madrid · Spain · OSINTomático · Speaker · INCIBE · Cybersecurity education · Documented participation
 
-[Source](https://recuperadata.com/noticias/osintomatico-2022.html)
+El anuncio del organizador identifica nominalmente al ponente y describe la presentación de Academia Hacker INCIBE y un ejercicio práctico OSINT. La crónica pública de Pino Penilla Marquínez confirma su intervención durante la segunda jornada del congreso, celebrado los días 20 y 21 de mayo de 2022.
+
+[Source](https://recuperadata.com/noticias/osintomatico-2022.html) · [Anuncio del organizador](https://t.me/s/cyberhunteracademy/269) · [Crónica de la segunda jornada](https://es.linkedin.com/posts/pinopenillamarquinez_osint-osintomaticon22-activity-6933833334380769280-e2yN)
 
 ## 2022 · Challenge CTF Ciberseguridad Veridas
 
@@ -476,13 +478,15 @@ Valladolid · Spain · Universidad de Valladolid · Speaker · Experto en Cibers
 
 [Source](https://www.coiim.es/app/uploads/2022/08/Revista-Tesla-21.pdf#page=80)
 
-## 2019-02 · Universitat de Lleida outreach to four secondary schools
+## 2019-02-18/2019-02-20 · Universitat de Lleida outreach to four secondary schools
 
 Privacitat i seguretat a internet
 
 Lleida and Almacelles · Spain · Universitat de Lleida and INCIBE · Guest lecturer · Expert en ciberseguretat de l’INCIBE · Cybersecurity education · Documented participation
 
-[Source](https://www.eps.udl.cat/export/sites/Eps/docs/info_eps/memo_activitats_eps/Memoria-dactivitats-Any-2018-2019.pdf)
+La prensa local del 19 de febrero y las noticias institucionales de la UdL documentan una serie de sesiones prácticas de dos horas, dirigida a más de 150 estudiantes de cuatro centros. El lunes 18 comenzó en la EPS con el Institut Samuel Gili i Gaya; el martes 19 continuó con estudiantes de ese centro, Torre Vicens y La Mitjana; el miércoles 20 estaba prevista la sesión en el IES Canigó de Almacelles. Se conserva como una única serie formativa para evitar duplicidades, sin asumir el número exacto de sesiones individuales.
+
+[Source](https://www.eps.udl.cat/export/sites/Eps/docs/info_eps/memo_activitats_eps/Memoria-dactivitats-Any-2018-2019.pdf) · [Noticia oficial UdL con fotografía](https://www.udl.cat/ca/serveis/oficina/Noticies/Consells-i-eines-per-a-joves-per-navegar-amb-seguretat-a-la-xarxa/) · [Escuela Politécnica Superior](https://www.eps.udl.cat/ca/noticies/LEPS-i-INCIBE-organitzen-sessions-sobre-ciberseguretat-adrecades-als-alumnes-dinstituts-de-Lleida/) · [Lleida Diari — calendario y fotografía](https://lleidadiari.cat/udl-dona-consells-eines-joves-navegar-seguretat-xarxa/)
 
 ## 2019-02 · CITECH — Foro tecnológico
 
@@ -861,3 +865,23 @@ Online · Spain · Universidad de León / Ministerio de Defensa · Guest lecture
 La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.
 
 [Ficha institucional ULE](https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909)
+
+## 2019-11-07 · I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — UAM
+
+Empleabilidad
+
+Madrid · Spain · Guardia Civil / Instituto de Ciencias Forenses y de la Seguridad, UAM · Speaker · INCIBE · Awareness and skills · Published programme
+
+El programa oficial del ICFS de la Universidad Autónoma de Madrid identifica nominalmente a Juan Delfín Peláez Álvarez como ponente de INCIBE de 11:30 a 12:00. El programa acredita la intervención prevista en esta sede de la primera liga.
+
+[Programa oficial ICFS-UAM](https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/)
+
+## 2026 · Los nuevos desafíos de la seguridad digital — Ethic y Meta
+
+Debate sobre fraude digital y colaboración público-privada
+
+Spain · Ethic / Meta · Panellist · INCIBE · Fraud prevention · Documented participation
+
+La crónica de Ethic documenta la intervención de Juan Delfín Peláez sobre prevención del fraude digital, detección proactiva y cooperación entre entidades. La fecha exacta de celebración no ha sido recuperada; se consigna el año de publicación de la crónica.
+
+[Crónica y vídeo de Ethic](https://ethic.es/nuevos-desafios-seguridad-digital)
