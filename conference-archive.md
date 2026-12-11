@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-110 entries. Updated 12 December 2026.
+111 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -249,9 +249,9 @@ I gave the closing talk at the first Congreso de Hackers in Segovia. I outlined 
 
 Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable online
 
-Málaga · Spain · Edufinet and Fundación Unicaja · Speaker · INCIBE · Financial cybersecurity · Published programme
+Málaga · Spain · Edufinet and Fundación Unicaja · Speaker · INCIBE · Financial cybersecurity · Documented participation
 
-[Source](https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3)
+[Source](https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3) · [Recorded conference presentation](https://www.youtube.com/watch?v=zgzgL680Ats)
 
 ## 2024-11-11/2024-11-27 · Programa Interuniversitario de la Experiencia — 2024/25
 
@@ -568,6 +568,16 @@ Session participants: Santiago Requejo (Policía Nacional), David Martínez (Gua
 The contemporary announcement assigns Juan Delfín of INCIBE the session from 10:30 to 12:30 on 11 January 2023 at Teatro Jesús Santiago Panero. The February retrospective confirms the initiative took place and names him among its experts. The related Toro session is not counted separately without a specific attribution.
 
 [Contemporary programme — Zamora News](https://www.zamoranews.com/provincia/revista-vive-zamora-organiza/20230109203548233065.amp.html) · [Retrospective report — Zamora News](https://www.zamoranews.com/articulo/provincia/revista-vive-zamora-regresa-quinta-edicion-ejemplo-emprendimiento-mundo-rural/20230214113247236146.html)
+
+## 2022-11-22 · AVANTE 2022 — CEEI Asturias
+
+Estrategia de ciberseguridad, aliada para el crecimiento
+
+Online · Spain · CEEI Asturias · Speaker · Gabinete de Dirección, INCIBE · Cyber risk · Documented participation
+
+The 2022 annual report lists this seminar among six completed AVANTE growth-programme sessions and attributes it to Juan Delfín (INCIBE). The programme's expert roster identifies Juan Delfín Peláez.
+
+[CEEI annual report 2022 (p. 38)](https://www.ceei.es/files/doc/taf/memoria_ceei_espanol_2022.pdf#page=38) · [Official AVANTERS roster](https://ceeiasturias.es/avante/?r=r7uo1k4o6s06pwc83ea7)
 
 ## 2022-11-15 · Presentación Nodo Seguridad de la Información de Asturias
 
