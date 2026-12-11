@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-103 entries. Updated 11 December 2026.
+99 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -424,17 +424,6 @@ La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y
 
 Prueba adicional: presentación original firmada por Juan Delfín Peláez, creada el 11/11/2021 (archivo personal).
 
-## 2021-07-07/2021-07-22 · CyberOps Associate — curso de extensión universitaria ULE 2021
-
-Curso preparatorio para Cisco Certified CyberOps Associate
-
-León / online · Spain · Universidad de León · Guest lecturer · Profesor del curso de extensión universitaria (ULE) · Cybersecurity education · Published programme
-
-Session participants: Ángel Manuel Guerrero Higueras; Pedro Juan Roig Roig; Alejandro Díez Rodríguez
-
-La ficha institucional de la ULE identifica expresamente a Juan Delfín Peláez Álvarez como miembro del profesorado del curso desarrollado del 7 al 22 de julio de 2021. La duración global de la actividad fue de 72 horas, sin desglose público de horas individuales de cada docente.
-
-[Ficha oficial de extensión universitaria](https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2200) · [Folleto original ULE](https://actividadesextensionuniversitaria.unileon.es/files/Cyber_Ops.pdf)
 
 ## 2021-04-05 · MIOTI – Máster IoT, Ecosystem Ciberseguridad
 
@@ -850,15 +839,6 @@ La hemeroteca de webinars del organizador registra nominalmente a Juan Delfín P
 
 [Hemeroteca del organizador](https://www.economistjurist.es/hemeroteca-webinar/)
 
-## 2023-02-13/2023-04-17 · CyberOps Associate — tercera edición ULE
-
-Curso preparatorio para Cisco Certified CyberOps Associate
-
-León · Spain · Universidad de León · Guest lecturer · University of León · Cybersecurity education · Published programme
-
-La ficha institucional del curso concluido identifica a Juan Delfín Peláez Álvarez como codirector y docente. El programa consta de 80 horas totales (36 de clase y 44 de trabajo autónomo); no se atribuyen todas las horas al profesor.
-
-[Ficha institucional ULE](https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2629)
 
 ## 2020-02-17/2020-06-17 · Curso técnico especialista en Ciberseguridad
 
@@ -939,24 +919,6 @@ Pamplona · Spain · Confederación Empresarial Navarra / Guardia Civil / INCIBE
 The organiser's account of 21 March 2024 confirms a technical presentation by Juan Delfín from INCIBE at the CEN headquarters. Separate event from the April workshop.
 
 [Organiser report and photographs](https://www.cen.es/2024/03/21/la-confederacion-empresarial-navarra-guardia-civil-incibe-y-fundacion-hermes-se-unen-en-el-proyecto-athenea-para-fortalecer-la-ciberseguridad-de-las-pymes/)
-
-## 2024-10-14/2024-12-13 · CyberOps Associate — cuarta edición ULE
-
-Cisco Certified CyberOps Associate preparatory course
-
-León · Spain · Universidad de León · Guest lecturer · Certified lecturer · Cybersecurity education · Institutional certificate (personal archive)
-
-Certificate of participation as lecturer issued by ULE in May 2025. The course ran from 14 October to 13 December 2024, with 80 hours of total course duration; individual teaching hours are not inferred. Certificate retained privately.
-
-
-
-## 2024-10-14/2024-12-13 · CyberOps Associate para profesores — primera edición ULE
-
-Cisco Certified CyberOps Associate preparatory course for teachers
-
-León · Spain · Universidad de León · Guest lecturer · Certified lecturer · Cybersecurity education · Institutional certificate (personal archive)
-
-Separate first edition for teachers; certificate of participation as lecturer issued by ULE in May 2025. Course duration 80 hours; individual teaching hours are not inferred. Certificate retained privately.
 
 
 
