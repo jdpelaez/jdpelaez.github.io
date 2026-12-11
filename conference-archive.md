@@ -1,8 +1,8 @@
 # Conference archive
 
-Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
+Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-99 entries. Updated 11 December 2026.
+101 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -15,6 +15,18 @@ Session participants: Ana Gómez (BBVA), José Manuel Rivera García (Iberia Car
 I moderated a discussion with Ana Gómez of BBVA and José Manuel Rivera García of Iberia Cards about how financial institutions decide who can access a system and under what conditions. We looked at how conditional access changes when a supplier connects to a service, and how teams can judge whether their Zero Trust measures are working. The programme places our conversation in the identity and authentication track.
 
 [Speaker roster](https://ikn.es/cybersecurity-identification-speakers-2026/) · [Organizer’s panel announcement](https://es.linkedin.com/posts/ikn-spain_cyberidday26-identidaddigital-zerotrust-activity-7529172749580386304-ntBK)
+
+## 2026-10-09 · Los nuevos desafíos de la seguridad digital — Ethic y Meta
+
+Debate sobre fraude digital y colaboración público-privada
+
+Madrid · Spain · Ethic / Meta · Panellist · INCIBE · Fraud prevention · Documented participation
+
+Session participants: Miryam Hernández, Ricardo Gutiérrez, Julia Franz, Daniel Medianero
+
+The event took place on 9 October 2026, 10:15–12:15, at LOOM Salamanca, Madrid, according to the invitation and agenda retained in the personal archive. Ethic's subsequent public report and video confirm Juan Delfín Peláez's participation in the discussion on fraud prevention, proactive detection and cooperation between organisations. The event date is based on the private agenda, not the later publication date.
+
+[Ethic — public report and video](https://ethic.es/nuevos-desafios-seguridad-digital)
 
 ## 2026-06-16 · CyberSecurity Bank & Government España 2026
 
@@ -88,6 +100,36 @@ One year after DORA became applicable, Red Seguridad and Fundación Borredá con
 
 [Organizer magazine and named photo caption](https://revista.redseguridad.com/112/15/) · [Event report](https://www.redseguridad.com/actualidad/ciberseguridad/reglamento-dora-del-cumplimiento-a-la-resiliencia-estrategica_20260122.html)
 
+## 2026-01-16 · I Semiconductor Security Forum
+
+Mesa redonda sobre el ecosistema español de seguridad en semiconductores
+
+Murcia · Spain · Quantix Edge Security · Panellist · INCIBE · Sector cybersecurity · Speaker’s public account
+
+La SETT confirma la celebración del foro el 16 de enero de 2026. La publicación del ponente identifica su intervención en la mesa sobre el ecosistema español de seguridad en semiconductores, en representación de INCIBE.
+
+[SETT — crónica institucional](https://sett.gob.es/eventos/i-semiconductor-security-forum/) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-semiconductorsecurityforum-activity-7418002109670854657-eXg-)
+
+## 2025-12-03/2026-01-26 · Programa Interuniversitario de la Experiencia — 2025/26
+
+Gestiona tus contraseñas de manera segura y protege tus cuentas de usuarios
+
+León · Spain · Universidad de León · Guest lecturer · University extension lecturer · Awareness and skills · Correspondence and teaching material (personal archive)
+
+Four scheduled sessions on 3 and 10 December 2025 and 19 and 26 January 2026; correspondence in January and December 2026 confirms teaching of the module. Counted as one teaching series, with year assigned to its start. Private correspondence and teaching materials are not published.
+
+Evidence retained privately; no public link available.
+
+## 2025-11-26 · Data Bank 2025
+
+IA, Ciberseguridad y Resiliencia en la Banca: impacto 2025-2026
+
+Madrid · Spain · iKN Spain · Speaker · INCIBE · Financial cybersecurity · Published programme
+
+El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista.
+
+[Programa de OPPLUS](https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/) · [Ponentes iKN](https://www.revolutionbanking.es/data-bank-speakers-2025/)
+
 ## 2025-11-25 · Open Class, CSIC postgraduate training
 
 Concienciación en ciberseguridad en contextos científicos y avanzados
@@ -104,7 +146,7 @@ Madrid · Spain · ADECOSE · Panellist · Responsable del Sector Estratégico F
 
 [Programme](https://www.adecose.com/wp-content/uploads/2025/06/Programa-XXX-Foro.pdf) · [Announcement](https://pymeseguros.com/adecose-celebrar%C3%A1-el-xxx-foro-de-gesti%C3%B3n-de-corredur%C3%ADas-y-la-cena-anual-2025-el-26-de-junio)
 
-## 2025-06-24 · I Congreso de Fraude Digital y Lucha contra la Ciberestafa
+## 2025-06-19 · I Congreso de Fraude Digital y Lucha contra la Ciberestafa
 
 Apertura institucional
 
@@ -112,7 +154,19 @@ Madrid · Spain · Asociación Española de Empresas Contra el Fraude · Institu
 
 Session participants: Jorge Hernández (AEECF)
 
-[Source](https://asociacioncontraelfraude.com/exito-rotundo-del-i-congreso-de-fraude-digital-y-lucha-contra-la-ciberestafa/)
+The organiser's report published Tuesday 24 June 2025 describes the congress as having taken place the preceding Thursday, 19 June. The official recording confirms the institutional opening. Event date inferred from the retrospective, not the publication date.
+
+[Source](https://asociacioncontraelfraude.com/exito-rotundo-del-i-congreso-de-fraude-digital-y-lucha-contra-la-ciberestafa/) · [Official recording of the institutional welcome](https://www.youtube.com/watch?v=8In6ZKzYDUE) · [Independent press report](https://www.elconfidencialdigital.com/articulo/eca-an/aeecf-celebra-exito-i-congreso-fraude-digital-lucha-ciberestafa-madrid/202506301002211282518.html)
+
+## 2025-03-13 · Cybersecurity: Bank, Insurance & Finance Summit 2025
+
+Panel 8 — cumplimiento normativo DORA y NIS2 y entornos multicloud/híbridos
+
+Spain · Spain · MICE Global Solutions · Panellist · INCIBE · Financial cybersecurity · Documented participation
+
+La publicación del ponente y la crónica de otro participante confirman su intervención en el panel 8. El moderador Luis Battistello y GMV confirman la fecha del 13 de marzo de 2025.
+
+[Crónica del participante Luis Alfonso Rodríguez](https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO) · [Moderador del panel](https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY) · [Fecha — GMV](https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance)
 
 ## 2025-01-22 · Jornada de Ciberseguridad en el Sector Financiero
 
@@ -150,14 +204,6 @@ Madrid · Spain · iKN Spain · Speaker · Responsable del Sector Estratégico F
 
 [Source](https://ikn.es/cybersecurity-amp-identification-speakers-2024/)
 
-## 2024-11-14 · VII Congreso de Educación Financiera de Edufinet
-
-Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable online
-
-Málaga · Spain · Edufinet and Fundación Unicaja · Speaker · INCIBE · Financial cybersecurity · Published programme
-
-[Source](https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3)
-
 ## 2024-11-14 · I Congreso de Hackers
 
 Principales riesgos y amenazas en ciberseguridad
@@ -168,6 +214,24 @@ I gave the closing talk at the first Congreso de Hackers in Segovia. I outlined 
 
 [Organizer retrospective and gallery](https://congresodehackers.es/resumen-congreso-de-hackers-2024/)
 
+## 2024-11-14 · VII Congreso de Educación Financiera de Edufinet
+
+Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable online
+
+Málaga · Spain · Edufinet and Fundación Unicaja · Speaker · INCIBE · Financial cybersecurity · Published programme
+
+[Source](https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3)
+
+## 2024-11-11/2024-11-27 · Programa Interuniversitario de la Experiencia — 2024/25
+
+Ciberseguridad para seniors
+
+León · Spain · Universidad de León · Guest lecturer · University extension lecturer · Awareness and skills · Correspondence and teaching material (personal archive)
+
+Six teaching hours reported in correspondence with programme management in February 2025; workshop materials retained privately. Counted as one teaching series, not individual classes.
+
+Evidence retained privately; no public link available.
+
 ## 2024-10-17 · I Jornada de Regulación Financiera (elEconomista)
 
 Operational resilience in finance and the arrival of DORA (topic)
@@ -175,14 +239,6 @@ Operational resilience in finance and the arrival of DORA (topic)
 Spain · elEconomista · Opening speaker · INCIBE · Digital operational resilience · Speaker’s public account
 
 [Source](https://es.linkedin.com/posts/juan-pelaez-alvarez_bancodeespa%C3%B1a-dora-ciberresiliencia-activity-7252283381927845888-MxtB)
-
-## 2024-09-13 · BlackWall Zaragoza
-
-INCIBE services for SMEs (topic)
-
-Zaragoza · Spain · Asociación Blockchain Zaragoza, Universidad de Zaragoza y SherpaTribe · Speaker · INCIBE · Awareness and skills · Speaker’s public account
-
-[Source](https://es.linkedin.com/posts/juan-pelaez-alvarez_blackwall-blockchain-sherpatribe-activity-7240448642673725441-mTyA)
 
 ## 2024-09-13 · Apertura de los convenios de colaboración INCIBE–Universidad de Zaragoza
 
@@ -193,6 +249,44 @@ Zaragoza · Spain · Universidad de Zaragoza and INCIBE · Institutional opening
 Session participants: Lorena Galindo Casbas (Universidad de Zaragoza)
 
 [Source](https://i3a.unizar.es/es/actualidad/acto-de-apertura-convenios-de-colaboracion-incibe-y-la-universidad-de-zaragoza)
+
+## 2024-09-13 · BlackWall Zaragoza
+
+INCIBE services for SMEs (topic)
+
+Zaragoza · Spain · Asociación Blockchain Zaragoza, Universidad de Zaragoza y SherpaTribe · Speaker · INCIBE · Awareness and skills · Speaker’s public account
+
+[Source](https://es.linkedin.com/posts/juan-pelaez-alvarez_blackwall-blockchain-sherpatribe-activity-7240448642673725441-mTyA)
+
+## 2024-09 · Jornada de Tarlogic sobre DORA y TLPT
+
+Marco normativo DORA y pruebas de penetración basadas en amenazas
+
+Spain · Spain · Tarlogic Security · Speaker · INCIBE · Financial cybersecurity · Documented participation
+
+La crónica del organizador, fechada el 25/09/2024, identifica al ponente de INCIBE junto a Silvia Senabre, del Banco de España, e incluye una fotografía. No se ha confirmado el día exacto de celebración.
+
+[Crónica y fotografías del organizador](https://www.tarlogic.com/es/actualidad/bancos-aseguradoras-pruebas-externas-estructuras-ciberseguridad/)
+
+## 2024-07-08 · Seminario de ciberseguridad universitaria
+
+NIS2 y medidas de gestión de riesgos de ciberseguridad
+
+Salamanca · Spain · Fundación General de la Universidad de Salamanca · Speaker · INCIBE · Cyber risk · Documented participation
+
+La crónica de Antonio Arias del 13/07/2024 identifica la intervención de Juan Delfín Peláez Álvarez durante el seminario del 8 de julio. Incluye fotografía con Juan Antonio González y Javier Candau en remoto, además de material de la presentación.
+
+[Crónica y fotografías](https://fiscalizacion.es/2024/07/13/ciberseguriad-esperanza/)
+
+## 2024-07-04 · Webinar Economist & Jurist
+
+Inteligencia artificial y ciberseguridad
+
+Online · Spain · Economist & Jurist · Speaker · INCIBE · Artificial intelligence · Documented participation
+
+La hemeroteca de webinars del organizador registra nominalmente a Juan Delfín Peláez Álvarez y Eduardo Novella como ponentes de la sesión del 4 de julio de 2024.
+
+[Hemeroteca del organizador](https://www.economistjurist.es/hemeroteca-webinar/)
 
 ## 2024-06-24 · Cuenta atrás para el Reglamento DORA: cómo ayudar a las entidades a estar preparadas
 
@@ -238,6 +332,16 @@ Session participants: Alberto J. Tapia Hermida
 
 [Official programme](https://ciadig.strategipp.es/wp-content/uploads/2024/04/Agenda_EncuentroAcademicos-2-1.pdf#page=2) · [Panellist’s account](https://ajtapia.com/2024/04/ciberseguridad-juridico-financiera-i-encuentro-de-academicos-sobre-ciberseguridad-y-derecho-organizado-por-el-incibe-en-leon-los-dias-4-y-5-de-abril-de-2024/)
 
+## 2024-03-21 · Proyecto ATHENEA — jornada técnica inaugural
+
+Technical talk on cybersecurity for SMEs (topic)
+
+Pamplona · Spain · Confederación Empresarial Navarra / Guardia Civil / INCIBE / Fundación Hermes · Speaker · INCIBE · Awareness and skills · Documented participation
+
+The organiser's account of 21 March 2024 confirms a technical presentation by Juan Delfín from INCIBE at the CEN headquarters. Separate event from the April workshop.
+
+[Organiser report and photographs](https://www.cen.es/2024/03/21/la-confederacion-empresarial-navarra-guardia-civil-incibe-y-fundacion-hermes-se-unen-en-el-proyecto-athenea-para-fortalecer-la-ciberseguridad-de-las-pymes/)
+
 ## 2024-03-12 · Cybersecurity: Bank, Insurance & Finance Summit 2024
 
 National cybersecurity coordination (topic)
@@ -255,6 +359,16 @@ Cybersecurity trends in Spanish businesses (topic)
 Spain · Commvault · Speaker · Responsable del Sector Estratégico Financiero y TIC en INCIBE-CERT · Cyber risk · Documented participation
 
 [Source](https://noticias.ai/ia-toma-protagonismo-shift-evento-commvault-sobre-ciberresiliencia/)
+
+## 2024-01-30 · I Cyber Resilience Forum
+
+Cyber resilience, business continuity, cyber crisis management, DORA and NIS2 (event themes)
+
+Madrid · Spain · ISMS Forum · Listed speaker · Responsable del Sector Estratégico Financiero y TIC, INCIBE · Digital operational resilience · Published programme
+
+The organiser's retrospective event page lists Juan Delfín among the speakers and includes his professional biography and photograph. The forum was held on 30 January 2024 at Espacio Bertelsmann, Madrid. Individual session title and actual delivery have not been independently recovered.
+
+[Official ISMS Forum event and speaker profile](https://master.ismsforum.es/evento/i-cyber-resilience-forum/)
 
 ## 2023-11-29 · Ciberseguridad: protegiendo nuestro futuro digital (EL PAÍS / BBVA)
 
@@ -283,6 +397,16 @@ Cyber threats and the role of public procurement (interview topic)
 Spain · AsturCON.tech and Conecta Industria · Media interview · Ingeniero informático experto en ciberseguridad de INCIBE · Cyber risk · Documented participation
 
 [Source](https://www.conectaindustria.es/articulo/innovacion/incibe-gestiono-ano-pasado-88-ciberamenazas-mas-que-2021-que-va-incrementa-10/20231207131341010872.html)
+
+## 2023-06-28 · Proactivanet Day 2023
+
+Cybersecurity (topic)
+
+Gijón · Spain · Proactivanet · Speaker · INCIBE · Cybersecurity education · Documented participation
+
+An organiser post shared by the speaker describes his live intervention on cybersecurity at Spaces in Gijón. The LinkedIn activity ID encodes 28 June 2023 as the publication date; the live-event wording supports this as the likely event date. Exact title and date from an independent programme are not confirmed.
+
+[Organiser post shared by the speaker](https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV)
 
 ## 2023-06-21 · C1b3rwall
 
@@ -338,6 +462,16 @@ Session participants: Miguel A. Lubián (moderator), Cristina Muñoz-Aycuens
 
 [Source](https://clustertic.net/evento/oportunidades-de-financiacion-de-empresas-tic-copy/)
 
+## 2023-02-23 · Taller de hacking ético — EPS Linares, Universidad de Jaén
+
+Hacking ético para estudiantes de Telecomunicaciones
+
+Linares (Jaén) · Spain · Escuela Politécnica Superior de Linares / INCIBE · Workshop instructor · INCIBE · Cybersecurity education · Speaker’s public account
+
+The speaker's contemporaneous public post confirms delivery of the workshop to telecommunications students. The date is the LinkedIn publication date (23 February 2023); the exact delivery date is not independently verified.
+
+[Speaker's public post](https://es.linkedin.com/posts/juan-pelaez-alvarez_hacking%C3%A9tico-activity-7034576045546553344-8Hk9)
+
 ## 2023-01-13 · Cyberworking 2023
 
 Presentación
@@ -354,13 +488,17 @@ Ponferrada · Spain · Cyberworking · Speaker · Gabinete de Dirección de INCI
 
 [Source](https://cyberworking.es/old/cyberworking-2023/)
 
-## 2022-11-15 · Presentación Nodo Seguridad de la Información de Asturias
+## 2023-01-11 · I Jornadas de seguridad en redes sociales — Bermillo de Sayago
 
-Situación actual de la Ciberseguridad en Asturias
+Seguridad en las redes sociales
 
-Gijón · Spain · Cluster TIC Asturias and Girol Consulting · Speaker · Gabinete de Dirección de INCIBE · Incident response · Published programme
+Bermillo de Sayago (Zamora) · Spain · Revista Vive Zamora · Speaker · INCIBE · Awareness and skills · Documented participation
 
-[Source](https://www.clustertic.net/wp-content/uploads/2022/11/Programa_Presentacion-Nodo-Seguridad-Informacion-de-Asturias-2.pdf#page=3)
+Session participants: Santiago Requejo (Policía Nacional), David Martínez (Guardia Civil)
+
+The contemporary announcement assigns Juan Delfín of INCIBE the session from 10:30 to 12:30 on 11 January 2023 at Teatro Jesús Santiago Panero. The February retrospective confirms the initiative took place and names him among its experts. The related Toro session is not counted separately without a specific attribution.
+
+[Contemporary programme — Zamora News](https://www.zamoranews.com/provincia/revista-vive-zamora-organiza/20230109203548233065.amp.html) · [Retrospective report — Zamora News](https://www.zamoranews.com/articulo/provincia/revista-vive-zamora-regresa-quinta-edicion-ejemplo-emprendimiento-mundo-rural/20230214113247236146.html)
 
 ## 2022-11-15 · Presentación Nodo Seguridad de la Información de Asturias
 
@@ -369,6 +507,14 @@ Juan Delfín Peláez – INCIBE / NODO Seguridad de la Información Asturias
 Gijón · Spain · Conecta Industria · Media interview · Gabinete de Dirección de INCIBE · Incident response · Documented participation
 
 [Recorded interview](https://www.youtube.com/watch?v=VO95hfl4IQo) · [Report](https://www.conectaindustria.es/tecnologia/videos-las-empresas-asturianas-se-unen-para-impulsar-la-seguridad-de-la-informacion/20221121163305009376.html)
+
+## 2022-11-15 · Presentación Nodo Seguridad de la Información de Asturias
+
+Situación actual de la Ciberseguridad en Asturias
+
+Gijón · Spain · Cluster TIC Asturias and Girol Consulting · Speaker · Gabinete de Dirección de INCIBE · Incident response · Published programme
+
+[Source](https://www.clustertic.net/wp-content/uploads/2022/11/Programa_Presentacion-Nodo-Seguridad-Informacion-de-Asturias-2.pdf#page=3)
 
 ## 2022-11-07 · V Congreso Nacional Antifraude
 
@@ -386,13 +532,15 @@ Pamplona · Spain · Universidad Pyme Navarra · Opening speaker · Miembro del 
 
 [Source](https://navarracapital.es/nos-jugamos-el-siglo-xxi-en-cinco-anos/)
 
-## 2022-05-05 · CIFP Juan de Colonia — curso de especialización CETI
+## 2022-07 · International Cybersecurity Summer BootCamp 2022
 
-Funciones de INCIBE y taller de hacking y retos CTF
+Caza de amenazas: Análisis de familias ransomware con leaks en hidden sites de TOR
 
-Burgos / online · Spain · CIFP Juan de Colonia · Workshop instructor · Técnico de INCIBE · Cybersecurity education · Documented participation
+León · Spain · INCIBE / OAS · Listed speaker · Selected workshop proposal · Digital forensics and threat analysis · Selected proposal and original presentation
 
-[Source](https://juandecolonia.es/wp-content/uploads/2023/05/anuario2021-22.pdf#page=24)
+Official FCS selection minutes identify the proposal 17_JDPA, scored 78.3/100 and ranked 19th in the selected list. The original signed presentation is retained privately, dated 12 July 2022 by file metadata. Exact delivery date and actual delivery remain unverified. Event dates: 5–15 July 2022.
+
+[Official evaluation minutes — proposal and ranking](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc22/formularios/acta_csbc22_cfp_fcs_en.pdf#page=6)
 
 ## 2022-05-21 · OSINTomático Conference 2022
 
@@ -403,6 +551,24 @@ Madrid · Spain · OSINTomático · Speaker · INCIBE · Cybersecurity education
 El anuncio del organizador identifica nominalmente al ponente y describe la presentación de Academia Hacker INCIBE y un ejercicio práctico OSINT. La crónica pública de Pino Penilla Marquínez confirma su intervención durante la segunda jornada del congreso, celebrado los días 20 y 21 de mayo de 2022.
 
 [Source](https://recuperadata.com/noticias/osintomatico-2022.html) · [Anuncio del organizador](https://t.me/s/cyberhunteracademy/269) · [Crónica de la segunda jornada](https://es.linkedin.com/posts/pinopenillamarquinez_osint-osintomaticon22-activity-6933833334380769280-e2yN)
+
+## 2022-05-05 · CIFP Juan de Colonia — curso de especialización CETI
+
+Funciones de INCIBE y taller de hacking y retos CTF
+
+Burgos / online · Spain · CIFP Juan de Colonia · Workshop instructor · Técnico de INCIBE · Cybersecurity education · Documented participation
+
+[Source](https://juandecolonia.es/wp-content/uploads/2023/05/anuario2021-22.pdf#page=24)
+
+## 2022-02 · VIII MorterueloCON
+
+flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE
+
+Cuenca · Spain · MorterueloCON · Speaker · INCIBE · Cybersecurity education · Original presentation and historical CV
+
+El CV de septiembre de 2022 registra una ponencia y taller en MorterueloCON en febrero de 2022. La presentación original INCIBE_Presentacion_MorterueloCON.pptx identifica nominalmente al ponente y trata de Academia Hacker y ejercicios prácticos. Falta localizar el programa nominal público para determinar el día exacto.
+
+[Web del organizador (no conserva aquí el programa de 2022)](https://www.morteruelo.net/)
 
 ## 2022 · Challenge CTF Ciberseguridad Veridas
 
@@ -422,9 +588,6 @@ La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y
 
 [Crónica del organizador](https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html)
 
-Prueba adicional: presentación original firmada por Juan Delfín Peláez, creada el 11/11/2021 (archivo personal).
-
-
 ## 2021-04-05 · MIOTI – Máster IoT, Ecosystem Ciberseguridad
 
 Ecosystem – Ciberseguridad. Sesión 1
@@ -433,7 +596,7 @@ Madrid / online · Spain · MIOTI · Guest lecturer · Docente y ponente invitad
 
 La presentación original «ECS1 Ecossystem - Ciberseguridad - 2021», conservada en el Drive personal, lleva en portada la fecha 5 de abril de 2021, el nombre Juan Delfín Peláez Álvarez y la identificación «Máster IoT - Ciberseguridad». Es una evidencia primaria del material docente preparado para la sesión; no se ha localizado aún un programa público que corrobore independientemente su impartición.
 
-Prueba: presentación original firmada y fechada el 05/04/2021 (archivo personal). No se ha localizado programa público independiente.
+Evidence retained privately; no public link available.
 
 ## 2021-03 · Colegio Sagrada Familia El Pilar — charla online 2021
 
@@ -443,7 +606,7 @@ Valladolid / online · Spain · Colegio Sagrada Familia El Pilar (Valladolid) ·
 
 El CV de septiembre de 2022 registra literalmente «Charla - Empleo en CS marzo 2021 Colegio El Pilar Valladolid Online». No se ha localizado un programa institucional público que confirme el día exacto; se incluye como mérito declarado en un CV histórico, no como participación verificada independientemente.
 
-Fuente: CV profesional de septiembre de 2022 (archivo personal). Sin programa público independiente localizado.
+Evidence retained privately; no public link available.
 
 ## 2020-11/2020-12 · Entrevista APIEM — Luces y Ondas
 
@@ -453,6 +616,16 @@ Spain · APIEM, Luces y Ondas · Media interview · Técnico de Talento en Ciber
 
 [Source](https://www.apiem.org/entrevista-a-juan-pelaez-tecnico-de-talento-en-ciberseguridad-del-instituto-nacional-de-ciberseguridad-incibe/)
 
+## 2020-02-17/2020-06-17 · Curso técnico especialista en Ciberseguridad
+
+Formación en ciberseguridad para personal militar
+
+Online · Spain · Universidad de León / Ministerio de Defensa · Guest lecturer · University of León · Cybersecurity education · Published programme
+
+La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.
+
+[Ficha institucional ULE](https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909)
+
 ## 2020-02-07 · Cyberworking Academy 2020
 
 Empleabilidad y talento en Ciberseguridad
@@ -460,6 +633,86 @@ Empleabilidad y talento en Ciberseguridad
 Ponferrada · Spain · Cyberworking Academy · Speaker · Experto en Ciberseguridad de INCIBE · Awareness and skills · Published programme
 
 [Source](https://cyberworking.es/old/cyberworking-2020/)
+
+## 2020-02 · Jornada de empleabilidad y talento — Fundación TAC
+
+Empleabilidad y Talento
+
+Gijón · Spain · Fundación TAC / Ayuntamiento de Gijón · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.
+
+Evidence retained privately; no public link available.
+
+## 2020-02 · Jornadas inspiracionales de talento — IES Monte Naranco
+
+Orientación y talento en ciberseguridad
+
+Oviedo · Spain · INCIBE · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV histórico de septiembre de 2022 identifica este centro entre las actividades de febrero de 2020. Fecha exacta y título pendientes de corroboración.
+
+Evidence retained privately; no public link available.
+
+## 2020-02 · Jornadas inspiracionales de talento — IES Trinidad Arroyo
+
+Orientación y talento en ciberseguridad
+
+Palencia · Spain · INCIBE · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.
+
+Evidence retained privately; no public link available.
+
+## 2020-02 · Jornadas inspiracionales de talento — Universidad de Salamanca
+
+Orientación y talento en ciberseguridad
+
+Salamanca · Spain · INCIBE / Departamento de Matemáticas · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
+
+El CV histórico de septiembre de 2022 recoge esta actividad en el departamento de Matemáticas. No se dispone aún de un programa público.
+
+Evidence retained privately; no public link available.
+
+## 2019-11-07 · I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — UAM
+
+Empleabilidad
+
+Madrid · Spain · Guardia Civil / Instituto de Ciencias Forenses y de la Seguridad, UAM · Speaker · INCIBE · Awareness and skills · Published programme
+
+El programa oficial del ICFS de la Universidad Autónoma de Madrid identifica nominalmente a Juan Delfín Peláez Álvarez como ponente de INCIBE de 11:30 a 12:00. El programa acredita la intervención prevista en esta sede de la primera liga.
+
+[Programa oficial ICFS-UAM](https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/)
+
+## 2019-07-04 · Jornadas Técnicas del sector IT
+
+El papel de la Administración y de los agentes sociales
+
+Getafe · Spain · Centro de Referencia Nacional de Desarrollo Informático y Comunicaciones · Panellist · INCIBE · Awareness and skills · Published programme
+
+El programa de EducaMadrid identifica a Juan Delfín Peláez, experto en ciberseguridad de INCIBE, en la mesa con representantes del SEPE, CCOO, INCUAL y la Asociación Española de Consultorías.
+
+[Programa institucional](https://www.educa2.madrid.org/web/jrodriguezpascua/proyectos/planes-nacionales-sepe/jornadas-tecnicas-del-sector-it)
+
+## 2019-04-26 · UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad
+
+Descubre las oportunidades profesionales en Ciberseguridad
+
+Online · Spain · Universidad Internacional de La Rioja / COIE · Guest lecturer · Experto en Ciberseguridad, INCIBE · Awareness and skills · Documented participation
+
+UNIR's official video identifies Juan Delfín Peláez Álvarez as the guest speaker. The recorded session addresses professional profiles and employability. Date is the video publication date, not a separately verified live event date.
+
+[UNIR official video](https://www.youtube.com/watch?v=NIUTdPeB6JU)
+
+## 2019-03-29 · CITECH — Foro tecnológico
+
+Futuro profesional en Ciberseguridad
+
+Gijón · Spain · CITECH · Speaker · Experto en Ciberseguridad, INCIBE · Cybersecurity education · Published programme
+
+Official programme: 29 March 2019, 17:00–18:00, Tech & Industry Show (main stage), Citech Seguridad, Recinto Ferial Luis Adaro, Gijón. The programme identifies Juan Delfín Peláez Álvarez as the INCIBE speaker. The event ran from 28 to 30 March.
+
+[Official programme](https://2019.citech.es/programa/) · [Original speaker profile](https://2019.citech.es/speakers/juan-delfin-pelaez/) · [Cluster TIC Asturias event dates](https://clustertic.net/evento/smart-city-expo-world-congress-2019-copy/)
 
 ## 2019-03-11 · Jornada Universidad de Valladolid
 
@@ -479,16 +732,6 @@ La prensa local del 19 de febrero y las noticias institucionales de la UdL docum
 
 [Source](https://www.eps.udl.cat/export/sites/Eps/docs/info_eps/memo_activitats_eps/Memoria-dactivitats-Any-2018-2019.pdf) · [Noticia oficial UdL con fotografía](https://www.udl.cat/ca/serveis/oficina/Noticies/Consells-i-eines-per-a-joves-per-navegar-amb-seguretat-a-la-xarxa/) · [Escuela Politécnica Superior](https://www.eps.udl.cat/ca/noticies/LEPS-i-INCIBE-organitzen-sessions-sobre-ciberseguretat-adrecades-als-alumnes-dinstituts-de-Lleida/) · [Lleida Diari — calendario y fotografía](https://lleidadiari.cat/udl-dona-consells-eines-joves-navegar-seguretat-xarxa/)
 
-## 2019-03-29 · CITECH — Foro tecnológico
-
-Futuro profesional en Ciberseguridad
-
-Gijón · Spain · CITECH · Speaker · Experto en Ciberseguridad, INCIBE · Cybersecurity education · Published programme
-
-Official programme: 29 March 2019, 17:00–18:00, Tech & Industry Show (main stage), Citech Seguridad, Recinto Ferial Luis Adaro, Gijón. The programme identifies Juan Delfín Peláez Álvarez as the INCIBE speaker. The event ran from 28 to 30 March.
-
-[Official programme](https://2019.citech.es/programa/) · [Original speaker profile](https://2019.citech.es/speakers/juan-delfin-pelaez/) · [Cluster TIC Asturias event dates](https://clustertic.net/evento/smart-city-expo-world-congress-2019-copy/)
-
 ## 2019-01-25 · Cyberworking Academy 2019
 
 Individual session title unavailable.
@@ -506,6 +749,16 @@ León · Spain · INCIBE and Organization of American States (OAS) · Workshop i
 The Summer BootCamp brought policy makers and cybersecurity professionals to León for international training organised by INCIBE and the Organization of American States. The detailed schedule for the Spanish-language policy group names me as the instructor for its introductory cybersecurity workshop. It identifies the group, the workshop code and the session’s place in the programme. The linked schedule is the public evidence for this teaching assignment.
 
 [Official workshop schedule (PDF)](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc18/agendas/agenda_detallada_grupo17.pdf) · [OAS programme context](https://www.oas.org/summit/sisca/themesdetails.aspx?lang=En&t=2)
+
+## 2018-07-16 · International Cybersecurity Summer BootCamp 2018
+
+Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)
+
+León · Spain · INCIBE / OAS · Workshop instructor · INCIBE · Cybersecurity education · Published programme (personal archive)
+
+The official detailed agenda retained in the personal archive assigns Juan Delfín Peláez to Group 14, Policy Makers, intensive level 1, on Monday 16 July 2018, 10:30–13:00. Separate session from T41 on 23 July. Public copy of the group 14 agenda not currently accessible.
+
+Evidence retained privately; no public link available.
 
 ## 2018-06-01 · Cyberworking 2018
 
@@ -553,15 +806,35 @@ Madrid · Spain · Universidad Politécnica de Madrid · Speaker · Experto en C
 
 [Source](https://masterciberseguridad.etsit.upm.es/2017/eventos17.html)
 
-## 2017-01-27 · Sh3llCON — Foro de Ciberseguridad para Directivos
+## 2017-11/2017-12 · Taller de ciberseguridad industrial para empresas de Navarra (AIN)
 
-Intervención en Congreso de Seguridad Informática Sh3llCON (título no recuperado)
+Amenazas a sistemas de control industrial e incidentes de ciberseguridad
 
-Cantabria · Spain · Sh3llCON · Speaker · Ponencia indicada en el CV antiguo de 2021 · Cybersecurity education · Historical CV (self-reported)
+Pamplona / Navarra · Spain · Asociación de la Industria Navarra (AIN) · Speaker · Experto en ciberseguridad de INCIBE; intervención citada en prensa · Industrial cybersecurity · Documented participation
 
-El anexo del CV histórico de 2021 identifica literalmente una ponencia el 27/01/2017 en Sh3llCON, Cantabria, y conserva la antigua dirección de un foro para directivos. También existe un archivo documental en Drive llamado «028-CongresoSh3llcon-JuanP.pdf», pero su texto no ha podido extraerse ni corroborarse con el programa público. Pendiente de recuperar título de charla y programa.
+El artículo de Navarra Capital del 1 de diciembre de 2017 atribuye a Juan Delfín Peláez declaraciones y datos técnicos durante un taller organizado por AIN para el tejido industrial navarro. La fecha exacta de la sesión no aparece en la crónica; 1 de diciembre es la fecha de publicación de la noticia, no necesariamente la del evento.
 
-Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
+[Crónica en Navarra Capital, 1 diciembre 2017](https://navarracapital.es/de-los-330-delitos-informaticos-que-se-registran-cada-dia-en-navarra-83-afectan-a-sistemas-de-control-industrial/)
+
+## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
+
+Qué puede hacer una empresa para proteger sus sistemas
+
+Ponferrada · Spain · BierzoPyme and INCIBE · Speaker · Experto en ciberseguridad de INCIBE · Awareness and skills · Announced programme in contemporary press
+
+El Bierzo Digital (29/06/2017) anunció expresamente una segunda ponencia de Juan D. Peláez en la misma Jornada de Ciberseguridad en el Bierzo, destinada a analizar qué puede hacer una empresa para proteger sus sistemas. La nota de prensa acredita la programación de esta charla, no incluye transcripción ni registro independiente de su impartición.
+
+[Programa de las dos ponencias anunciado en El Bierzo Digital](https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/)
+
+## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
+
+Situación actual de la ciberseguridad en las empresas españolas
+
+Ponferrada · Spain · BierzoPyme and INCIBE · Speaker · Experto en ciberseguridad de INCIBE · Awareness and skills · Documented participation
+
+La prensa local del 29/06/2017 anunció una primera intervención de Juan D. Peláez sobre la situación de la ciberseguridad en las empresas españolas durante esta jornada organizada por BierzoPyme e INCIBE en Ponferrada. La misma noticia anticipa una segunda ponencia sobre cómo proteger los sistemas empresariales; se registran por separado conforme a la metodología del archivo.
+
+[Source](https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html) · [Programa de las dos ponencias anunciado en El Bierzo Digital](https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/)
 
 ## 2017-05-04 · Foro Inade — Están atacándonos: ¿cómo gestionar la ciberdelincuencia?
 
@@ -585,44 +858,25 @@ El Colegio de Economistas de Cantabria documentó una conferencia específica de
 
 [Revista Economistas Cantabria nº 54 (2016–2017), p. 20](https://economistascantabria.com/wp-content/uploads/2021/02/REVISTA-No-54-1.pdf#page=20) · [Revista Economistas nº 28 (noviembre 2017), p. 55](https://www.economistas.es/Contenido/Consejo/Revistas/Economistas28.pdf#page=57)
 
-## 2017-11/2017-12 · Taller de ciberseguridad industrial para empresas de Navarra (AIN)
+## 2017-03-19 · Curso Las TIC y la Ciberseguridad
 
-Amenazas a sistemas de control industrial e incidentes de ciberseguridad
+Las TIC y la Ciberseguridad (25 h; duración indicada en CV)
 
-Pamplona / Navarra · Spain · Asociación de la Industria Navarra (AIN) · Speaker · Experto en ciberseguridad de INCIBE; intervención citada en prensa · Industrial cybersecurity · Documented participation
+Castilla y León · Spain · ECLAP — Junta de Castilla y León · Guest lecturer · INCIBE · Cybersecurity education · Historical CV (self-reported)
 
-El artículo de Navarra Capital del 1 de diciembre de 2017 atribuye a Juan Delfín Peláez declaraciones y datos técnicos durante un taller organizado por AIN para el tejido industrial navarro. La fecha exacta de la sesión no aparece en la crónica; 1 de diciembre es la fecha de publicación de la noticia, no necesariamente la del evento.
+El CV de septiembre de 2022 registra el curso de 25 horas con fecha 19/03/2017. La antigua ficha institucional no se ha podido recuperar; duración y función docente pendientes de acreditación independiente.
 
-[Crónica en Navarra Capital, 1 diciembre 2017](https://navarracapital.es/de-los-330-delitos-informaticos-que-se-registran-cada-dia-en-navarra-83-afectan-a-sistemas-de-control-industrial/)
+Evidence retained privately; no public link available.
 
-## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
+## 2017-01-27 · Sh3llCON — Foro de Ciberseguridad para Directivos
 
-Situación actual de la ciberseguridad en las empresas españolas
+Intervención en Congreso de Seguridad Informática Sh3llCON (título no recuperado)
 
-Ponferrada · Spain · BierzoPyme e INCIBE · Speaker · Awareness and skills · Documented participation
+Cantabria · Spain · Sh3llCON · Speaker · Ponencia indicada en el CV antiguo de 2021 · Cybersecurity education · Historical CV (self-reported)
 
-La prensa local del 29/06/2017 anunció una primera intervención de Juan D. Peláez sobre la situación de la ciberseguridad en las empresas españolas durante esta jornada organizada por BierzoPyme e INCIBE en Ponferrada. La misma noticia anticipa una segunda ponencia sobre cómo proteger los sistemas empresariales; se registran por separado conforme a la metodología del archivo.
+El anexo del CV histórico de 2021 identifica literalmente una ponencia el 27/01/2017 en Sh3llCON, Cantabria, y conserva la antigua dirección de un foro para directivos. También existe un archivo documental en Drive llamado «028-CongresoSh3llcon-JuanP.pdf», pero su texto no ha podido extraerse ni corroborarse con el programa público. Pendiente de recuperar título de charla y programa.
 
-[Source](https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html) · [Programa de las dos ponencias anunciado en El Bierzo Digital](https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/)
-
-## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
-
-Qué puede hacer una empresa para proteger sus sistemas
-
-Ponferrada · Spain · BierzoPyme e INCIBE · Speaker · Awareness and skills · Announced programme in contemporary press
-
-El Bierzo Digital (29/06/2017) anunció expresamente una segunda ponencia de Juan D. Peláez en la misma Jornada de Ciberseguridad en el Bierzo, destinada a analizar qué puede hacer una empresa para proteger sus sistemas. La nota de prensa acredita la programación de esta charla, no incluye transcripción ni registro independiente de su impartición.
-
-[Programa de las dos ponencias anunciado en El Bierzo Digital](https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/)
-## 2016-11 · Jornada SIGECO sobre resiliencia y cadena de suministro
-
-La resiliencia en la cadena de suministros e interdependencias
-
-Tres Cantos (Madrid) · Spain · SIGECO · Speaker · Ponencia recogida en dos currículums históricos · Cyber risk · Historical CV (self-reported)
-
-Los CV antiguos de 2021 y septiembre de 2022 consignan una ponencia en SIGECO sobre resiliencia de la cadena de suministro e interdependencias, vinculada a un programa originalmente publicado en observatoriosigeco.com en noviembre de 2016. La antigua URL ya no se encuentra accesible, por lo que queda pendiente corroborar el día exacto.
-
-Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
+Evidence retained privately; no public link available.
 
 ## 2016-12-01/2016-12-04 · CyberCamp 2016 — organización del evento
 
@@ -632,7 +886,7 @@ León · Spain · INCIBE · Event organiser · Colaborador de organización acre
 
 Certificado emitido por INCIBE el 11 de enero de 2017 y conservado en el Drive personal: acredita la participación de Juan Delfín Peláez Álvarez en la organización de CyberCamp 2016, los días 1 a 4 de diciembre de 2016, por 15 horas. El certificado no se reproduce en abierto por contener datos personales.
 
-Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
+Evidence retained privately; no public link available.
 
 ## 2016-11-04 · II Edición LexDatum — Derecho para profesionales de la informática
 
@@ -641,6 +895,16 @@ Protección de datos y privacidad
 Valladolid · Spain · Universidad de Valladolid and LexDatum · Panellist · Experto en Ciberseguridad de INCIBE · Privacy · Published programme
 
 [Source](https://lexdatum.ingpriv.es/index.php/ii-edicion-lexdatum-2016/)
+
+## 2016-11 · Jornada SIGECO sobre resiliencia y cadena de suministro
+
+La resiliencia en la cadena de suministros e interdependencias
+
+Tres Cantos (Madrid) · Spain · SIGECO · Speaker · Ponencia recogida en dos currículums históricos · Cyber risk · Historical CV (self-reported)
+
+Los CV antiguos de 2021 y septiembre de 2022 consignan una ponencia en SIGECO sobre resiliencia de la cadena de suministro e interdependencias, vinculada a un programa originalmente publicado en observatoriosigeco.com en noviembre de 2016. La antigua URL ya no se encuentra accesible, por lo que queda pendiente corroborar el día exacto.
+
+Evidence retained privately; no public link available.
 
 ## 2016-10-05 · VII Congreso Internacional de Ciberseguridad Industrial
 
@@ -652,24 +916,6 @@ This edition of the International Industrial Cybersecurity Congress compared Eur
 
 [Organizer event page](https://www.cci-es.org/activities/cci-celebro-su-vii-congreso-internacional-de-ciberseguridad-industrial-con-gran-participacion-europea-el-5-y-6-de-octubre/)
 
-## 2015-11-27/2015-11-29 · CyberCamp 2015 — organización del evento
-
-Colaboración en la organización de CyberCamp 2015
-
-Madrid · Spain · INCIBE · Event organiser · Colaborador de organización acreditado con certificado INCIBE · Cybersecurity education · Institutional certificate (personal archive)
-
-INCIBE certificate dated 14 December 2015 confirms 20 hours of attendance and event organisation on 27–29 November 2015. The event took place in Madrid; the certificate was issued in León. The certificate is retained privately and does not establish a speaking role.
-
-[Contemporary report on CyberCamp locations](https://novaciencia.es/malaga-acogera-cybercamp-el-evento-de-ciberseguridad-del-incibe/)
-
-## 2015-12-16 · Encuentro La Voz de la Industria 2015
-
-Avances del Esquema Nacional de Ciberseguridad Industrial (ENCI)
-
-Madrid · Spain · Centro de Ciberseguridad Industrial · Speaker · INCIBE · Industrial cybersecurity · Documented participation
-
-[Source](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=7)
-
 ## 2015-12-16 · Encuentro La Voz de la Industria 2015
 
 ¿Cómo debería ser la gestión de la ciberseguridad?
@@ -680,6 +926,24 @@ Session participants: José Valiente (moderator), José Luis Laguna, José Ignac
 
 [Source](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=7)
 
+## 2015-12-16 · Encuentro La Voz de la Industria 2015
+
+Avances del Esquema Nacional de Ciberseguridad Industrial (ENCI)
+
+Madrid · Spain · Centro de Ciberseguridad Industrial · Speaker · INCIBE · Industrial cybersecurity · Documented participation
+
+[Source](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=7)
+
+## 2015-11-27/2015-11-29 · CyberCamp 2015 — organización del evento
+
+Colaboración en la organización de CyberCamp 2015
+
+Madrid · Spain · INCIBE · Event organiser · Colaborador de organización acreditado con certificado INCIBE · Cybersecurity education · Institutional certificate (personal archive)
+
+INCIBE certificate dated 14 December 2015 confirms 20 hours of attendance and event organisation on 27–29 November 2015. The event took place in Madrid; the certificate was issued in León. The certificate is retained privately and does not establish a speaking role.
+
+[Contemporary report on CyberCamp locations](https://novaciencia.es/malaga-acogera-cybercamp-el-evento-de-ciberseguridad-del-incibe/)
+
 ## 2014-02-21 · XI Jornadas Técnicas de Informática Sanitaria
 
 Análisis y gestión de riesgos
@@ -687,6 +951,7 @@ Análisis y gestión de riesgos
 León · Spain · Asociación de Informáticos de Instituciones Sanitarias de Castilla y León · Speaker · Técnico de contenidos e investigación, INTECO · Cyber risk · Published programme
 
 [Source](https://aiiscyl.wordpress.com/wp-content/uploads/2014/02/programa-xi-jornadas-aiiscyl-2014-leon.pdf#page=3)
+
 ## 2008-10-22/2008-10-24 · II ENISE — ficha histórica de ponente y Catálogo STIC
 
 Ficha de ponente publicada en II ENISE (título concreto de ponencia no recuperado)
@@ -696,258 +961,3 @@ León · Spain · INTECO — II Encuentro Nacional de la Industria de Seguridad 
 El archivo oficial de II ENISE conserva una página individual de Juan Delfín Peláez Álvarez entre los ponentes. Identifica que desde mayo de 2007 era consultor del Centro Demostrador de Seguridad para la Pyme de INTECO y responsable del Catálogo de Empresas y Soluciones de Seguridad TIC. No se ha recuperado el título de la sesión que pudo impartir. El lanzamiento del catálogo del 21 de octubre fue presentado institucionalmente por Enrique Martínez Marín; no debe atribuirse esa presentación a Juan.
 
 [Ficha original de ponente de II ENISE (Wayback Machine)](https://web.archive.org/web/20091213190839/https://2enise.inteco.es/component/content/article/31-juan-delfin-pelaez-alvarez) · [Acto histórico de presentación del catálogo, 21 octubre 2008](https://web.archive.org/web/20091115165105/http://2enise.inteco.es/lang-es/presentacion-catalogo)
-
-## 2017-03-19 · Curso Las TIC y la Ciberseguridad
-
-Las TIC y la Ciberseguridad (25 h; duración indicada en CV)
-
-Castilla y León · Spain · ECLAP — Junta de Castilla y León · Guest lecturer · INCIBE · Cybersecurity education · Historical CV (self-reported)
-
-El CV de septiembre de 2022 registra el curso de 25 horas con fecha 19/03/2017. La antigua ficha institucional no se ha podido recuperar; duración y función docente pendientes de acreditación independiente.
-
-
-
-CV profesional de septiembre de 2022 (archivo personal)
-
-## 2019-07-04 · Jornadas Técnicas del sector IT
-
-El papel de la Administración y de los agentes sociales
-
-Getafe · Spain · Centro de Referencia Nacional de Desarrollo Informático y Comunicaciones · Panellist · INCIBE · Awareness and skills · Published programme
-
-El programa de EducaMadrid identifica a Juan Delfín Peláez, experto en ciberseguridad de INCIBE, en la mesa con representantes del SEPE, CCOO, INCUAL y la Asociación Española de Consultorías.
-
-[Programa institucional](https://www.educa2.madrid.org/web/jrodriguezpascua/proyectos/planes-nacionales-sepe/jornadas-tecnicas-del-sector-it)
-
-## 2020-02 · Jornadas inspiracionales de talento — IES Trinidad Arroyo
-
-Orientación y talento en ciberseguridad
-
-Palencia · Spain · INCIBE · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
-
-El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.
-
-
-
-CV profesional de septiembre de 2022 (archivo personal)
-
-## 2020-02 · Jornadas inspiracionales de talento — IES Monte Naranco
-
-Orientación y talento en ciberseguridad
-
-Oviedo · Spain · INCIBE · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
-
-El CV histórico de septiembre de 2022 identifica este centro entre las actividades de febrero de 2020. Fecha exacta y título pendientes de corroboración.
-
-
-
-CV profesional de septiembre de 2022 (archivo personal)
-
-## 2020-02 · Jornadas inspiracionales de talento — Universidad de Salamanca
-
-Orientación y talento en ciberseguridad
-
-Salamanca · Spain · INCIBE / Departamento de Matemáticas · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
-
-El CV histórico de septiembre de 2022 recoge esta actividad en el departamento de Matemáticas. No se dispone aún de un programa público.
-
-
-
-CV profesional de septiembre de 2022 (archivo personal)
-
-## 2020-02 · Jornada de empleabilidad y talento — Fundación TAC
-
-Empleabilidad y Talento
-
-Gijón · Spain · Fundación TAC / Ayuntamiento de Gijón · Speaker · INCIBE · Awareness and skills · Historical CV (self-reported)
-
-El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.
-
-
-
-CV profesional de septiembre de 2022 (archivo personal)
-
-## 2022-02 · VIII MorterueloCON
-
-flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE
-
-Cuenca · Spain · MorterueloCON · Speaker · INCIBE · Cybersecurity education · Original presentation and historical CV
-
-El CV de septiembre de 2022 registra una ponencia y taller en MorterueloCON en febrero de 2022. La presentación original INCIBE_Presentacion_MorterueloCON.pptx identifica nominalmente al ponente y trata de Academia Hacker y ejercicios prácticos. Falta localizar el programa nominal público para determinar el día exacto.
-
-[Web del organizador (no conserva aquí el programa de 2022)](https://www.morteruelo.net/)
-
-CV profesional de septiembre de 2022 (archivo personal)
-
-## 2026-01-16 · I Semiconductor Security Forum
-
-Mesa redonda sobre el ecosistema español de seguridad en semiconductores
-
-Murcia · Spain · Quantix Edge Security · Panellist · INCIBE · Sector cybersecurity · Speaker’s public account
-
-La SETT confirma la celebración del foro el 16 de enero de 2026. La publicación del ponente identifica su intervención en la mesa sobre el ecosistema español de seguridad en semiconductores, en representación de INCIBE.
-
-[SETT — crónica institucional](https://sett.gob.es/eventos/i-semiconductor-security-forum/) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-semiconductorsecurityforum-activity-7418002109670854657-eXg-)
-
-## 2025-11-26 · Data Bank 2025
-
-IA, Ciberseguridad y Resiliencia en la Banca: impacto 2025-2026
-
-Madrid · Spain · iKN Spain · Speaker · INCIBE · Financial cybersecurity · Published programme
-
-El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista.
-
-[Programa de OPPLUS](https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/) · [Ponentes iKN](https://www.revolutionbanking.es/data-bank-speakers-2025/)
-
-## 2025-03-13 · Cybersecurity: Bank, Insurance & Finance Summit 2025
-
-Panel 8 — cumplimiento normativo DORA y NIS2 y entornos multicloud/híbridos
-
-Spain · Spain · MICE Global Solutions · Panellist · INCIBE · Financial cybersecurity · Documented participation
-
-La publicación del ponente y la crónica de otro participante confirman su intervención en el panel 8. El moderador Luis Battistello y GMV confirman la fecha del 13 de marzo de 2025.
-
-[Crónica del participante Luis Alfonso Rodríguez](https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO) · [Moderador del panel](https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY) · [Fecha — GMV](https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance)
-
-## 2024-09 · Jornada de Tarlogic sobre DORA y TLPT
-
-Marco normativo DORA y pruebas de penetración basadas en amenazas
-
-Spain · Spain · Tarlogic Security · Speaker · INCIBE · Financial cybersecurity · Documented participation
-
-La crónica del organizador, fechada el 25/09/2024, identifica al ponente de INCIBE junto a Silvia Senabre, del Banco de España, e incluye una fotografía. No se ha confirmado el día exacto de celebración.
-
-[Crónica y fotografías del organizador](https://www.tarlogic.com/es/actualidad/bancos-aseguradoras-pruebas-externas-estructuras-ciberseguridad/)
-
-## 2024-07-08 · Seminario de ciberseguridad universitaria
-
-NIS2 y medidas de gestión de riesgos de ciberseguridad
-
-Salamanca · Spain · Fundación General de la Universidad de Salamanca · Speaker · INCIBE · Cyber risk · Documented participation
-
-La crónica de Antonio Arias del 13/07/2024 identifica la intervención de Juan Delfín Peláez Álvarez durante el seminario del 8 de julio. Incluye fotografía con Juan Antonio González y Javier Candau en remoto, además de material de la presentación.
-
-[Crónica y fotografías](https://fiscalizacion.es/2024/07/13/ciberseguriad-esperanza/)
-
-## 2024-07-04 · Webinar Economist & Jurist
-
-Inteligencia artificial y ciberseguridad
-
-Online · Spain · Economist & Jurist · Speaker · INCIBE · Artificial intelligence · Documented participation
-
-La hemeroteca de webinars del organizador registra nominalmente a Juan Delfín Peláez Álvarez y Eduardo Novella como ponentes de la sesión del 4 de julio de 2024.
-
-[Hemeroteca del organizador](https://www.economistjurist.es/hemeroteca-webinar/)
-
-
-## 2020-02-17/2020-06-17 · Curso técnico especialista en Ciberseguridad
-
-Formación en ciberseguridad para personal militar
-
-Online · Spain · Universidad de León / Ministerio de Defensa · Guest lecturer · University of León · Cybersecurity education · Published programme
-
-La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.
-
-[Ficha institucional ULE](https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909)
-
-## 2019-11-07 · I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — UAM
-
-Empleabilidad
-
-Madrid · Spain · Guardia Civil / Instituto de Ciencias Forenses y de la Seguridad, UAM · Speaker · INCIBE · Awareness and skills · Published programme
-
-El programa oficial del ICFS de la Universidad Autónoma de Madrid identifica nominalmente a Juan Delfín Peláez Álvarez como ponente de INCIBE de 11:30 a 12:00. El programa acredita la intervención prevista en esta sede de la primera liga.
-
-[Programa oficial ICFS-UAM](https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/)
-
-## 2026-10-09 · Los nuevos desafíos de la seguridad digital — Ethic y Meta
-
-Debate sobre fraude digital y colaboración público-privada
-
-Madrid · Spain · Ethic / Meta · Panellist · INCIBE · Fraud prevention · Documented participation
-
-The event took place on 9 October 2026, 10:15–12:15, at LOOM Salamanca, Madrid, according to the invitation and agenda retained in the personal archive. Ethic's subsequent public report and video confirm Juan Delfín Peláez's participation in the discussion on fraud prevention, proactive detection and cooperation between organisations. The event date is based on the private agenda, not the later publication date.
-
-[Ethic — public report and video](https://ethic.es/nuevos-desafios-seguridad-digital)
-
-## 2018-07-16 · International Cybersecurity Summer BootCamp 2018
-
-Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)
-
-León · Spain · INCIBE / OAS · Workshop instructor · INCIBE · Cybersecurity education · Published programme (personal archive)
-
-The official detailed agenda retained in the personal archive assigns Juan Delfín Peláez to Group 14, Policy Makers, intensive level 1, on Monday 16 July 2018, 10:30–13:00. Separate session from T41 on 23 July. Public copy of the group 14 agenda not currently accessible.
-
-
-
-## 2022-07 · International Cybersecurity Summer BootCamp 2022
-
-Caza de amenazas: Análisis de familias ransomware con leaks en hidden sites de TOR
-
-León · Spain · INCIBE / OAS · Listed speaker · Selected workshop proposal · Digital forensics and threat analysis · Selected proposal and original presentation
-
-Official FCS selection minutes identify the proposal 17_JDPA, scored 78.3/100 and ranked 19th in the selected list. The original signed presentation is retained privately, dated 12 July 2022 by file metadata. Exact delivery date and actual delivery remain unverified. Event dates: 5–15 July 2022.
-
-[Official evaluation minutes — proposal and ranking](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc22/formularios/acta_csbc22_cfp_fcs_en.pdf#page=6)
-
-## 2023-06-28 · Proactivanet Day 2023
-
-Cybersecurity (topic)
-
-Gijón · Spain · Proactivanet · Speaker · INCIBE · Cybersecurity education · Documented participation
-
-An organiser post shared by the speaker describes his live intervention on cybersecurity at Spaces in Gijón. The LinkedIn activity ID encodes 28 June 2023 as the publication date; the live-event wording supports this as the likely event date. Exact title and date from an independent programme are not confirmed.
-
-[Organiser post shared by the speaker](https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV)
-
-## 2024-01-30 · I Cyber Resilience Forum
-
-Cyber resilience, business continuity, cyber crisis management, DORA and NIS2 (event themes)
-
-Madrid · Spain · ISMS Forum · Listed speaker · Responsable del Sector Estratégico Financiero y TIC, INCIBE · Digital operational resilience · Published programme
-
-The organiser's retrospective event page lists Juan Delfín among the speakers and includes his professional biography and photograph. The forum was held on 30 January 2024 at Espacio Bertelsmann, Madrid. Individual session title and actual delivery have not been independently recovered.
-
-[Official ISMS Forum event and speaker profile](https://master.ismsforum.es/evento/i-cyber-resilience-forum/)
-
-## 2024-03-21 · Proyecto ATHENEA — jornada técnica inaugural
-
-Technical talk on cybersecurity for SMEs (topic)
-
-Pamplona · Spain · Confederación Empresarial Navarra / Guardia Civil / INCIBE / Fundación Hermes · Speaker · INCIBE · Awareness and skills · Documented participation
-
-The organiser's account of 21 March 2024 confirms a technical presentation by Juan Delfín from INCIBE at the CEN headquarters. Separate event from the April workshop.
-
-[Organiser report and photographs](https://www.cen.es/2024/03/21/la-confederacion-empresarial-navarra-guardia-civil-incibe-y-fundacion-hermes-se-unen-en-el-proyecto-athenea-para-fortalecer-la-ciberseguridad-de-las-pymes/)
-
-
-
-## 2024-11-11/2024-11-27 · Programa Interuniversitario de la Experiencia — 2024/25
-
-Ciberseguridad para seniors
-
-León · Spain · Universidad de León · Guest lecturer · University extension lecturer · Awareness and skills · Correspondence and teaching material (personal archive)
-
-Six teaching hours reported in correspondence with programme management in February 2025; workshop materials retained privately. Counted as one teaching series, not individual classes.
-
-
-
-## 2025-12-03/2026-01-26 · Programa Interuniversitario de la Experiencia — 2025/26
-
-Gestiona tus contraseñas de manera segura y protege tus cuentas de usuarios
-
-León · Spain · Universidad de León · Guest lecturer · University extension lecturer · Awareness and skills · Correspondence and teaching material (personal archive)
-
-Four scheduled sessions on 3 and 10 December 2025 and 19 and 26 January 2026; correspondence in January and December 2026 confirms teaching of the module. Counted as one teaching series, with year assigned to its start. Private correspondence and teaching materials are not published.
-
-
-
-## 2019-04-26 · UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad
-
-Descubre las oportunidades profesionales en Ciberseguridad
-
-Online · Spain · Universidad Internacional de La Rioja / COIE · Guest lecturer · Experto en Ciberseguridad, INCIBE · Awareness and skills · Documented participation
-
-UNIR's official video identifies Juan Delfín Peláez Álvarez as the guest speaker. The recorded session addresses professional profiles and employability. Date is the video publication date, not a separately verified live event date.
-
-[UNIR official video](https://www.youtube.com/watch?v=NIUTdPeB6JU)
