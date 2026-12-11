@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-105 entries. Updated 11 December 2026.
+106 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -347,6 +347,16 @@ Laboratorio de análisis de malware tipo ransomware
 The official programme lists Juan Delfín (INCIBE) on Tuesday 18 June, 10:40–11:20, in Panel 4, Aula 7 (streaming).
 
 [Official programme, page 9](https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2024.pdf#page=9)
+
+## 2024-06-12 · Proyecto ATHENEA — taller de junio
+
+INCIBE en beneficio de las PYMES
+
+Pamplona · Spain · Confederación Empresarial Navarra / Guardia Civil / INCIBE / Fundación Hermes · Listed speaker · INCIBE · Awareness and skills · Public agenda and original presentation
+
+The June agenda of the Colegio de Economistas de Navarra lists a distinct ATHENEA workshop on 12 June 2024, 12:30–14:30, at CEN headquarters in Pamplona. A matching signed presentation and an email attaching it on the morning of 12 June corroborate the planned contribution. Individual speaker attribution is supported by personal records, rather than the public agenda; actual delivery has not been independently confirmed. The private email and presentation are not published.
+
+[Public agenda — Colegio de Economistas de Navarra](https://www.colegiodeeconomistasdenavarra.com/eventos/lista/p%C3%A1gina/13/?tribe-bar-date=2023-11-23) · [Project context — Fundación Hermes](https://fundacionhermes.org/que-hacemos/proyectos/athenea/)
 
 ## 2024-04-29 · El Mundo — Finanzas para no financieros
 
