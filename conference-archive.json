@@ -381,6 +381,23 @@
     "selected": false
   },
   {
+    "date": "2025-02-06",
+    "year": "2025",
+    "event": "CIPFP Cheste — formación INCIBE",
+    "session": "CiberAmenazas de tipo RANSOMWARE",
+    "city": "Online (CIPFP Cheste, Valencia)",
+    "country": "Spain",
+    "organizer": "INCIBE / CIPFP Cheste",
+    "type": "Listed speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Scheduled invitation and original presentation (personal archive)",
+    "people": "",
+    "summary": "INCIBE’s dated invitation scheduled the session on 6 February 2025, 09:45–11:15. The original signed presentation was prepared that morning. Actual delivery and public programme have not yet been independently confirmed. Private documents are not published.",
+    "sources": [],
+    "selected": false
+  },
+  {
     "date": "2025-01-22",
     "year": "2025",
     "event": "Jornada de Ciberseguridad en el Sector Financiero",
@@ -400,6 +417,54 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2025-01-17",
+    "year": "2025",
+    "event": "INVERCO — DORA: día 1. Listos para el reto",
+    "session": "DORA: día 1. Listos para el reto",
+    "city": "",
+    "country": "Spain",
+    "organizer": "INVERCO",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Digital operational resilience",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "INVERCO’s public retrospective confirms the intervention on 17 January 2025, covering the four stages of cyber resilience and systematic information-sharing arrangements. The speaker’s same-day public account and original signed presentation corroborate the event.",
+    "sources": [
+      [
+        "Official INVERCO retrospective",
+        "https://es.linkedin.com/posts/inverco_dgsfp-inverco-dora-activity-7286021341030309890-kGhD"
+      ],
+      [
+        "Speaker’s public account",
+        "https://es.linkedin.com/posts/juan-pelaez-alvarez_dgsfp-dora-ciberseguridad-activity-7285985476170190849-8a4A"
+      ]
+    ],
+    "selected": false
+  },
+  {
+    "date": "2025-01",
+    "year": "2025",
+    "event": "Informe DORA — Afi y Kyndryl",
+    "session": "Expert interview contribution on cyber-threat information sharing",
+    "city": "",
+    "country": "Spain",
+    "organizer": "Afi / Kyndryl",
+    "type": "Media interview",
+    "role": "INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "The January 2025 report attributes a named expert quotation about structured cyber-threat intelligence sharing to Juan Delfín Peláez Álvarez on printed page 43. The report is based on interviews with sector stakeholders. The month is publication date; the interview date is unknown. This is an expert contribution, not an authored research publication or a conference.",
+    "sources": [
+      [
+        "Published report, page 43",
+        "https://clubgestionriesgos.org/wp-content/uploads/Afi-Kyndryl-Informe-DORA-2025.pdf#page=43"
+      ]
+    ],
     "selected": false
   },
   {
@@ -448,6 +513,28 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2024-11-22",
+    "year": "2024",
+    "event": "CyberWorking 2024 — CTF",
+    "session": "Academia Hacker INCIBE: Iniciación a retos tipo CTF",
+    "city": "Ponferrada",
+    "country": "Spain",
+    "organizer": "CyberWorking / INCIBE",
+    "type": "Listed speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Public agenda and original presentation",
+    "people": "",
+    "summary": "The public agenda schedules an introductory CTF workshop on 22 November 2024, 09:30–11:30, at the vocational training centre. The original signed presentation with the matching topic was saved that morning. The public agenda does not identify the instructor; the attribution is inferred from the presentation, and actual delivery is not independently confirmed.",
+    "sources": [
+      [
+        "Official event agenda",
+        "https://cyberworking.es/ctf-cyberworking-2024/"
+      ]
+    ],
     "selected": false
   },
   {
