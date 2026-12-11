@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-67 entries. Updated 11 December 2026.
+75 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -556,6 +556,48 @@ Madrid · Spain · Universidad Politécnica de Madrid · Speaker · Experto en C
 
 [Source](https://masterciberseguridad.etsit.upm.es/2017/eventos17.html)
 
+## 2017-01-27 · Sh3llCON — Foro de Ciberseguridad para Directivos
+
+Intervención en Congreso de Seguridad Informática Sh3llCON (título no recuperado)
+
+Cantabria · Spain · Sh3llCON · Speaker · Ponencia indicada en el CV antiguo de 2021 · Cybersecurity education · Historical CV (self-reported)
+
+El anexo del CV histórico de 2021 identifica literalmente una ponencia el 27/01/2017 en Sh3llCON, Cantabria, y conserva la antigua dirección de un foro para directivos. También existe un archivo documental en Drive llamado «028-CongresoSh3llcon-JuanP.pdf», pero su texto no ha podido extraerse ni corroborarse con el programa público. Pendiente de recuperar título de charla y programa.
+
+Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
+
+## 2017-05-04 · Foro Inade — Están atacándonos: ¿cómo gestionar la ciberdelincuencia?
+
+Están atacándonos: ¿cómo gestionar la ciberdelincuencia?
+
+A Coruña · Spain · Fundación Inade · Speaker · Ponente de INCIBE; diapositivas originales fechadas y firmadas · Incident response · Original presentation and historical CV
+
+La presentación titulada «Están atacándonos: ¿cómo gestionar la ciberdelincuencia?» lleva el nombre completo del ponente, la indicación «FORO INADE», A Coruña y la fecha 4 de mayo de 2017. El CV histórico recoge la misma participación. La copia consultable está alojada en un espejo de terceros, no en la web actual del organizador.
+
+[Presentación de la ponencia conservada en Scribd](https://es.scribd.com/document/583566272/01-presentacion-incibe)
+
+## 2017-05 · Transformación digital: retos y amenazas para ti y tu negocio
+
+Incidentes de Ciberseguridad en empresas: situación actual
+
+Santander · Spain · Colegio de Economistas de Cantabria · Speaker · Ponente de INCIBE, Dirección de Operaciones · Cyber risk · Professional journal and historical CV
+
+Session participants: María Luisa Lagunilla Ruiloba; Fernando García Andrés
+
+El Colegio de Economistas de Cantabria documentó una conferencia específica de Juan Delfín Peláez titulada «Incidentes de Ciberseguridad en empresas: situación actual». La revista reproduce una fotografía con los participantes identificados. El CV histórico la sitúa en mayo de 2017, sin especificar día.
+
+[Revista Economistas Cantabria nº 54 (2016–2017), p. 20](https://economistascantabria.com/wp-content/uploads/2021/02/REVISTA-No-54-1.pdf#page=20) · [Revista Economistas nº 28 (noviembre 2017), p. 55](https://www.economistas.es/Contenido/Consejo/Revistas/Economistas28.pdf#page=57)
+
+## 2017-11/2017-12 · Taller de ciberseguridad industrial para empresas de Navarra (AIN)
+
+Amenazas a sistemas de control industrial e incidentes de ciberseguridad
+
+Pamplona / Navarra · Spain · Asociación de la Industria Navarra (AIN) · Speaker · Experto en ciberseguridad de INCIBE; intervención citada en prensa · Industrial cybersecurity · Documented participation
+
+El artículo de Navarra Capital del 1 de diciembre de 2017 atribuye a Juan Delfín Peláez declaraciones y datos técnicos durante un taller organizado por AIN para el tejido industrial navarro. La fecha exacta de la sesión no aparece en la crónica; 1 de diciembre es la fecha de publicación de la noticia, no necesariamente la del evento.
+
+[Crónica en Navarra Capital, 1 diciembre 2017](https://navarracapital.es/de-los-330-delitos-informaticos-que-se-registran-cada-dia-en-navarra-83-afectan-a-sistemas-de-control-industrial/)
+
 ## 2017-06-29 · Jornada de Ciberseguridad en El Bierzo
 
 Cybersecurity for businesses in El Bierzo (topic)
@@ -563,6 +605,26 @@ Cybersecurity for businesses in El Bierzo (topic)
 Ponferrada · Spain · BierzoPyme and INCIBE · Speaker · Experto en ciberseguridad de INCIBE · Awareness and skills · Documented participation
 
 [Source](https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html)
+
+## 2016-11 · Jornada SIGECO sobre resiliencia y cadena de suministro
+
+La resiliencia en la cadena de suministros e interdependencias
+
+Tres Cantos (Madrid) · Spain · SIGECO · Speaker · Ponencia recogida en dos currículums históricos · Cyber risk · Historical CV (self-reported)
+
+Los CV antiguos de 2021 y septiembre de 2022 consignan una ponencia en SIGECO sobre resiliencia de la cadena de suministro e interdependencias, vinculada a un programa originalmente publicado en observatoriosigeco.com en noviembre de 2016. La antigua URL ya no se encuentra accesible, por lo que queda pendiente corroborar el día exacto.
+
+Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
+
+## 2016-12-01/2016-12-04 · CyberCamp 2016 — organización del evento
+
+Colaboración en la organización de CyberCamp 2016
+
+León · Spain · INCIBE · Event organiser · Colaborador de organización acreditado con certificado INCIBE · Cybersecurity education · Institutional certificate (personal archive)
+
+Certificado emitido por INCIBE el 11 de enero de 2017 y conservado en el Drive personal: acredita la participación de Juan Delfín Peláez Álvarez en la organización de CyberCamp 2016, los días 1 a 4 de diciembre de 2016, por 15 horas. El certificado no se reproduce en abierto por contener datos personales.
+
+Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
 
 ## 2016-11-04 · II Edición LexDatum — Derecho para profesionales de la informática
 
@@ -581,6 +643,16 @@ Madrid · Spain · Centro de Ciberseguridad Industrial · Speaker · Experto en 
 This edition of the International Industrial Cybersecurity Congress compared European approaches to securing connected industry. I presented the Spanish perspective on Industry 4.0 as an INCIBE cybersecurity expert. The programme placed the talk alongside national perspectives from elsewhere in Europe, giving participants a way to compare how industry and public institutions were approaching the same security challenges. The organiser preserves the original Spanish title and speaker details.
 
 [Organizer event page](https://www.cci-es.org/activities/cci-celebro-su-vii-congreso-internacional-de-ciberseguridad-industrial-con-gran-participacion-europea-el-5-y-6-de-octubre/)
+
+## 2015-11-27/2015-11-29 · CyberCamp 2015 — organización del evento
+
+Colaboración en la organización de CyberCamp 2015
+
+León · Spain · INCIBE · Event organiser · Colaborador de organización acreditado con certificado INCIBE · Cybersecurity education · Institutional certificate (personal archive)
+
+Certificado emitido por INCIBE el 14 de diciembre de 2015, conservado en Drive, que acredita la participación de Juan Delfín Peláez Álvarez en la organización de CyberCamp 2015, celebrado el 27, 28 y 29 de noviembre, por 20 horas. El certificado no se publica por contener datos personales.
+
+Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
 
 ## 2015-12-16 · Encuentro La Voz de la Industria 2015
 
@@ -607,3 +679,13 @@ Análisis y gestión de riesgos
 León · Spain · Asociación de Informáticos de Instituciones Sanitarias de Castilla y León · Speaker · Técnico de contenidos e investigación, INTECO · Cyber risk · Published programme
 
 [Source](https://aiiscyl.wordpress.com/wp-content/uploads/2014/02/programa-xi-jornadas-aiiscyl-2014-leon.pdf#page=3)
+## 2008-10-22/2008-10-24 · II ENISE — ficha histórica de ponente y Catálogo STIC
+
+Ficha de ponente publicada en II ENISE (título concreto de ponencia no recuperado)
+
+León · Spain · INTECO — II Encuentro Nacional de la Industria de Seguridad en España · Listed speaker · Consultor del Centro Demostrador de Seguridad para la Pyme; responsable del Catálogo STIC · Cybersecurity education · Archived organiser speaker biography
+
+El archivo oficial de II ENISE conserva una página individual de Juan Delfín Peláez Álvarez entre los ponentes. Identifica que desde mayo de 2007 era consultor del Centro Demostrador de Seguridad para la Pyme de INTECO y responsable del Catálogo de Empresas y Soluciones de Seguridad TIC. No se ha recuperado el título de la sesión que pudo impartir. El lanzamiento del catálogo del 21 de octubre fue presentado institucionalmente por Enrique Martínez Marín; no debe atribuirse esa presentación a Juan.
+
+[Ficha original de ponente de II ENISE (Wayback Machine)](https://web.archive.org/web/20091213190839/https://2enise.inteco.es/component/content/article/31-juan-delfin-pelaez-alvarez) · [Acto histórico de presentación del catálogo, 21 octubre 2008](https://web.archive.org/web/20091115165105/http://2enise.inteco.es/lang-es/presentacion-catalogo)
+
