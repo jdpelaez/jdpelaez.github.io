@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-93 entries. Updated 11 December 2026.
+96 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -663,11 +663,11 @@ This edition of the International Industrial Cybersecurity Congress compared Eur
 
 Colaboración en la organización de CyberCamp 2015
 
-León · Spain · INCIBE · Event organiser · Colaborador de organización acreditado con certificado INCIBE · Cybersecurity education · Institutional certificate (personal archive)
+Madrid · Spain · INCIBE · Event organiser · Colaborador de organización acreditado con certificado INCIBE · Cybersecurity education · Institutional certificate (personal archive)
 
-Certificado emitido por INCIBE el 14 de diciembre de 2015, conservado en Drive, que acredita la participación de Juan Delfín Peláez Álvarez en la organización de CyberCamp 2015, celebrado el 27, 28 y 29 de noviembre, por 20 horas. El certificado no se publica por contener datos personales.
+INCIBE certificate dated 14 December 2015 confirms 20 hours of attendance and event organisation on 27–29 November 2015. The event took place in Madrid; the certificate was issued in León. The certificate is retained privately and does not establish a speaking role.
 
-Fuente documental: CV histórico o certificado institucional conservado en archivo personal (no publicado por contener datos personales o carecer de copia pública legible).
+[Contemporary report on CyberCamp locations](https://novaciencia.es/malaga-acogera-cybercamp-el-evento-de-ciberseguridad-del-incibe/)
 
 ## 2015-12-16 · Encuentro La Voz de la Industria 2015
 
@@ -885,3 +885,33 @@ Spain · Ethic / Meta · Panellist · INCIBE · Fraud prevention · Documented p
 La crónica de Ethic documenta la intervención de Juan Delfín Peláez sobre prevención del fraude digital, detección proactiva y cooperación entre entidades. La fecha exacta de celebración no ha sido recuperada; se consigna el año de publicación de la crónica.
 
 [Crónica y vídeo de Ethic](https://ethic.es/nuevos-desafios-seguridad-digital)
+
+## 2018-07-16 · International Cybersecurity Summer BootCamp 2018
+
+Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)
+
+León · Spain · INCIBE / OAS · Workshop instructor · INCIBE · Cybersecurity education · Published programme (personal archive)
+
+The official detailed agenda retained in the personal archive assigns Juan Delfín Peláez to Group 14, Policy Makers, intensive level 1, on Monday 16 July 2018, 10:30–13:00. Separate session from T41 on 23 July. Public copy of the group 14 agenda not currently accessible.
+
+
+
+## 2022-07 · International Cybersecurity Summer BootCamp 2022
+
+Caza de amenazas: Análisis de familias ransomware con leaks en hidden sites de TOR
+
+León · Spain · INCIBE / OAS · Listed speaker · Selected workshop proposal · Digital forensics and threat analysis · Selected proposal and original presentation
+
+Official FCS selection minutes identify the proposal 17_JDPA, scored 78.3/100 and ranked 19th in the selected list. The original signed presentation is retained privately, dated 12 July 2022 by file metadata. Exact delivery date and actual delivery remain unverified. Event dates: 5–15 July 2022.
+
+[Official evaluation minutes — proposal and ranking](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc22/formularios/acta_csbc22_cfp_fcs_en.pdf#page=6)
+
+## 2023-06 · Proactivanet Day 2023
+
+Cybersecurity (topic)
+
+Gijón · Spain · Proactivanet · Speaker · INCIBE · Cybersecurity education · Documented participation
+
+A public post by Proactivanet shared by the speaker describes his live intervention on cybersecurity during the event at Spaces in Gijón. The exact date and title have not been independently recovered.
+
+[Organiser post shared by the speaker](https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV)
