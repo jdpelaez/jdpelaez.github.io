@@ -596,12 +596,16 @@
     "type": "Speaker",
     "role": "INCIBE",
     "topic": "Financial cybersecurity",
-    "evidence": "Published programme",
+    "evidence": "Documented participation",
     "people": "",
     "sources": [
       [
         "Source",
         "https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3"
+      ],
+      [
+        "Recorded conference presentation",
+        "https://www.youtube.com/watch?v=zgzgL680Ats"
       ]
     ],
     "summary": "",
@@ -1364,6 +1368,32 @@
       [
         "Retrospective report — Zamora News",
         "https://www.zamoranews.com/articulo/provincia/revista-vive-zamora-regresa-quinta-edicion-ejemplo-emprendimiento-mundo-rural/20230214113247236146.html"
+      ]
+    ],
+    "selected": false
+  },
+  {
+    "date": "2022-11-22",
+    "year": "2022",
+    "event": "AVANTE 2022 — CEEI Asturias",
+    "session": "Estrategia de ciberseguridad, aliada para el crecimiento",
+    "city": "Online",
+    "country": "Spain",
+    "organizer": "CEEI Asturias",
+    "type": "Speaker",
+    "role": "Gabinete de Dirección, INCIBE",
+    "topic": "Cyber risk",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "The 2022 annual report lists this seminar among six completed AVANTE growth-programme sessions and attributes it to Juan Delfín (INCIBE). The programme's expert roster identifies Juan Delfín Peláez.",
+    "sources": [
+      [
+        "CEEI annual report 2022 (p. 38)",
+        "https://www.ceei.es/files/doc/taf/memoria_ceei_espanol_2022.pdf#page=38"
+      ],
+      [
+        "Official AVANTERS roster",
+        "https://ceeiasturias.es/avante/?r=r7uo1k4o6s06pwc83ea7"
       ]
     ],
     "selected": false
