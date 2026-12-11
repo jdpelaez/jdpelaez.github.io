@@ -878,15 +878,15 @@ El programa oficial del ICFS de la Universidad Autónoma de Madrid identifica no
 
 [Programa oficial ICFS-UAM](https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/)
 
-## 2026 · Los nuevos desafíos de la seguridad digital — Ethic y Meta
+## 2026-10-09 · Los nuevos desafíos de la seguridad digital — Ethic y Meta
 
 Debate sobre fraude digital y colaboración público-privada
 
-Spain · Ethic / Meta · Panellist · INCIBE · Fraud prevention · Documented participation
+Madrid · Spain · Ethic / Meta · Panellist · INCIBE · Fraud prevention · Documented participation
 
-La crónica de Ethic documenta la intervención de Juan Delfín Peláez sobre prevención del fraude digital, detección proactiva y cooperación entre entidades. La fecha exacta de celebración no ha sido recuperada; se consigna el año de publicación de la crónica.
+The event took place on 9 October 2026, 10:15–12:15, at LOOM Salamanca, Madrid, according to the invitation and agenda retained in the personal archive. Ethic's subsequent public report and video confirm Juan Delfín Peláez's participation in the discussion on fraud prevention, proactive detection and cooperation between organisations. The event date is based on the private agenda, not the later publication date.
 
-[Crónica y vídeo de Ethic](https://ethic.es/nuevos-desafios-seguridad-digital)
+[Ethic — public report and video](https://ethic.es/nuevos-desafios-seguridad-digital)
 
 ## 2018-07-16 · International Cybersecurity Summer BootCamp 2018
 
