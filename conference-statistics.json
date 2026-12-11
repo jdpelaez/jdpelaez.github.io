@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-12",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.",
-  "contributions": 111,
+  "contributions": 112,
   "distinct_event_series_and_editions": 103,
   "selected": 9,
   "by_year": {
@@ -15,7 +15,7 @@
     "2020": 7,
     "2021": 3,
     "2022": 11,
-    "2023": 15,
+    "2023": 16,
     "2024": 24,
     "2025": 10,
     "2026": 9
@@ -23,7 +23,7 @@
   "by_evidence": {
     "Announced programme in contemporary press": 1,
     "Archived organiser speaker biography": 1,
-    "Documented participation": 51,
+    "Documented participation": 52,
     "Historical CV (self-reported)": 8,
     "Institutional certificate (personal archive)": 2,
     "Original dated presentation (personal archive)": 2,
@@ -43,7 +43,7 @@
     "Guest lecturer": 8,
     "Institutional opening": 4,
     "Listed speaker": 8,
-    "Media interview": 5,
+    "Media interview": 6,
     "Moderator": 2,
     "Opening speaker": 5,
     "Panellist": 22,
@@ -51,7 +51,7 @@
     "Workshop instructor": 9
   },
   "by_country": {
-    "Spain": 111
+    "Spain": 112
   },
   "by_topic": {
     "Artificial intelligence": 2,
@@ -61,7 +61,7 @@
     "Cybersecurity education": 31,
     "Digital forensics and threat analysis": 3,
     "Digital operational resilience": 6,
-    "Financial cybersecurity": 13,
+    "Financial cybersecurity": 14,
     "Fraud prevention": 4,
     "Identity and access management": 1,
     "Incident response": 4,
