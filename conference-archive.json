@@ -152,28 +152,6 @@
     "selected": false
   },
   {
-    "date": "2026-03-16/2026-03-20",
-    "year": "2026",
-    "event": "Erasmus+ teaching at Ludovika University of Public Service",
-    "session": "Cybersecurity Strategy and Digital Transformation",
-    "city": "Budapest",
-    "country": "Hungary",
-    "organizer": "Ludovika University of Public Service and University of León",
-    "type": "Guest lecturer",
-    "role": "Profesor asociado, Universidad de León",
-    "topic": "Cybersecurity education",
-    "evidence": "Speaker’s public account",
-    "people": "",
-    "sources": [
-      [
-        "Public teaching-mobility account",
-        "https://www.linkedin.com/posts/juan-pelaez-alvarez_erasmus-budapest-vulnerabilities-activity-7440814680748605441-tq1H"
-      ]
-    ],
-    "summary": "During my Erasmus+ teaching visit to Budapest, I worked with students on the relationship between digital transformation and cybersecurity strategy. We used differences in internet exposure between Spain and Hungary to discuss what a public observation can tell an analyst and where its limits lie. Tamás Szádeczky hosted the visit at Ludovika. The dates shown cover the certified mobility period. The session for the International Master in Cybersecurity took place on 17 March.",
-    "selected": true
-  },
-  {
     "date": "2026-02-25",
     "year": "2026",
     "event": "C1B3R5E6UR0S 2026",
