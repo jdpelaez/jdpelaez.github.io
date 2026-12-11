@@ -760,7 +760,7 @@
     "selected": false
   },
   {
-    "date": "2024-03",
+    "date": "2024-03-12",
     "year": "2024",
     "event": "Cybersecurity: Bank, Insurance & Finance Summit 2024",
     "session": "National cybersecurity coordination (topic)",
@@ -776,9 +776,13 @@
       [
         "Source",
         "https://ciberseguridad.euskadi.eus/impulso-empresas/presencia-congresos/cybersecurity-bank-insurance-finance-summit-2024/webcyb00-contevento/es/"
+      ],
+      [
+        "Event date and speaker listing",
+        "https://app.qwoted.com/opportunities/event-cybersecurity-bank-insurance-finance-summit-2024"
       ]
     ],
-    "summary": "",
+    "summary": "The event listing identifies 12 March 2024 at El Beatriz Madrid. Cyberzaintza's account confirms the panel with Javier Diéguez and Javier Candau, moderated by Víctor Casado Saavedra.",
     "selected": false
   },
   {
@@ -801,6 +805,28 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2024-01-30",
+    "year": "2024",
+    "event": "I Cyber Resilience Forum",
+    "session": "Cyber resilience, business continuity, cyber crisis management, DORA and NIS2 (event themes)",
+    "city": "Madrid",
+    "country": "Spain",
+    "organizer": "ISMS Forum",
+    "type": "Listed speaker",
+    "role": "Responsable del Sector Estratégico Financiero y TIC, INCIBE",
+    "topic": "Digital operational resilience",
+    "evidence": "Published programme",
+    "people": "",
+    "summary": "The organiser's retrospective event page lists Juan Delfín among the speakers and includes his professional biography and photograph. The forum was held on 30 January 2024 at Espacio Bertelsmann, Madrid. Individual session title and actual delivery have not been independently recovered.",
+    "sources": [
+      [
+        "Official ISMS Forum event and speaker profile",
+        "https://master.ismsforum.es/evento/i-cyber-resilience-forum/"
+      ]
+    ],
     "selected": false
   },
   {
