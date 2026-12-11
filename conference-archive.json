@@ -26,6 +26,28 @@
     "selected": true
   },
   {
+    "date": "2026-10-09",
+    "year": "2026",
+    "event": "Los nuevos desafíos de la seguridad digital — Ethic y Meta",
+    "session": "Debate sobre fraude digital y colaboración público-privada",
+    "city": "Madrid",
+    "country": "Spain",
+    "organizer": "Ethic / Meta",
+    "type": "Panellist",
+    "role": "INCIBE",
+    "topic": "Fraud prevention",
+    "evidence": "Documented participation",
+    "people": "Miryam Hernández, Ricardo Gutiérrez, Julia Franz, Daniel Medianero",
+    "summary": "The event took place on 9 October 2026, 10:15–12:15, at LOOM Salamanca, Madrid, according to the invitation and agenda retained in the personal archive. Ethic's subsequent public report and video confirm Juan Delfín Peláez's participation in the discussion on fraud prevention, proactive detection and cooperation between organisations. The event date is based on the private agenda, not the later publication date.",
+    "selected": false,
+    "sources": [
+      [
+        "Ethic — public report and video",
+        "https://ethic.es/nuevos-desafios-seguridad-digital"
+      ]
+    ]
+  },
+  {
     "date": "2026-06-16",
     "year": "2026",
     "event": "CyberSecurity Bank & Government España 2026",
@@ -224,28 +246,6 @@
       ]
     ],
     "selected": false
-  },
-  {
-    "date": "2026",
-    "year": "2026",
-    "event": "Los nuevos desafíos de la seguridad digital — Ethic y Meta",
-    "session": "Debate sobre fraude digital y colaboración público-privada",
-    "city": "",
-    "country": "Spain",
-    "organizer": "Ethic / Meta",
-    "type": "Panellist",
-    "role": "INCIBE",
-    "topic": "Fraud prevention",
-    "evidence": "Documented participation",
-    "people": "Miryam Hernández, Ricardo Gutiérrez, Julia Franz, Daniel Medianero",
-    "summary": "La crónica de Ethic documenta la intervención de Juan Delfín Peláez sobre prevención del fraude digital, detección proactiva y cooperación entre entidades. La fecha exacta de celebración no ha sido recuperada; se consigna el año de publicación de la crónica.",
-    "selected": false,
-    "sources": [
-      [
-        "Crónica y vídeo de Ethic",
-        "https://ethic.es/nuevos-desafios-seguridad-digital"
-      ]
-    ]
   },
   {
     "date": "2025-11-26",
