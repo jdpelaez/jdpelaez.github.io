@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.
 
-66 entries. Updated 11 December 2026.
+67 entries. Updated 11 December 2026.
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
@@ -408,15 +408,17 @@ Navarra · Spain · Veridas · Panellist · Experto en ciberseguridad en INCIBE 
 
 [Source](https://veridas.com/es/segunda-edicion-challenge-ctf-ciberseguridad/)
 
-## 2021-11-08/2021-11-13 · VII Congreso HoneyCON 2021
+## 2021-11-12 · VII Congreso HoneyCON 2021
 
-Ponencia en HoneyCON 2021 (título concreto sin verificar)
+flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE
 
-Guadalajara · Spain · HoneySEC y UNED Guadalajara · Speaker · Ponencia consignada en el CV profesional de septiembre de 2022 · Cybersecurity education · Historical CV (self-reported)
+Guadalajara · Spain · HoneySEC y UNED Guadalajara · Speaker · Ponencia de INCIBE; diapositivas originales fechadas y firmadas por Juan Delfín Peláez · Cybersecurity education · Original dated presentation + organiser recap
 
-El CV profesional de septiembre de 2022 recoge una ponencia en HoneyCON 2021, aunque sitúa el congreso en octubre. La crónica publicada por HoneySEC confirma que la séptima edición tuvo lugar del 8 al 13 de noviembre de 2021 y que INCIBE realizó una presentación sobre Academia Hacker. No identifica nominalmente a Juan D. Peláez como ponente de esa sesión: quedan pendientes de confirmar el día y título exactos de su intervención.
+La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y creada el 11 de noviembre de 2021, identifica a Juan Delfín Peláez como ponente y trata sobre el programa Academia Hacker. La crónica oficial de HoneySEC documenta que INCIBE abrió las charlas técnicas de HoneyCON el viernes 12 de noviembre de 2021 para presentar Academia Hacker. La correspondencia entre ambos documentos permite identificar la sesión con un respaldo más sólido que la referencia genérica en el CV de 2022. El programa público consultado no atribuye nominalmente esa charla, por lo que la vinculación personal se apoya en las diapositivas originales del ponente.
 
 [Crónica del organizador](https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html)
+
+Prueba adicional: presentación original firmada por Juan Delfín Peláez, creada el 11/11/2021 (archivo personal).
 
 ## 2021-07-07/2021-07-22 · CyberOps Associate — curso de extensión universitaria ULE 2021
 
@@ -429,6 +431,16 @@ Session participants: Ángel Manuel Guerrero Higueras; Pedro Juan Roig Roig; Ale
 La ficha institucional de la ULE identifica expresamente a Juan Delfín Peláez Álvarez como miembro del profesorado del curso desarrollado del 7 al 22 de julio de 2021. La duración global de la actividad fue de 72 horas, sin desglose público de horas individuales de cada docente.
 
 [Ficha oficial de extensión universitaria](https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2200) · [Folleto original ULE](https://actividadesextensionuniversitaria.unileon.es/files/Cyber_Ops.pdf)
+
+## 2021-04-05 · MIOTI – Máster IoT, Ecosystem Ciberseguridad
+
+Ecosystem – Ciberseguridad. Sesión 1
+
+Madrid / online · Spain · MIOTI · Guest lecturer · Docente y ponente invitado; Experto en Ciberseguridad de INCIBE · Cybersecurity education · Original dated presentation (personal archive)
+
+La presentación original «ECS1 Ecossystem - Ciberseguridad - 2021», conservada en el Drive personal, lleva en portada la fecha 5 de abril de 2021, el nombre Juan Delfín Peláez Álvarez y la identificación «Máster IoT - Ciberseguridad». Es una evidencia primaria del material docente preparado para la sesión; no se ha localizado aún un programa público que corrobore independientemente su impartición.
+
+Prueba: presentación original firmada y fechada el 05/04/2021 (archivo personal). No se ha localizado programa público independiente.
 
 ## 2021-03 · Colegio Sagrada Familia El Pilar — charla online 2021
 
