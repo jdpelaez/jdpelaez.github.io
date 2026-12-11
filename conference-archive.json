@@ -1247,6 +1247,36 @@
     "selected": false
   },
   {
+    "date": "2023-04-26",
+    "year": "2023",
+    "event": "Diálogos TIC 2023 — Espionaje y cibervigilancia",
+    "session": "Espionaje y cibervigilancia",
+    "city": "Gijón",
+    "country": "Spain",
+    "organizer": "Cluster TIC Asturias, with INCIBE, COIIPA and CITIPA",
+    "type": "Workshop instructor",
+    "role": "Gabinete de Dirección de INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Documented participation",
+    "people": "Modesto Álvarez (separate workshop in the same afternoon)",
+    "summary": "Afternoon workshop at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias. The organiser confirms the date and session title; a contemporary attendee post confirms the activity. This is separate from the morning Nodo Seguridad de la Información panel.",
+    "sources": [
+      [
+        "Official event",
+        "https://clustertic.net/evento/espionaje-y-cibervigilancia-taller-de-cibercrisis-elige-tu-propia-aventura/"
+      ],
+      [
+        "Official anniversary programme",
+        "https://mrplan.io/experiencias/modulos/TImageS3/get_file.php?fichero=16354%2F3_4.pdf&tipo=2&tipo_elemento=8#page=2"
+      ],
+      [
+        "Attendee account",
+        "https://es.linkedin.com/posts/alfonso-orviz-gago-7ba264236_esta-tarde-asistimos-a-los-di%C3%A1logos-tic-activity-7057095717290487808-uNvB"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2023-02-23",
     "year": "2023",
     "event": "Taller de hacking ético — EPS Linares, Universidad de Jaén",
@@ -1884,6 +1914,36 @@
       ]
     ],
     "summary": "Official programme: 29 March 2019, 17:00–18:00, Tech & Industry Show (main stage), Citech Seguridad, Recinto Ferial Luis Adaro, Gijón. The programme identifies Juan Delfín Peláez Álvarez as the INCIBE speaker. The event ran from 28 to 30 March.",
+    "selected": false
+  },
+  {
+    "date": "2019-03-21",
+    "year": "2019",
+    "event": "IMF Business School — Retos y oportunidades de la ciberseguridad en España",
+    "session": "Retos y oportunidades de la ciberseguridad en España",
+    "city": "Madrid",
+    "country": "Spain",
+    "organizer": "IMF Business School",
+    "type": "Panellist",
+    "role": "Experto en Ciberseguridad, INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Documented participation",
+    "people": "Abel González (Deloitte), Jaime Catalán Berriatúa (WestconGroup), Alfonso Pastor (LEET Security)",
+    "summary": "Roundtable at IMF Business School in Madrid, reported on 21 March 2019. A contemporary press release describes it as taking place that day; coverage from 25 March also reports the panel. Discussion included incident detection, emerging threats and professional opportunities.",
+    "sources": [
+      [
+        "Contemporary press coverage",
+        "https://www.diarioabierto.es/447937/una-empresa-tarda-200-dias-en-detectar-un-ciberataque"
+      ],
+      [
+        "Dated press release",
+        "https://es.paperblog.com/imf-business-school-ha-organizado-una-jornada-sobre-retos-y-oportunidades-de-la-ciberseguridad-en-espana-5324511/amp"
+      ],
+      [
+        "Specialist press coverage",
+        "https://cybersecuritynews.es/las-empresas-tardan-mas-de-200-dias-en-darse-cuenta-de-que-han-sufrido-un-ciberataque/"
+      ]
+    ],
     "selected": false
   },
   {
