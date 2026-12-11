@@ -339,7 +339,7 @@
     "selected": false
   },
   {
-    "date": "2025-06-24",
+    "date": "2025-06-19",
     "year": "2025",
     "event": "I Congreso de Fraude Digital y Lucha contra la Ciberestafa",
     "session": "Apertura institucional",
@@ -355,9 +355,17 @@
       [
         "Source",
         "https://asociacioncontraelfraude.com/exito-rotundo-del-i-congreso-de-fraude-digital-y-lucha-contra-la-ciberestafa/"
+      ],
+      [
+        "Official recording of the institutional welcome",
+        "https://www.youtube.com/watch?v=8In6ZKzYDUE"
+      ],
+      [
+        "Independent press report",
+        "https://www.elconfidencialdigital.com/articulo/eca-an/aeecf-celebra-exito-i-congreso-fraude-digital-lucha-ciberestafa-madrid/202506301002211282518.html"
       ]
     ],
-    "summary": "",
+    "summary": "The organiser's report published Tuesday 24 June 2025 describes the congress as having taken place the preceding Thursday, 19 June. The official recording confirms the institutional opening. Event date inferred from the retrospective, not the publication date.",
     "selected": false
   },
   {
@@ -489,28 +497,6 @@
   {
     "date": "2024-11-14",
     "year": "2024",
-    "event": "VII Congreso de Educación Financiera de Edufinet",
-    "session": "Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable online",
-    "city": "Málaga",
-    "country": "Spain",
-    "organizer": "Edufinet and Fundación Unicaja",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Financial cybersecurity",
-    "evidence": "Published programme",
-    "people": "",
-    "sources": [
-      [
-        "Source",
-        "https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3"
-      ]
-    ],
-    "summary": "",
-    "selected": false
-  },
-  {
-    "date": "2024-11-14",
-    "year": "2024",
     "event": "I Congreso de Hackers",
     "session": "Principales riesgos y amenazas en ciberseguridad",
     "city": "Segovia",
@@ -529,6 +515,28 @@
     ],
     "summary": "I gave the closing talk at the first Congreso de Hackers in Segovia. I outlined the main cybersecurity risks confronting organisations and explained what assistance INCIBE provides. The conference also brought together practitioners working on digital fraud and online crime. My session provided an institutional perspective for an audience that had spent the day hearing technical and investigative accounts. The organiser’s retrospective includes a description of the talk and its original gallery.",
     "selected": true
+  },
+  {
+    "date": "2024-11-14",
+    "year": "2024",
+    "event": "VII Congreso de Educación Financiera de Edufinet",
+    "session": "Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable online",
+    "city": "Málaga",
+    "country": "Spain",
+    "organizer": "Edufinet and Fundación Unicaja",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Published programme",
+    "people": "",
+    "sources": [
+      [
+        "Source",
+        "https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3"
+      ]
+    ],
+    "summary": "",
+    "selected": false
   },
   {
     "date": "2024-11-11/2024-11-27",
@@ -572,28 +580,6 @@
   {
     "date": "2024-09-13",
     "year": "2024",
-    "event": "BlackWall Zaragoza",
-    "session": "INCIBE services for SMEs (topic)",
-    "city": "Zaragoza",
-    "country": "Spain",
-    "organizer": "Asociación Blockchain Zaragoza, Universidad de Zaragoza y SherpaTribe",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Speaker’s public account",
-    "people": "",
-    "sources": [
-      [
-        "Source",
-        "https://es.linkedin.com/posts/juan-pelaez-alvarez_blackwall-blockchain-sherpatribe-activity-7240448642673725441-mTyA"
-      ]
-    ],
-    "summary": "",
-    "selected": false
-  },
-  {
-    "date": "2024-09-13",
-    "year": "2024",
     "event": "Apertura de los convenios de colaboración INCIBE–Universidad de Zaragoza",
     "session": "Acto de apertura de convenios de colaboración",
     "city": "Zaragoza",
@@ -608,6 +594,28 @@
       [
         "Source",
         "https://i3a.unizar.es/es/actualidad/acto-de-apertura-convenios-de-colaboracion-incibe-y-la-universidad-de-zaragoza"
+      ]
+    ],
+    "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2024-09-13",
+    "year": "2024",
+    "event": "BlackWall Zaragoza",
+    "session": "INCIBE services for SMEs (topic)",
+    "city": "Zaragoza",
+    "country": "Spain",
+    "organizer": "Asociación Blockchain Zaragoza, Universidad de Zaragoza y SherpaTribe",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Speaker’s public account",
+    "people": "",
+    "sources": [
+      [
+        "Source",
+        "https://es.linkedin.com/posts/juan-pelaez-alvarez_blackwall-blockchain-sherpatribe-activity-7240448642673725441-mTyA"
       ]
     ],
     "summary": "",
@@ -1110,6 +1118,28 @@
     "selected": false
   },
   {
+    "date": "2023-02-23",
+    "year": "2023",
+    "event": "Taller de hacking ético — EPS Linares, Universidad de Jaén",
+    "session": "Hacking ético para estudiantes de Telecomunicaciones",
+    "city": "Linares (Jaén)",
+    "country": "Spain",
+    "organizer": "Escuela Politécnica Superior de Linares / INCIBE",
+    "type": "Workshop instructor",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Speaker’s public account",
+    "people": "",
+    "summary": "The speaker's contemporaneous public post confirms delivery of the workshop to telecommunications students. The date is the LinkedIn publication date (23 February 2023); the exact delivery date is not independently verified.",
+    "sources": [
+      [
+        "Speaker's public post",
+        "https://es.linkedin.com/posts/juan-pelaez-alvarez_hacking%C3%A9tico-activity-7034576045546553344-8Hk9"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2023-01-13",
     "year": "2023",
     "event": "Cyberworking 2023",
@@ -1154,25 +1184,29 @@
     "selected": false
   },
   {
-    "date": "2022-11-15",
-    "year": "2022",
-    "event": "Presentación Nodo Seguridad de la Información de Asturias",
-    "session": "Situación actual de la Ciberseguridad en Asturias",
-    "city": "Gijón",
+    "date": "2023-01-11",
+    "year": "2023",
+    "event": "I Jornadas de seguridad en redes sociales — Bermillo de Sayago",
+    "session": "Seguridad en las redes sociales",
+    "city": "Bermillo de Sayago (Zamora)",
     "country": "Spain",
-    "organizer": "Cluster TIC Asturias and Girol Consulting",
+    "organizer": "Revista Vive Zamora",
     "type": "Speaker",
-    "role": "Gabinete de Dirección de INCIBE",
-    "topic": "Incident response",
-    "evidence": "Published programme",
-    "people": "",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Documented participation",
+    "people": "Santiago Requejo (Policía Nacional), David Martínez (Guardia Civil)",
+    "summary": "The contemporary announcement assigns Juan Delfín of INCIBE the session from 10:30 to 12:30 on 11 January 2023 at Teatro Jesús Santiago Panero. The February retrospective confirms the initiative took place and names him among its experts. The related Toro session is not counted separately without a specific attribution.",
     "sources": [
       [
-        "Source",
-        "https://www.clustertic.net/wp-content/uploads/2022/11/Programa_Presentacion-Nodo-Seguridad-Informacion-de-Asturias-2.pdf#page=3"
+        "Contemporary programme — Zamora News",
+        "https://www.zamoranews.com/provincia/revista-vive-zamora-organiza/20230109203548233065.amp.html"
+      ],
+      [
+        "Retrospective report — Zamora News",
+        "https://www.zamoranews.com/articulo/provincia/revista-vive-zamora-regresa-quinta-edicion-ejemplo-emprendimiento-mundo-rural/20230214113247236146.html"
       ]
     ],
-    "summary": "",
     "selected": false
   },
   {
@@ -1196,6 +1230,28 @@
       [
         "Report",
         "https://www.conectaindustria.es/tecnologia/videos-las-empresas-asturianas-se-unen-para-impulsar-la-seguridad-de-la-informacion/20221121163305009376.html"
+      ]
+    ],
+    "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2022-11-15",
+    "year": "2022",
+    "event": "Presentación Nodo Seguridad de la Información de Asturias",
+    "session": "Situación actual de la Ciberseguridad en Asturias",
+    "city": "Gijón",
+    "country": "Spain",
+    "organizer": "Cluster TIC Asturias and Girol Consulting",
+    "type": "Speaker",
+    "role": "Gabinete de Dirección de INCIBE",
+    "topic": "Incident response",
+    "evidence": "Published programme",
+    "people": "",
+    "sources": [
+      [
+        "Source",
+        "https://www.clustertic.net/wp-content/uploads/2022/11/Programa_Presentacion-Nodo-Seguridad-Informacion-de-Asturias-2.pdf#page=3"
       ]
     ],
     "summary": "",
@@ -1488,18 +1544,18 @@
   {
     "date": "2020-02",
     "year": "2020",
-    "event": "Jornadas inspiracionales de talento — IES Trinidad Arroyo",
-    "session": "Orientación y talento en ciberseguridad",
-    "city": "Palencia",
+    "event": "Jornada de empleabilidad y talento — Fundación TAC",
+    "session": "Empleabilidad y Talento",
+    "city": "Gijón",
     "country": "Spain",
-    "organizer": "INCIBE",
+    "organizer": "Fundación TAC / Ayuntamiento de Gijón",
     "type": "Speaker",
     "role": "INCIBE",
     "topic": "Awareness and skills",
     "evidence": "Historical CV (self-reported)",
     "people": "",
     "sources": [],
-    "summary": "El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.",
+    "summary": "El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.",
     "selected": false
   },
   {
@@ -1522,6 +1578,23 @@
   {
     "date": "2020-02",
     "year": "2020",
+    "event": "Jornadas inspiracionales de talento — IES Trinidad Arroyo",
+    "session": "Orientación y talento en ciberseguridad",
+    "city": "Palencia",
+    "country": "Spain",
+    "organizer": "INCIBE",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.",
+    "selected": false
+  },
+  {
+    "date": "2020-02",
+    "year": "2020",
     "event": "Jornadas inspiracionales de talento — Universidad de Salamanca",
     "session": "Orientación y talento en ciberseguridad",
     "city": "Salamanca",
@@ -1534,23 +1607,6 @@
     "people": "",
     "sources": [],
     "summary": "El CV histórico de septiembre de 2022 recoge esta actividad en el departamento de Matemáticas. No se dispone aún de un programa público.",
-    "selected": false
-  },
-  {
-    "date": "2020-02",
-    "year": "2020",
-    "event": "Jornada de empleabilidad y talento — Fundación TAC",
-    "session": "Empleabilidad y Talento",
-    "city": "Gijón",
-    "country": "Spain",
-    "organizer": "Fundación TAC / Ayuntamiento de Gijón",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Historical CV (self-reported)",
-    "people": "",
-    "sources": [],
-    "summary": "El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.",
     "selected": false
   },
   {
@@ -1922,6 +1978,28 @@
     "date": "2017-06-29",
     "year": "2017",
     "event": "Jornada de Ciberseguridad en El Bierzo",
+    "session": "Qué puede hacer una empresa para proteger sus sistemas",
+    "city": "Ponferrada",
+    "country": "Spain",
+    "organizer": "BierzoPyme and INCIBE",
+    "type": "Speaker",
+    "role": "Experto en ciberseguridad de INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Announced programme in contemporary press",
+    "people": "",
+    "sources": [
+      [
+        "Programa de las dos ponencias anunciado en El Bierzo Digital",
+        "https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/"
+      ]
+    ],
+    "summary": "El Bierzo Digital (29/06/2017) anunció expresamente una segunda ponencia de Juan D. Peláez en la misma Jornada de Ciberseguridad en el Bierzo, destinada a analizar qué puede hacer una empresa para proteger sus sistemas. La nota de prensa acredita la programación de esta charla, no incluye transcripción ni registro independiente de su impartición.",
+    "selected": false
+  },
+  {
+    "date": "2017-06-29",
+    "year": "2017",
+    "event": "Jornada de Ciberseguridad en El Bierzo",
     "session": "Situación actual de la ciberseguridad en las empresas españolas",
     "city": "Ponferrada",
     "country": "Spain",
@@ -1942,28 +2020,6 @@
       ]
     ],
     "summary": "La prensa local del 29/06/2017 anunció una primera intervención de Juan D. Peláez sobre la situación de la ciberseguridad en las empresas españolas durante esta jornada organizada por BierzoPyme e INCIBE en Ponferrada. La misma noticia anticipa una segunda ponencia sobre cómo proteger los sistemas empresariales; se registran por separado conforme a la metodología del archivo.",
-    "selected": false
-  },
-  {
-    "date": "2017-06-29",
-    "year": "2017",
-    "event": "Jornada de Ciberseguridad en El Bierzo",
-    "session": "Qué puede hacer una empresa para proteger sus sistemas",
-    "city": "Ponferrada",
-    "country": "Spain",
-    "organizer": "BierzoPyme and INCIBE",
-    "type": "Speaker",
-    "role": "Experto en ciberseguridad de INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Announced programme in contemporary press",
-    "people": "",
-    "sources": [
-      [
-        "Programa de las dos ponencias anunciado en El Bierzo Digital",
-        "https://www.elbierzodigital.com/incibe-bierzopyme-organizan-la-primera-jornada-dedicada-la-ciberseguridad-bierzo/"
-      ]
-    ],
-    "summary": "El Bierzo Digital (29/06/2017) anunció expresamente una segunda ponencia de Juan D. Peláez en la misma Jornada de Ciberseguridad en el Bierzo, destinada a analizar qué puede hacer una empresa para proteger sus sistemas. La nota de prensa acredita la programación de esta charla, no incluye transcripción ni registro independiente de su impartición.",
     "selected": false
   },
   {
@@ -2130,15 +2186,15 @@
     "date": "2015-12-16",
     "year": "2015",
     "event": "Encuentro La Voz de la Industria 2015",
-    "session": "Avances del Esquema Nacional de Ciberseguridad Industrial (ENCI)",
+    "session": "¿Cómo debería ser la gestión de la ciberseguridad?",
     "city": "Madrid",
     "country": "Spain",
     "organizer": "Centro de Ciberseguridad Industrial",
-    "type": "Speaker",
+    "type": "Panellist",
     "role": "INCIBE",
     "topic": "Industrial cybersecurity",
     "evidence": "Documented participation",
-    "people": "",
+    "people": "José Valiente (moderator), José Luis Laguna, José Ignacio Redondo, Olivier Bailliez",
     "sources": [
       [
         "Source",
@@ -2152,15 +2208,15 @@
     "date": "2015-12-16",
     "year": "2015",
     "event": "Encuentro La Voz de la Industria 2015",
-    "session": "¿Cómo debería ser la gestión de la ciberseguridad?",
+    "session": "Avances del Esquema Nacional de Ciberseguridad Industrial (ENCI)",
     "city": "Madrid",
     "country": "Spain",
     "organizer": "Centro de Ciberseguridad Industrial",
-    "type": "Panellist",
+    "type": "Speaker",
     "role": "INCIBE",
     "topic": "Industrial cybersecurity",
     "evidence": "Documented participation",
-    "people": "José Valiente (moderator), José Luis Laguna, José Ignacio Redondo, Olivier Bailliez",
+    "people": "",
     "sources": [
       [
         "Source",
