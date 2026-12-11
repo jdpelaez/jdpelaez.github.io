@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-108 entries. Updated 11 December 2026.
+108 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -69,7 +69,7 @@ Spain · Centro de Cooperación Interbancaria (CCI) · Speaker · INCIBE · Fina
 
 Session participants: Jorge Juan Pérez Rodríguez (Guardia Civil)
 
-[Organizer report](https://asociacioncci.es/jornada-presentacion-cibercomandancia-de-la-guardia-civil/) · [Organizer’s public post](https://es.linkedin.com/posts/centro-de-cooperaci%C3%B3n-interbancaria_ciberseguridad-cibercomandancia-prevenciondelfraude-activity-7442467762960158720-UOZQ)
+[Organizer report](https://asociacioncci.es/jornada-presentacion-cibercomandancia-de-la-guardia-civil/) · [Organizer’s public post](https://es.linkedin.com/posts/centro-de-cooperaci%C3%B3n-interbancaria_ciberseguridad-cibercomandancia-prevenciondelfraude-activity-7442467762960158720-UOZQ) · [Speaker’s public post](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberresiliencia-activity-7442549327350136832-cVkM)
 
 ## 2026-02-25 · C1B3R5E6UR0S 2026
 
@@ -365,7 +365,7 @@ Claves para proteger nuestro dinero y operar con seguridad
 
 Online · Spain · El Mundo, Finanzas para no financieros · Media interview · Responsable de ciberseguridad del sector financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
 
-[Source](https://finanzasparanofinancieros.elmundo.es/claves-para-proteger-nuestro-dinero-y-operar-con-seguridad.html)
+[Source](https://finanzasparanofinancieros.elmundo.es/claves-para-proteger-nuestro-dinero-y-operar-con-seguridad.html) · [Companion article](https://finanzasparanofinancieros.elmundo.es/concienciacion-y-sentido-comun-la-mejor-armadura-para-proteger-tu-dinero.html)
 
 ## 2024-04-24 · Proyecto ATHENEA
 
@@ -991,7 +991,7 @@ Madrid · Spain · Centro de Ciberseguridad Industrial · Speaker · Experto en 
 
 This edition of the International Industrial Cybersecurity Congress compared European approaches to securing connected industry. I presented the Spanish perspective on Industry 4.0 as an INCIBE cybersecurity expert. The programme placed the talk alongside national perspectives from elsewhere in Europe, giving participants a way to compare how industry and public institutions were approaching the same security challenges. The organiser preserves the original Spanish title and speaker details.
 
-[Organizer event page](https://www.cci-es.org/activities/cci-celebro-su-vii-congreso-internacional-de-ciberseguridad-industrial-con-gran-participacion-europea-el-5-y-6-de-octubre/)
+[Organizer event page](https://www.cci-es.org/activities/cci-celebro-su-vii-congreso-internacional-de-ciberseguridad-industrial-con-gran-participacion-europea-el-5-y-6-de-octubre/) · [Official bilingual programme](https://www.cci-es.org/wp-content/uploads/Programa-Congreso-Internacional-de-Ciberseguridad-Industrial-2016.pdf#page=2)
 
 ## 2015-12-16 · Encuentro La Voz de la Industria 2015
 
@@ -1001,7 +1001,7 @@ Madrid · Spain · Centro de Ciberseguridad Industrial · Panellist · INCIBE ·
 
 Session participants: José Valiente (moderator), José Luis Laguna, José Ignacio Redondo, Olivier Bailliez
 
-[Source](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=7)
+[Organizer report (panel and photograph)](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=10)
 
 ## 2015-12-16 · Encuentro La Voz de la Industria 2015
 
