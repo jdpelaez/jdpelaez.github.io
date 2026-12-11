@@ -874,6 +874,28 @@
     "selected": false
   },
   {
+    "date": "2023-06-28",
+    "year": "2023",
+    "event": "Proactivanet Day 2023",
+    "session": "Cybersecurity (topic)",
+    "city": "Gijón",
+    "country": "Spain",
+    "organizer": "Proactivanet",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "An organiser post shared by the speaker describes his live intervention on cybersecurity at Spaces in Gijón. The LinkedIn activity ID encodes 28 June 2023 as the publication date; the live-event wording supports this as the likely event date. Exact title and date from an independent programme are not confirmed.",
+    "sources": [
+      [
+        "Organiser post shared by the speaker",
+        "https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2023-06-21",
     "year": "2023",
     "event": "C1b3rwall",
@@ -937,28 +959,6 @@
       ]
     ],
     "summary": "",
-    "selected": false
-  },
-  {
-    "date": "2023-06",
-    "year": "2023",
-    "event": "Proactivanet Day 2023",
-    "session": "Cybersecurity (topic)",
-    "city": "Gijón",
-    "country": "Spain",
-    "organizer": "Proactivanet",
-    "type": "Speaker",
-    "role": "INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Documented participation",
-    "people": "",
-    "summary": "A public post by Proactivanet shared by the speaker describes his live intervention on cybersecurity during the event at Spaces in Gijón. The exact date and title have not been independently recovered.",
-    "sources": [
-      [
-        "Organiser post shared by the speaker",
-        "https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV"
-      ]
-    ],
     "selected": false
   },
   {
@@ -1564,6 +1564,36 @@
     "selected": false
   },
   {
+    "date": "2019-03-29",
+    "year": "2019",
+    "event": "CITECH — Foro tecnológico",
+    "session": "Futuro profesional en Ciberseguridad",
+    "city": "Gijón",
+    "country": "Spain",
+    "organizer": "CITECH",
+    "type": "Speaker",
+    "role": "Experto en Ciberseguridad, INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Published programme",
+    "people": "",
+    "sources": [
+      [
+        "Official programme",
+        "https://2019.citech.es/programa/"
+      ],
+      [
+        "Original speaker profile",
+        "https://2019.citech.es/speakers/juan-delfin-pelaez/"
+      ],
+      [
+        "Cluster TIC Asturias event dates",
+        "https://clustertic.net/evento/smart-city-expo-world-congress-2019-copy/"
+      ]
+    ],
+    "summary": "Official programme: 29 March 2019, 17:00–18:00, Tech & Industry Show (main stage), Citech Seguridad, Recinto Ferial Luis Adaro, Gijón. The programme identifies Juan Delfín Peláez Álvarez as the INCIBE speaker. The event ran from 28 to 30 March.",
+    "selected": false
+  },
+  {
     "date": "2019-03-11",
     "year": "2019",
     "event": "Jornada Universidad de Valladolid",
@@ -1617,28 +1647,6 @@
       ]
     ],
     "summary": "La prensa local del 19 de febrero y las noticias institucionales de la UdL documentan una serie de sesiones prácticas de dos horas, dirigida a más de 150 estudiantes de cuatro centros. El lunes 18 comenzó en la EPS con el Institut Samuel Gili i Gaya; el martes 19 continuó con estudiantes de ese centro, Torre Vicens y La Mitjana; el miércoles 20 estaba prevista la sesión en el IES Canigó de Almacelles. Se conserva como una única serie formativa para evitar duplicidades, sin asumir el número exacto de sesiones individuales.",
-    "selected": false
-  },
-  {
-    "date": "2019-02",
-    "year": "2019",
-    "event": "CITECH — Foro tecnológico",
-    "session": "",
-    "city": "Gijón",
-    "country": "Spain",
-    "organizer": "CITECH",
-    "type": "Speaker",
-    "role": "Experto en Ciberseguridad, INCIBE",
-    "topic": "Cybersecurity education",
-    "evidence": "Published programme",
-    "people": "",
-    "sources": [
-      [
-        "Source",
-        "https://2019.citech.es/speakers/juan-delfin-pelaez/"
-      ]
-    ],
-    "summary": "",
     "selected": false
   },
   {
