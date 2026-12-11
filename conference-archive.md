@@ -4,6 +4,7 @@ Individual contributions. Separate sessions can belong to the same event. One fo
 
 108 entries. Updated 11 December 2026.
 
+
 ## 2026-11-19 · Cybersecurity & Identification 2026
 
 Zero Trust y acceso condicional… sigue siendo el futuro
@@ -964,6 +965,16 @@ Certificado emitido por INCIBE el 11 de enero de 2017 y conservado en el Drive p
 
 Evidence retained privately; no public link available.
 
+## 2016-11-24 · Jornada SIGECO sobre resiliencia y cadena de suministro
+
+La resiliencia en la cadena de suministros e interdependencias
+
+Tres Cantos (Madrid) · Spain · SIGECO / Ayuntamiento de Tres Cantos / Continuam · Speaker · Ponencia recogida en dos currículums históricos · Cyber risk · Historical CV (self-reported)
+
+Los currículums históricos de 2021 y septiembre de 2022 registran esta ponencia. El histórico público del Instituto de Continuidad y la agenda de Red Seguridad n.º 75, página 82, corroboran la fecha de la jornada, el 24 de noviembre de 2016, y sus organizadores. Las fuentes públicas recuperadas no identifican nominalmente al ponente; la atribución procede de los CV y del recuerdo del autor. El programa original de SIGECO no se ha podido recuperar.
+
+[Instituto de Continuidad — histórico de conferencias](https://institutodecontinuidad.es/conferencias/) · [Red Seguridad n.º 75 — agenda de 2016, p. 82](https://revista.redseguridad.com/075/82/)
+
 ## 2016-11-04 · II Edición LexDatum — Derecho para profesionales de la informática
 
 Protección de datos y privacidad
@@ -971,16 +982,6 @@ Protección de datos y privacidad
 Valladolid · Spain · Universidad de Valladolid and LexDatum · Panellist · Experto en Ciberseguridad de INCIBE · Privacy · Published programme
 
 [Source](https://lexdatum.ingpriv.es/index.php/ii-edicion-lexdatum-2016/)
-
-## 2016-11 · Jornada SIGECO sobre resiliencia y cadena de suministro
-
-La resiliencia en la cadena de suministros e interdependencias
-
-Tres Cantos (Madrid) · Spain · SIGECO · Speaker · Ponencia recogida en dos currículums históricos · Cyber risk · Historical CV (self-reported)
-
-Los CV antiguos de 2021 y septiembre de 2022 consignan una ponencia en SIGECO sobre resiliencia de la cadena de suministro e interdependencias, vinculada a un programa originalmente publicado en observatoriosigeco.com en noviembre de 2016. La antigua URL ya no se encuentra accesible, por lo que queda pendiente corroborar el día exacto.
-
-Evidence retained privately; no public link available.
 
 ## 2016-10-05 · VII Congreso Internacional de Ciberseguridad Industrial
 
