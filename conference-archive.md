@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded.
 
-108 entries. Updated 12 December 2026.
+110 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -519,6 +519,18 @@ Session participants: Miguel A. Lubián (moderator), Cristina Muñoz-Aycuens
 
 [Source](https://clustertic.net/evento/oportunidades-de-financiacion-de-empresas-tic-copy/)
 
+## 2023-04-26 · Diálogos TIC 2023 — Espionaje y cibervigilancia
+
+Espionaje y cibervigilancia
+
+Gijón · Spain · Cluster TIC Asturias, with INCIBE, COIIPA and CITIPA · Workshop instructor · Gabinete de Dirección de INCIBE · Cybersecurity education · Documented participation
+
+Session participants: Modesto Álvarez (separate workshop in the same afternoon)
+
+Afternoon workshop at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias. The organiser confirms the date and session title; a contemporary attendee post confirms the activity. This is separate from the morning Nodo Seguridad de la Información panel.
+
+[Official event](https://clustertic.net/evento/espionaje-y-cibervigilancia-taller-de-cibercrisis-elige-tu-propia-aventura/) · [Official anniversary programme](https://mrplan.io/experiencias/modulos/TImageS3/get_file.php?fichero=16354%2F3_4.pdf&tipo=2&tipo_elemento=8#page=2) · [Attendee account](https://es.linkedin.com/posts/alfonso-orviz-gago-7ba264236_esta-tarde-asistimos-a-los-di%C3%A1logos-tic-activity-7057095717290487808-uNvB)
+
 ## 2023-02-23 · Taller de hacking ético — EPS Linares, Universidad de Jaén
 
 Hacking ético para estudiantes de Telecomunicaciones
@@ -790,6 +802,18 @@ Gijón · Spain · CITECH · Speaker · Experto en Ciberseguridad, INCIBE · Cyb
 Official programme: 29 March 2019, 17:00–18:00, Tech & Industry Show (main stage), Citech Seguridad, Recinto Ferial Luis Adaro, Gijón. The programme identifies Juan Delfín Peláez Álvarez as the INCIBE speaker. The event ran from 28 to 30 March.
 
 [Official programme](https://2019.citech.es/programa/) · [Original speaker profile](https://2019.citech.es/speakers/juan-delfin-pelaez/) · [Cluster TIC Asturias event dates](https://clustertic.net/evento/smart-city-expo-world-congress-2019-copy/)
+
+## 2019-03-21 · IMF Business School — Retos y oportunidades de la ciberseguridad en España
+
+Retos y oportunidades de la ciberseguridad en España
+
+Madrid · Spain · IMF Business School · Panellist · Experto en Ciberseguridad, INCIBE · Cybersecurity education · Documented participation
+
+Session participants: Abel González (Deloitte), Jaime Catalán Berriatúa (WestconGroup), Alfonso Pastor (LEET Security)
+
+Roundtable at IMF Business School in Madrid, reported on 21 March 2019. A contemporary press release describes it as taking place that day; coverage from 25 March also reports the panel. Discussion included incident detection, emerging threats and professional opportunities.
+
+[Contemporary press coverage](https://www.diarioabierto.es/447937/una-empresa-tarda-200-dias-en-detectar-un-ciberataque) · [Dated press release](https://es.paperblog.com/imf-business-school-ha-organizado-una-jornada-sobre-retos-y-oportunidades-de-la-ciberseguridad-en-espana-5324511/amp) · [Specialist press coverage](https://cybersecuritynews.es/las-empresas-tardan-mas-de-200-dias-en-darse-cuenta-de-que-han-sufrido-un-ciberataque/)
 
 ## 2019-03-11 · Jornada Universidad de Valladolid
 
