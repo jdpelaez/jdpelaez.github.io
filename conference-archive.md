@@ -488,13 +488,15 @@ La prensa local del 19 de febrero y las noticias institucionales de la UdL docum
 
 [Source](https://www.eps.udl.cat/export/sites/Eps/docs/info_eps/memo_activitats_eps/Memoria-dactivitats-Any-2018-2019.pdf) · [Noticia oficial UdL con fotografía](https://www.udl.cat/ca/serveis/oficina/Noticies/Consells-i-eines-per-a-joves-per-navegar-amb-seguretat-a-la-xarxa/) · [Escuela Politécnica Superior](https://www.eps.udl.cat/ca/noticies/LEPS-i-INCIBE-organitzen-sessions-sobre-ciberseguretat-adrecades-als-alumnes-dinstituts-de-Lleida/) · [Lleida Diari — calendario y fotografía](https://lleidadiari.cat/udl-dona-consells-eines-joves-navegar-seguretat-xarxa/)
 
-## 2019-02 · CITECH — Foro tecnológico
+## 2019-03-29 · CITECH — Foro tecnológico
 
-Individual session title unavailable.
+Futuro profesional en Ciberseguridad
 
 Gijón · Spain · CITECH · Speaker · Experto en Ciberseguridad, INCIBE · Cybersecurity education · Published programme
 
-[Source](https://2019.citech.es/speakers/juan-delfin-pelaez/)
+Official programme: 29 March 2019, 17:00–18:00, Tech & Industry Show (main stage), Citech Seguridad, Recinto Ferial Luis Adaro, Gijón. The programme identifies Juan Delfín Peláez Álvarez as the INCIBE speaker. The event ran from 28 to 30 March.
+
+[Official programme](https://2019.citech.es/programa/) · [Original speaker profile](https://2019.citech.es/speakers/juan-delfin-pelaez/) · [Cluster TIC Asturias event dates](https://clustertic.net/evento/smart-city-expo-world-congress-2019-copy/)
 
 ## 2019-01-25 · Cyberworking Academy 2019
 
@@ -906,12 +908,12 @@ Official FCS selection minutes identify the proposal 17_JDPA, scored 78.3/100 an
 
 [Official evaluation minutes — proposal and ranking](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc22/formularios/acta_csbc22_cfp_fcs_en.pdf#page=6)
 
-## 2023-06 · Proactivanet Day 2023
+## 2023-06-28 · Proactivanet Day 2023
 
 Cybersecurity (topic)
 
 Gijón · Spain · Proactivanet · Speaker · INCIBE · Cybersecurity education · Documented participation
 
-A public post by Proactivanet shared by the speaker describes his live intervention on cybersecurity during the event at Spaces in Gijón. The exact date and title have not been independently recovered.
+An organiser post shared by the speaker describes his live intervention on cybersecurity at Spaces in Gijón. The LinkedIn activity ID encodes 28 June 2023 as the publication date; the live-event wording supports this as the likely event date. Exact title and date from an independent programme are not confirmed.
 
 [Organiser post shared by the speaker](https://www.linkedin.com/posts/juan-pelaez-alvarez_proactivanetday-gij%C3%B3n-clientes-activity-7079811703353278464-22lV)
