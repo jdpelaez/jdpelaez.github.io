@@ -1012,6 +1012,28 @@
     "selected": false
   },
   {
+    "date": "2022-02",
+    "year": "2022",
+    "event": "VIII MorterueloCON",
+    "session": "flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE",
+    "city": "Cuenca",
+    "country": "Spain",
+    "organizer": "MorterueloCON",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Original presentation and historical CV",
+    "people": "",
+    "sources": [
+      [
+        "Web del organizador (no conserva aquí el programa de 2022)",
+        "https://www.morteruelo.net/"
+      ]
+    ],
+    "summary": "El CV de septiembre de 2022 registra una ponencia y taller en MorterueloCON en febrero de 2022. La presentación original INCIBE_Presentacion_MorterueloCON.pptx identifica nominalmente al ponente y trata de Academia Hacker y ejercicios prácticos. Falta localizar el programa nominal público para determinar el día exacto.",
+    "selected": false
+  },
+  {
     "date": "2022",
     "year": "2022",
     "event": "Challenge CTF Ciberseguridad Veridas",
@@ -1157,6 +1179,96 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2020-02",
+    "year": "2020",
+    "event": "Jornadas inspiracionales de talento — IES Trinidad Arroyo",
+    "session": "Orientación y talento en ciberseguridad",
+    "city": "Palencia",
+    "country": "Spain",
+    "organizer": "INCIBE",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV histórico de septiembre de 2022 incluye este centro entre las jornadas inspiracionales de febrero de 2020. No se ha recuperado un programa público ni el título exacto.",
+    "selected": false
+  },
+  {
+    "date": "2020-02",
+    "year": "2020",
+    "event": "Jornadas inspiracionales de talento — IES Monte Naranco",
+    "session": "Orientación y talento en ciberseguridad",
+    "city": "Oviedo",
+    "country": "Spain",
+    "organizer": "INCIBE",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV histórico de septiembre de 2022 identifica este centro entre las actividades de febrero de 2020. Fecha exacta y título pendientes de corroboración.",
+    "selected": false
+  },
+  {
+    "date": "2020-02",
+    "year": "2020",
+    "event": "Jornadas inspiracionales de talento — Universidad de Salamanca",
+    "session": "Orientación y talento en ciberseguridad",
+    "city": "Salamanca",
+    "country": "Spain",
+    "organizer": "INCIBE / Departamento de Matemáticas",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV histórico de septiembre de 2022 recoge esta actividad en el departamento de Matemáticas. No se dispone aún de un programa público.",
+    "selected": false
+  },
+  {
+    "date": "2020-02",
+    "year": "2020",
+    "event": "Jornada de empleabilidad y talento — Fundación TAC",
+    "session": "Empleabilidad y Talento",
+    "city": "Gijón",
+    "country": "Spain",
+    "organizer": "Fundación TAC / Ayuntamiento de Gijón",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV de septiembre de 2022 recoge la ponencia en febrero de 2020. El día exacto y el programa público están pendientes de recuperación.",
+    "selected": false
+  },
+  {
+    "date": "2019-07-04",
+    "year": "2019",
+    "event": "Jornadas Técnicas del sector IT",
+    "session": "El papel de la Administración y de los agentes sociales",
+    "city": "Getafe",
+    "country": "Spain",
+    "organizer": "Centro de Referencia Nacional de Desarrollo Informático y Comunicaciones",
+    "type": "Panellist",
+    "role": "INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Published programme",
+    "people": "",
+    "sources": [
+      [
+        "Programa institucional",
+        "https://www.educa2.madrid.org/web/jrodriguezpascua/proyectos/planes-nacionales-sepe/jornadas-tecnicas-del-sector-it"
+      ]
+    ],
+    "summary": "El programa de EducaMadrid identifica a Juan Delfín Peláez, experto en ciberseguridad de INCIBE, en la mesa con representantes del SEPE, CCOO, INCUAL y la Asociación Española de Consultorías.",
     "selected": false
   },
   {
@@ -1515,6 +1627,23 @@
       ]
     ],
     "summary": "El Colegio de Economistas de Cantabria documentó una conferencia específica de Juan Delfín Peláez titulada «Incidentes de Ciberseguridad en empresas: situación actual». La revista reproduce una fotografía con los participantes identificados. El CV histórico la sitúa en mayo de 2017, sin especificar día.",
+    "selected": false
+  },
+  {
+    "date": "2017-03-19",
+    "year": "2017",
+    "event": "Curso Las TIC y la Ciberseguridad",
+    "session": "Las TIC y la Ciberseguridad (25 h; duración indicada en CV)",
+    "city": "Castilla y León",
+    "country": "Spain",
+    "organizer": "ECLAP — Junta de Castilla y León",
+    "type": "Guest lecturer",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Historical CV (self-reported)",
+    "people": "",
+    "sources": [],
+    "summary": "El CV de septiembre de 2022 registra el curso de 25 horas con fecha 19/03/2017. La antigua ficha institucional no se ha podido recuperar; duración y función docente pendientes de acreditación independiente.",
     "selected": false
   },
   {
