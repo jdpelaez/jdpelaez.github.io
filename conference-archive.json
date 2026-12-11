@@ -570,40 +570,6 @@
     "selected": false
   },
   {
-    "date": "2024-10-14/2024-12-13",
-    "year": "2024",
-    "event": "CyberOps Associate — cuarta edición ULE",
-    "session": "Cisco Certified CyberOps Associate preparatory course",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "Universidad de León",
-    "type": "Guest lecturer",
-    "role": "Certified lecturer",
-    "topic": "Cybersecurity education",
-    "evidence": "Institutional certificate (personal archive)",
-    "people": "",
-    "summary": "Certificate of participation as lecturer issued by ULE in May 2025. The course ran from 14 October to 13 December 2024, with 80 hours of total course duration; individual teaching hours are not inferred. Certificate retained privately.",
-    "sources": [],
-    "selected": false
-  },
-  {
-    "date": "2024-10-14/2024-12-13",
-    "year": "2024",
-    "event": "CyberOps Associate para profesores — primera edición ULE",
-    "session": "Cisco Certified CyberOps Associate preparatory course for teachers",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "Universidad de León",
-    "type": "Guest lecturer",
-    "role": "Certified lecturer",
-    "topic": "Cybersecurity education",
-    "evidence": "Institutional certificate (personal archive)",
-    "people": "",
-    "summary": "Separate first edition for teachers; certificate of participation as lecturer issued by ULE in May 2025. Course duration 80 hours; individual teaching hours are not inferred. Certificate retained privately.",
-    "sources": [],
-    "selected": false
-  },
-  {
     "date": "2024-09-13",
     "year": "2024",
     "event": "BlackWall Zaragoza",
@@ -1144,28 +1110,6 @@
     "selected": false
   },
   {
-    "date": "2023-02-13/2023-04-17",
-    "year": "2023",
-    "event": "CyberOps Associate — tercera edición ULE",
-    "session": "Curso preparatorio para Cisco Certified CyberOps Associate",
-    "city": "León",
-    "country": "Spain",
-    "organizer": "Universidad de León",
-    "type": "Guest lecturer",
-    "role": "University of León",
-    "topic": "Cybersecurity education",
-    "evidence": "Published programme",
-    "people": "",
-    "summary": "La ficha institucional del curso concluido identifica a Juan Delfín Peláez Álvarez como codirector y docente. El programa consta de 80 horas totales (36 de clase y 44 de trabajo autónomo); no se atribuyen todas las horas al profesor.",
-    "sources": [
-      [
-        "Ficha institucional ULE",
-        "https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2629"
-      ]
-    ],
-    "selected": false
-  },
-  {
     "date": "2023-01-13",
     "year": "2023",
     "event": "Cyberworking 2023",
@@ -1439,32 +1383,6 @@
       ]
     ],
     "summary": "La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y creada el 11 de noviembre de 2021, identifica a Juan Delfín Peláez como ponente y trata sobre el programa Academia Hacker. La crónica oficial de HoneySEC documenta que INCIBE abrió las charlas técnicas de HoneyCON el viernes 12 de noviembre de 2021 para presentar Academia Hacker. La correspondencia entre ambos documentos permite identificar la sesión con un respaldo más sólido que la referencia genérica en el CV de 2022. El programa público consultado no atribuye nominalmente esa charla, por lo que la vinculación personal se apoya en las diapositivas originales del ponente.",
-    "selected": false
-  },
-  {
-    "date": "2021-07-07/2021-07-22",
-    "year": "2021",
-    "event": "CyberOps Associate — curso de extensión universitaria ULE 2021",
-    "session": "Curso preparatorio para Cisco Certified CyberOps Associate",
-    "city": "León / online",
-    "country": "Spain",
-    "organizer": "Universidad de León",
-    "type": "Guest lecturer",
-    "role": "Profesor del curso de extensión universitaria (ULE)",
-    "topic": "Cybersecurity education",
-    "evidence": "Published programme",
-    "people": "Ángel Manuel Guerrero Higueras; Pedro Juan Roig Roig; Alejandro Díez Rodríguez",
-    "sources": [
-      [
-        "Ficha oficial de extensión universitaria",
-        "https://fgulem.unileon.es/euniversitaria/curso.aspx?id=2200"
-      ],
-      [
-        "Folleto original ULE",
-        "https://actividadesextensionuniversitaria.unileon.es/files/Cyber_Ops.pdf"
-      ]
-    ],
-    "summary": "La ficha institucional de la ULE identifica expresamente a Juan Delfín Peláez Álvarez como miembro del profesorado del curso desarrollado del 7 al 22 de julio de 2021. La duración global de la actividad fue de 72 horas, sin desglose público de horas individuales de cada docente.",
     "selected": false
   },
   {
