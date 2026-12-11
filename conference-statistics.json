@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-11",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One mobility and one four-school outreach series are grouped. An event range can cover several days.",
-  "contributions": 66,
-  "distinct_event_series_and_editions": 60,
+  "contributions": 67,
+  "distinct_event_series_and_editions": 61,
   "selected": 10,
   "by_year": {
     "2014": 1,
@@ -12,7 +12,7 @@
     "2018": 6,
     "2019": 4,
     "2020": 2,
-    "2021": 3,
+    "2021": 4,
     "2022": 7,
     "2023": 11,
     "2024": 15,
@@ -21,12 +21,14 @@
   },
   "by_evidence": {
     "Documented participation": 34,
-    "Historical CV (self-reported)": 2,
+    "Historical CV (self-reported)": 1,
+    "Original dated presentation (personal archive)": 1,
+    "Original dated presentation + organiser recap": 1,
     "Published programme": 26,
     "Speaker’s public account": 4
   },
   "by_type": {
-    "Guest lecturer": 4,
+    "Guest lecturer": 5,
     "Institutional opening": 4,
     "Media interview": 4,
     "Moderator": 2,
@@ -37,14 +39,14 @@
   },
   "by_country": {
     "Hungary": 1,
-    "Spain": 65
+    "Spain": 66
   },
   "by_topic": {
     "Artificial intelligence": 1,
     "Awareness and skills": 12,
     "Critical infrastructure": 1,
     "Cyber risk": 7,
-    "Cybersecurity education": 16,
+    "Cybersecurity education": 17,
     "Digital forensics and threat analysis": 2,
     "Digital operational resilience": 4,
     "Financial cybersecurity": 9,
