@@ -2272,20 +2272,36 @@
     "selected": false
   },
   {
-    "date": "2007-11-21/2007-11-23",
+    "date": "2007-11-23",
     "year": "2007",
-    "event": "I ENISE — ficha histórica de ponente",
-    "session": "Listed speaker (specific session title not recovered)",
+    "event": "I ENISE — El mercado de la seguridad. Nuevas oportunidades de negocio",
+    "session": "Catálogo de Soluciones de seguridad: hacia una taxonomía del mercado",
     "city": "León",
     "country": "Spain",
     "organizer": "INTECO — I Encuentro Nacional de la Industria de Seguridad en España",
-    "type": "Listed speaker",
+    "type": "Speaker",
     "role": "Consultor del Centro Demostrador de Seguridad para la Pyme, INTECO",
     "topic": "Cybersecurity education",
-    "evidence": "Archived organiser speaker biography",
-    "people": "",
-    "summary": "The official archived website of the first ENISE contains an individual speaker biography for Juan Delfín Peláez Álvarez, linked from its roster of 157 speakers. It identifies him as a consultant at INTECO's Centro Demostrador de Seguridad para la Pyme. The specific session and actual delivery have not been independently recovered.",
+    "evidence": "Published programme",
+    "people": "Elisa Vivancos Cerezo (INTECO), Juan Delfín Peláez Álvarez (INTECO)",
+    "summary": "The official archived workshop T31 programme identifies both speakers and the exact presentation title. The original 17-slide presentation, dated 23 November 2007, covers classification of security providers and solutions, catalogue development, assisted search and a demonstration. The workshop began at 11:00 in Salón Juni, León.",
     "sources": [
+      [
+        "Official archived workshop T31 programme",
+        "https://web.archive.org/web/20091211010722/http://1enise.inteco.es/el-mercado-de-la-seguridad-nuevas-oportunidades-de-negocio"
+      ],
+      [
+        "Original 17-slide presentation (PDF)",
+        "https://web.archive.org/web/20091210225703/http://1enise.inteco.es/ponencias/ENISE-T31_Elisa_Vivancos&Juan_Delfin.pdf"
+      ],
+      [
+        "Official published presentations index",
+        "https://web.archive.org/web/20091211013346/https://1enise.inteco.es/ponencias-publicadas"
+      ],
+      [
+        "Elisa Vivancos Cerezo — professional profile (AUTELSI)",
+        "https://autelsi.es/index.php/eventos/seminarios/277-seminarios/insiders-2021/2669-ponentes-webinar-amenazas-internas-de-ciberseguridad-insiders-2021"
+      ],
       [
         "Official archived individual speaker biography",
         "https://web.archive.org/web/20091211024650/https://1enise.inteco.es/juan-delfin-pelaez-alvarez"
@@ -2299,6 +2315,6 @@
         "https://web.archive.org/web/20091211014152/https://1enise.inteco.es/agenda-de-enise"
       ]
     ],
-    "selected": false
+    "selected": true
   }
 ]
