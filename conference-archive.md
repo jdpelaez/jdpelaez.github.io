@@ -133,9 +133,13 @@ Online · Spain · CSIC postgraduate training · Guest lecturer · Experto en Ci
 
 Ciberseguridad en el sector asegurador
 
-Madrid · Spain · ADECOSE · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Published programme
+Madrid · Spain · ADECOSE · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
 
-[Programme](https://www.adecose.com/wp-content/uploads/2025/06/Programa-XXX-Foro.pdf) · [Announcement](https://pymeseguros.com/adecose-celebrar%C3%A1-el-xxx-foro-de-gesti%C3%B3n-de-corredur%C3%ADas-y-la-cena-anual-2025-el-26-de-junio)
+Session participants: Félix de Andrés (Deloitte); Francisco Javier Baena Álvarez de Quevedo (DGSFP)
+
+La crónica posterior del organizador confirma nominalmente su participación en la mesa de ciberseguridad del sector asegurador, junto a representantes de Deloitte y la DGSFP.
+
+[Programme](https://www.adecose.com/wp-content/uploads/2025/06/Programa-XXX-Foro.pdf) · [Announcement](https://pymeseguros.com/adecose-celebrar%C3%A1-el-xxx-foro-de-gesti%C3%B3n-de-corredur%C3%ADas-y-la-cena-anual-2025-el-26-de-junio) · [Organiser post-event report](https://www.adecose.com/eu/adecose-celebra-la-xxx-edicion-del-foro-de-gestion-de-corredurias-y-la-cena-anual-2025/)
 
 ## 2025-06-19 · I Congreso de Fraude Digital y Lucha contra la Ciberestafa
 
@@ -396,6 +400,18 @@ Session participants: Begoña García (BBVA), Sandra Bardón (UNICC), Manuel Gue
 For International Cybersecurity Day, EL PAÍS and BBVA brought together specialists in security culture, policing and incident preparedness. I joined the first panel, which considered how people can navigate the internet more safely and recognise threats in everyday life. My contribution represented the financial and ICT sector perspective at INCIBE. The event recording and the newspaper’s programme identify my session alongside Begoña García, Sandra Bardón and Manuel Guerra.
 
 [EL PAÍS programme](https://elpais.com/economia/2023-11-28/ciberseguridad-protegiendo-nuestro-futuro-digital.html) · [Official event recording](https://www.youtube.com/watch?v=lDL3LRCT3KM)
+
+## 2023-11-10 · AsturCON.tech 2023
+
+Apertura institucional
+
+Oviedo · Spain · ORICIO · Institutional opening · Responsable del Sector Estratégico Financiero y TIC de INCIBE-CERT · Awareness and skills · Documented participation
+
+Session participants: Borja Sánchez; Irene Cid; Jorge Enríquez
+
+La noticia previa del 9 de noviembre sitúa la apertura el día 10 en la sala de cristal del Palacio de Exposiciones y Congresos de Oviedo. La crónica del 14 de noviembre confirma su intervención sobre inversión en ciberseguridad y demanda de profesionales. Se trata de una contribución distinta de la entrevista publicada posteriormente.
+
+[Post-event report](https://www.conectaindustria.es/articulo/innovacion/asturcon-tech-cierra-segunda-edicion-participacion-250-profesionales-ciberseguridad/20231114182026010775.html) · [Contemporary announcement](https://www.conectaindustria.es/articulo/innovacion/asturcon-tech-impulso-nuevos-profesionales-ciberseguridad/20231109104900010756.html) · [Additional announcement](https://www.asturiasmundial.com/noticia/131340/innovacion-ciberseguridad-asturias-llama-asturcontech/)
 
 ## 2023-11-03 · HoneyCON 2023
 
