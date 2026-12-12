@@ -259,7 +259,9 @@ Claves de ciberseguridad y de educación financiera para realizar un consumo seg
 
 Málaga · Spain · Edufinet and Fundación Unicaja · Speaker · INCIBE · Financial cybersecurity · Documented participation
 
-[Source](https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3) · [Recorded conference presentation](https://www.youtube.com/watch?v=zgzgL680Ats)
+The morning session recording published by Edufinet includes an INCIBE presentation slide on knowledge and awareness services for citizens and businesses at 33:27.
+
+[Source](https://www.unicajabanco.com/content/dam/unicaja/unicaja-corporacion/documentos-corporacion/noticias/programa-vii-congreso-edufinet_v_ok.pdf#page=3) · [Recorded conference presentation](https://www.youtube.com/watch?v=zgzgL680Ats) · [Official morning session recording (33:27)](https://www.youtube.com/watch?v=d1DcesE1RCI&t=2007s)
 
 ## 2024-10-17 · I Jornada de Regulación Financiera (elEconomista)
 
@@ -529,11 +531,11 @@ Recorded interview at the ninth edition of Revolution Banking, held on 25 May 20
 
 ## 2023-05-05/2023-05-07 · Hackén 2023
 
-Listed speaker (specific session title not recovered)
+Cybersecurity CTF and OSINT challenges and INCIBE services (topic; formal title unverified)
 
 Jaén · Spain · Hackén · Listed speaker · Experto en Ciberseguridad en INCIBE · Cyber risk · Published programme
 
-The official Hackén 2023 speaker roster lists Juan Delfín as an INCIBE cybersecurity expert and links directly to his LinkedIn profile. The precise session and its delivery are not independently established.
+The official 2023 speaker roster lists Juan Delfín as an INCIBE cybersecurity expert and links to his LinkedIn profile. A screenshot supplied by the speaker of a social post describes practical CTF challenges and INCIBE services, with workshop photographs and an OSINT slide. The original post URL and exact workshop date have not yet been recovered.
 
 [Official speaker roster with linked professional profile](https://hacken.es/edicion/2023)
 
@@ -635,11 +637,15 @@ Gijón · Spain · Cluster TIC Asturias and Girol Consulting · Speaker · Gabin
 
 ## 2022-11-07 · V Congreso Nacional Antifraude
 
+Fraude informático y su análisis forense en el ámbito de la ciberseguridad
 
+Spain · World Compliance Association, AEECF and Evidentia University · Panellist · Miembro del Gabinete de Dirección de INCIBE · Fraud prevention · Published programme
 
-Spain · World Compliance Association, AEECF and Evidentia University · Speaker · Miembro del Gabinete de Dirección de INCIBE · Fraud prevention · Published programme
+Session participants: Cristina Muñoz Aycuens (Grant Thornton), Pablo López (CCN-CERT), Elena García (INDRA)
 
-[Source](https://www.worldcomplianceassociation.com/evento.php?id=1266)
+The organiser's programme identifies Juan Peláez as an INCIBE representative on the 12:00–13:00 panel on computer fraud and digital forensics. A programme screenshot and photograph retained by the speaker provide additional context.
+
+[Official programme and speaker roster](https://worldcomplianceassociation.com/evento.php?id=1266)
 
 ## 2022-11 · Universidad Pyme Navarra — Ciberseguridad y digitalización
 
