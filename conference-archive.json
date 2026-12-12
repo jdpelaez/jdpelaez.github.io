@@ -1563,8 +1563,8 @@
     "summary": "La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.",
     "sources": [
       [
-        "Ficha institucional ULE",
-        "https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909"
+        "Ficha institucional ULE / FGULEM",
+        "https://fgulem.unileon.es/euniversitaria/curso.aspx?id=1909"
       ]
     ],
     "selected": false
@@ -2050,15 +2050,19 @@
     "type": "Speaker",
     "role": "Ponente de INCIBE; diapositivas originales fechadas y firmadas",
     "topic": "Incident response",
-    "evidence": "Original presentation and historical CV",
+    "evidence": "Documented participation",
     "people": "",
     "sources": [
       [
         "Presentación de la ponencia conservada en Scribd",
         "https://es.scribd.com/document/583566272/01-presentacion-incibe"
+      ],
+      [
+        "Crónica contemporánea — PymeSeguros, mayo de 2017, p. 50",
+        "https://pymeseguros.com/sites/default/files/pymeseguros_mayo.pdf#page=50"
       ]
     ],
-    "summary": "La presentación titulada «Están atacándonos: ¿cómo gestionar la ciberdelincuencia?» lleva el nombre completo del ponente, la indicación «FORO INADE», A Coruña y la fecha 4 de mayo de 2017. El CV histórico recoge la misma participación. La copia consultable está alojada en un espejo de terceros, no en la web actual del organizador.",
+    "summary": "La presentación original identifica al ponente, el título, A Coruña y el 4 de mayo de 2017. La crónica de PymeSeguros confirma expresamente la intervención de Juan Peláez, consultor de INCIBE, en la jornada organizada por Fundación Inade y la Cámara de Comercio de A Coruña. Ambas fuentes se complementan.",
     "selected": false
   },
   {
