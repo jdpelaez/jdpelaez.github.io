@@ -235,11 +235,13 @@ La crónica posterior de Inetum confirma la celebración de la séptima edición
 
 ## 2024-11-21 · Cybersecurity & Identification 2024
 
+Cumplimiento normativo y ciberseguridad: DORA y NIS2: hacia la resiliencia operacional. Cuál es el impacto de estas normativas
 
+Madrid · Spain · iKN Spain · Opening speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
 
-Madrid · Spain · iKN Spain · Speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
+The preserved fourth-edition programme lists Juan D. Peláez as the inaugural speaker at 09:30–09:50 on 21 November 2024 at Hotel ILUNION Atrium, Madrid. The organiser's post-event speaker roster independently lists him.
 
-[Source](https://ikn.es/cybersecurity-amp-identification-speakers-2024/)
+[Source](https://ikn.es/cybersecurity-amp-identification-speakers-2024/) · [Contemporary programme preserved on Scribd](https://es.scribd.com/document/841122434/Programa-Cybersecurity-Identification-2024)
 
 ## 2024-11-14 · I Congreso de Hackers
 
@@ -481,7 +483,7 @@ Iniciación a retos de ciberseguridad tipo CTF de gestión de incidentes
 
 Ávila · Spain · Policía Nacional · Workshop instructor · INCIBE · Cybersecurity education · Published programme
 
-The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–12:40 for Retos de ciberseguridad tipo CTF de gestión de incidentes. His public announcement identifies the same session and mentions returning as a speaker. Earlier editions have not yet been individually verified.
+The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–12:40 for Retos de ciberseguridad tipo CTF de gestión de incidentes. His public announcement identifies the same session and mentions returning as a speaker. The session is listed in Aula 2. His separate 2022 workshop is now independently recorded in this archive.
 
 [Official programme, page 20](https://c1b3rwall.policia.es/miscelanea/agenda_c1b3rwall_2023.pdf#page=20) · [Speaker announcement](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-ctf-gesti%C3%B3ndeincidentes-activity-7075394436142145536-hMLm)
 
