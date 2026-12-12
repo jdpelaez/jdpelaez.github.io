@@ -129,11 +129,11 @@ La SETT confirma la celebración del foro el 16 de enero de 2026. La publicació
 
 IA, Ciberseguridad y Resiliencia en la Banca: impacto 2025-2026
 
-Madrid · Spain · iKN Spain · Speaker · INCIBE · Financial cybersecurity · Published programme
+Madrid · Spain · iKN Spain · Speaker · INCIBE · Financial cybersecurity · Documented participation
 
-El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista.
+El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista. La crónica posterior de Revolution Banking, reproducida por Marisa Pascual Alonso, confirma su intervención y resume sus aportaciones sobre fraude habilitado por IA, DORA, intercambio de inteligencia y resiliencia coordinada.
 
-[Programa de OPPLUS](https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/) · [Ponentes iKN](https://www.revolutionbanking.es/data-bank-speakers-2025/)
+[Programa de OPPLUS](https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/) · [Ponentes iKN](https://www.revolutionbanking.es/data-bank-speakers-2025/) · [Organiser's post-event report shared by Marisa Pascual Alonso](https://es.linkedin.com/posts/marisapascualalonso_databank2025-activity-7399457750424039424-1QQ0)
 
 ## 2025-11-25 · Open Class, CSIC postgraduate training
 
@@ -225,9 +225,13 @@ The eleventh PICSE congress devoted a panel to the European rules changing how c
 
 IA en el puesto de trabajo
 
-Valladolid · Spain · Inetum and Castilla y León Económica · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Artificial intelligence · Published programme
+Valladolid · Spain · Inetum and Castilla y León Económica · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Artificial intelligence · Documented participation
 
-[Source](https://www.castillayleoneconomica.es/inetum-castilla-leon-economica-organizan-26-noviembre-entic-castilla-leon/)
+Session participants: Rafael Guerrero Paunero (Grupo Entrepinares); Enrique Celma Alonso (Intel); Sergio Torres Alonso (Inetum)
+
+La crónica posterior de Inetum confirma la celebración de la séptima edición en el Museo Nacional de Escultura de Valladolid y la participación nominal de Juan Delfín Peláez en la primera mesa redonda sobre IA en el puesto de trabajo.
+
+[Source](https://www.castillayleoneconomica.es/inetum-castilla-leon-economica-organizan-26-noviembre-entic-castilla-leon/) · [Inetum post-event report shared by Carlos Junquera Cachero](https://es.linkedin.com/posts/cachero_inetum-digitalimpact-entic-activity-7267446260465356800-vdvX)
 
 ## 2024-11-21 · Cybersecurity & Identification 2024
 
