@@ -1758,6 +1758,28 @@
     "selected": false
   },
   {
+    "date": "2021-11-12",
+    "year": "2021",
+    "event": "HoneyCON 2021",
+    "session": "INCIBE Hacking School — Academia Hacker",
+    "city": "Guadalajara",
+    "country": "Spain",
+    "organizer": "HoneySec / UNED Guadalajara",
+    "type": "Speaker",
+    "role": "INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Organiser report and speaker confirmation",
+    "people": "",
+    "summary": "The organiser's report published on 14 November 2021 confirms that INCIBE opened the Friday technical talks with a presentation of its hacker academy. The programme screenshot retained by the speaker places INCIBE Hacking School at 16:15 on 12 November; a contemporaneous Honey_SEC social media screenshot and the speaker's own confirmation support the attribution. The public report names INCIBE rather than the individual presenter. The separate CTF workshop scheduled for 13 November is not counted here.",
+    "sources": [
+      [
+        "Official organiser's retrospective report",
+        "https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2020-11/2020-12",
     "year": "2020",
     "event": "Entrevista APIEM — Luces y Ondas",

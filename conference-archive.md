@@ -1,8 +1,8 @@
 # Conference archive
 
-Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
+Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Entries require public documentation of individual participation or a scheduled role, or public documentation of the specific institutional contribution combined with explicit speaker confirmation and corroborating contemporaneous records. The latter are labelled separately. Private records alone and unconfirmed institutional event references are excluded.
 
-101 entries. Updated 12 December 2026.
+102 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -700,6 +700,16 @@ Burgos / online · Spain · CIFP Juan de Colonia · Workshop instructor · Técn
 Navarra · Spain · Veridas · Panellist · Experto en ciberseguridad en INCIBE · Cyber risk · Documented participation
 
 [Source](https://veridas.com/es/segunda-edicion-challenge-ctf-ciberseguridad/)
+
+## 2021-11-12 · HoneyCON 2021
+
+INCIBE Hacking School — Academia Hacker
+
+Guadalajara · Spain · HoneySec / UNED Guadalajara · Speaker · INCIBE · Cybersecurity education · Organiser report and speaker confirmation
+
+The organiser's report published on 14 November 2021 confirms that INCIBE opened the Friday technical talks with a presentation of its hacker academy. The programme screenshot retained by the speaker places INCIBE Hacking School at 16:15 on 12 November; a contemporaneous Honey_SEC social media screenshot and the speaker's own confirmation support the attribution. The public report names INCIBE rather than the individual presenter. The separate CTF workshop scheduled for 13 November is not counted here.
+
+[Official organiser's retrospective report](https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html)
 
 ## 2020-11/2020-12 · Entrevista APIEM — Luces y Ondas
 

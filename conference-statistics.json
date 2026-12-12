@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-12",
-  "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.",
-  "contributions": 101,
-  "distinct_event_series_and_editions": 90,
+  "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Entries require public documentation of individual participation or a scheduled role, or public documentation of the specific institutional contribution combined with explicit speaker confirmation and corroborating contemporaneous records. The latter are labelled separately. Private records alone and unconfirmed institutional event references are excluded.",
+  "contributions": 102,
+  "distinct_event_series_and_editions": 91,
   "selected": 10,
   "by_year": {
     "2007": 1,
@@ -14,6 +14,7 @@
     "2018": 7,
     "2019": 9,
     "2020": 3,
+    "2021": 1,
     "2022": 10,
     "2023": 18,
     "2024": 22,
@@ -24,6 +25,7 @@
     "Announced programme in contemporary press": 1,
     "Archived organiser speaker biography": 1,
     "Documented participation": 62,
+    "Organiser report and speaker confirmation": 1,
     "Professional journal and historical CV": 1,
     "Published programme": 29,
     "Retrospective press and speaker confirmation": 1,
@@ -38,18 +40,18 @@
     "Moderator": 2,
     "Opening speaker": 6,
     "Panellist": 23,
-    "Speaker": 39,
+    "Speaker": 40,
     "Workshop instructor": 10
   },
   "by_country": {
-    "Spain": 101
+    "Spain": 102
   },
   "by_topic": {
     "Artificial intelligence": 2,
     "Awareness and skills": 20,
     "Critical infrastructure": 1,
     "Cyber risk": 11,
-    "Cybersecurity education": 24,
+    "Cybersecurity education": 25,
     "Digital forensics and threat analysis": 2,
     "Digital operational resilience": 6,
     "Financial cybersecurity": 15,
