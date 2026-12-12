@@ -733,6 +733,16 @@ El programa de EducaMadrid identifica a Juan Delfín Peláez, experto en ciberse
 
 [Programa institucional](https://www.educa2.madrid.org/web/jrodriguezpascua/proyectos/planes-nacionales-sepe/jornadas-tecnicas-del-sector-it)
 
+## 2019-06-17 · IES Beatriz Ossorio de Fabero — charla de ciberseguridad
+
+Charla sobre ciberseguridad (topic)
+
+Fabero · Spain · IES Beatriz Ossorio · Speaker · Experto en ciberseguridad de INCIBE · Cybersecurity education · Documented participation
+
+BierzoTV's report dated 19 June 2019 explicitly identifies Juan Delfín Peláez of INCIBE as the speaker at the cybersecurity talk held on 17 June for fourth-year ESO and first-year Bachillerato pupils, marking the introduction of the Sistemas Microinformáticos y Redes vocational programme. The exact formal talk title is not stated.
+
+[Contemporary local press report and event photograph](https://www.bierzotv.com/el-ies-beatriz-ossorio-de-fabero-abre-el-plazo-de-inscripcion-para-el-nuevo-ciclo-de-sistemas-microinformaticos-y-redes/)
+
 ## 2019-04-26 · UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad
 
 Descubre las oportunidades profesionales en Ciberseguridad
