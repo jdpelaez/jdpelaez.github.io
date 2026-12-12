@@ -918,11 +918,11 @@
     "selected": false
   },
   {
-    "date": "2024-02",
+    "date": "2024-02-20",
     "year": "2024",
     "event": "SHIFT, Commvault",
     "session": "Cybersecurity trends in Spanish businesses (topic)",
-    "city": "",
+    "city": "Madrid",
     "country": "Spain",
     "organizer": "Commvault",
     "type": "Speaker",
@@ -934,9 +934,13 @@
       [
         "Source",
         "https://noticias.ai/ia-toma-protagonismo-shift-evento-commvault-sobre-ciberresiliencia/"
+      ],
+      [
+        "Independent magazine report — TAI Price Book, March 2024, p. 46",
+        "https://taipricebook.es/wp-content/uploads/2024/03/Revista-Digital-Tai-Pricebook-Marzo-2024-1.pdf#page=46"
       ]
     ],
-    "summary": "",
+    "summary": "La crónica de TAI Price Book (marzo de 2024, p. 46) confirma que el evento se celebró el 20 de febrero en Green Patio, Madrid, y documenta la intervención sobre las tendencias de ciberseguridad y la madurez de la ciberresiliencia en distintos sectores empresariales. El título formal de la sesión no se ha recuperado.",
     "selected": false
   },
   {
