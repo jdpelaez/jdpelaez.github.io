@@ -1,14 +1,14 @@
 {
   "as_of": "2026-12-12",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.",
-  "contributions": 93,
-  "distinct_event_series_and_editions": 84,
+  "contributions": 95,
+  "distinct_event_series_and_editions": 86,
   "selected": 10,
   "by_year": {
     "2007": 1,
     "2008": 1,
     "2014": 1,
-    "2015": 2,
+    "2015": 3,
     "2016": 2,
     "2017": 5,
     "2018": 7,
@@ -18,12 +18,12 @@
     "2023": 16,
     "2024": 21,
     "2025": 8,
-    "2026": 9
+    "2026": 10
   },
   "by_evidence": {
     "Announced programme in contemporary press": 1,
     "Archived organiser speaker biography": 1,
-    "Documented participation": 52,
+    "Documented participation": 54,
     "Professional journal and historical CV": 1,
     "Published programme": 33,
     "Speaker’s public account": 5
@@ -32,6 +32,7 @@
     "Guest lecturer": 4,
     "Institutional opening": 4,
     "Listed speaker": 4,
+    "Media contribution": 2,
     "Media interview": 6,
     "Moderator": 2,
     "Opening speaker": 5,
@@ -40,17 +41,17 @@
     "Workshop instructor": 9
   },
   "by_country": {
-    "Spain": 93
+    "Spain": 95
   },
   "by_topic": {
     "Artificial intelligence": 2,
     "Awareness and skills": 17,
     "Critical infrastructure": 1,
-    "Cyber risk": 10,
+    "Cyber risk": 11,
     "Cybersecurity education": 22,
     "Digital forensics and threat analysis": 2,
     "Digital operational resilience": 6,
-    "Financial cybersecurity": 14,
+    "Financial cybersecurity": 15,
     "Fraud prevention": 4,
     "Identity and access management": 1,
     "Incident response": 4,
