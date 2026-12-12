@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
 
-93 entries. Updated 12 December 2026.
+95 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -28,6 +28,16 @@ Session participants: Miryam Hernández, Ricardo Gutiérrez, Julia Franz, Daniel
 The event took place on 9 October 2026, 10:15–12:15, at LOOM Salamanca, Madrid, according to the invitation and agenda retained in the personal archive. Ethic's subsequent public report and video confirm Juan Delfín Peláez's participation in the discussion on fraud prevention, proactive detection and cooperation between organisations. The event date is based on the private agenda, not the later publication date.
 
 [Ethic — public report and video](https://ethic.es/nuevos-desafios-seguridad-digital)
+
+## 2026-08-09 · RTPA — Los ciberataques aumentan y la banca refuerza su protección
+
+Expert contribution on collaborative cyber defence and AI in banking
+
+Spain · Radiotelevisión del Principado de Asturias (RTPA) · Media contribution · Responsable de banca de INCIBE · Financial cybersecurity · Documented participation
+
+RTPA attributes comments about CECA's AI observatory and collaborative defence initiative to Juan Delfín Peláez. The article was published on 9 August 2026 and updated on 10 August. The date refers to publication; an individual interview or television appearance has not been independently established.
+
+[RTPA — original report in Asturian](https://www.rtpa.es/noticias-ciencia-ast/2026-08-09/Los-ciberataques-medren-y-la-banca-refuerza-la-so-proteccion_111786269232.html) · [RTPA — AMP edition](https://www.rtpa.es/noticias-ciencia-ast-amp/2026-08-09/Los-ciberataques-medren-y-la-banca-refuerza-la-so-proteccion_111786269232.html)
 
 ## 2026-06-16 · CyberSecurity Bank & Government España 2026
 
@@ -199,7 +209,7 @@ Valladolid · Spain · Inetum and Castilla y León Económica · Panellist · Re
 
 ## 2024-11-21 · Cybersecurity & Identification 2024
 
-Individual session title unavailable.
+
 
 Madrid · Spain · iKN Spain · Speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
 
@@ -559,7 +569,7 @@ Gijón · Spain · Cluster TIC Asturias and Girol Consulting · Speaker · Gabin
 
 ## 2022-11-07 · V Congreso Nacional Antifraude
 
-Individual session title unavailable.
+
 
 Spain · World Compliance Association, AEECF and Evidentia University · Speaker · Miembro del Gabinete de Dirección de INCIBE · Fraud prevention · Published programme
 
@@ -603,7 +613,7 @@ Burgos / online · Spain · CIFP Juan de Colonia · Workshop instructor · Técn
 
 ## 2022 · Challenge CTF Ciberseguridad Veridas
 
-Individual session title unavailable.
+
 
 Navarra · Spain · Veridas · Panellist · Experto en ciberseguridad en INCIBE · Cyber risk · Documented participation
 
@@ -707,7 +717,7 @@ La prensa local del 19 de febrero y las noticias institucionales de la UdL docum
 
 ## 2019-01-25 · Cyberworking Academy 2019
 
-Individual session title unavailable.
+
 
 Ponferrada · Spain · UNED Ponferrada and Cyberworking · Speaker · Cybersecurity education · Documented participation
 
@@ -727,7 +737,7 @@ The Summer BootCamp brought policy makers and cybersecurity professionals to Le�
 
 Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)
 
-León · Spain · INCIBE and Organization of American States (OAS) · Workshop instructor ·  · Privacy · Published programme
+León · Spain · INCIBE and Organization of American States (OAS) · Workshop instructor · Privacy · Published programme
 
 INCIBE's public detailed agenda names Juan Delfín Peláez as instructor for Workshop T31, Group 14 (Policy Makers, intensive level 1), Monday 16 July 2018, 10:30–13:00. This is separate from Workshop T41 on 23 July. The agenda confirms the scheduled role.
 
@@ -857,7 +867,7 @@ Madrid · Spain · Centro de Ciberseguridad Industrial · Panellist · INCIBE ·
 
 Session participants: José Valiente (moderator), José Luis Laguna, José Ignacio Redondo, Olivier Bailliez
 
-[Organizer report (panel and photograph)](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=10)
+[Organizer report, panel and photograph](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=10)
 
 ## 2015-12-16 · Encuentro La Voz de la Industria 2015
 
@@ -866,6 +876,16 @@ Avances del Esquema Nacional de Ciberseguridad Industrial (ENCI)
 Madrid · Spain · Centro de Ciberseguridad Industrial · Speaker · INCIBE · Industrial cybersecurity · Documented participation
 
 [Source](https://www.cci-es.org/wp-content/uploads/Informe-resumen-del-encuentro-16-Dic-2015.pdf#page=7)
+
+## 2015 · MIT Technology Review en español — mobile cybersecurity
+
+Cómo evitar que hackeen a tu empresa el próximo lunes por culpa de tu móvil
+
+Spain · MIT Technology Review en español · Media contribution · Experto en ciberseguridad de INCIBE · Cyber risk · Documented participation
+
+The 2015 article attributes direct expert statements on isolated backups, incident response and ransom payments to Juan Delfín, an INCIBE cybersecurity expert. Attribution uses the shortened name and matching professional affiliation. The exact publication day has not been recovered; this is a press contribution, not an authored article or conference.
+
+[MIT Technology Review en español — article](https://www.technologyreview.es/article/como-evitar-que-hackeen-tu-empresa-el-proximo-lunes-por-culpa-de-tu-movil)
 
 ## 2014-02-21 · XI Jornadas Técnicas de Informática Sanitaria
 
@@ -891,7 +911,7 @@ Catálogo de Soluciones de seguridad: hacia una taxonomía del mercado
 
 León · Spain · INTECO — I Encuentro Nacional de la Industria de Seguridad en España · Speaker · Consultor del Centro Demostrador de Seguridad para la Pyme, INTECO · Cybersecurity education · Published programme
 
-Session participants: [Elisa Vivancos Cerezo (INTECO)](https://autelsi.es/index.php/eventos/seminarios/277-seminarios/insiders-2021/2669-ponentes-webinar-amenazas-internas-de-ciberseguridad-insiders-2021), Juan Delfín Peláez Álvarez (INTECO)
+Session participants: Elisa Vivancos Cerezo (INTECO), Juan Delfín Peláez Álvarez (INTECO)
 
 The official archived workshop T31 programme identifies both speakers and the exact presentation title. The original 17-slide presentation, dated 23 November 2007, covers classification of security providers and solutions, catalogue development, assisted search and a demonstration. The workshop began at 11:00 in Salón Juni, León.
 
