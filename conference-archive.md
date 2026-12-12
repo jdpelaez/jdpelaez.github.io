@@ -389,6 +389,18 @@ The event listing identifies 12 March 2024 at El Beatriz Madrid. Cyberzaintza's 
 
 [Source](https://ciberseguridad.euskadi.eus/impulso-empresas/presencia-congresos/cybersecurity-bank-insurance-finance-summit-2024/webcyb00-contevento/es/) · [Event date and speaker listing](https://app.qwoted.com/opportunities/event-cybersecurity-bank-insurance-finance-summit-2024)
 
+## 2024-03-07 · I Encuentro Hablemos de datos e inteligencia artificial — Economia DataTech
+
+Cybersecurity, NIS2 and staff training (topic)
+
+Valencia · Spain · Economia DataTech — Facultat d'Economia, Universitat de València · Speaker · Responsable del Sector Estratégico Financiero y TIC, INCIBE · Awareness and skills · Documented participation
+
+Session participants: Santiago G. González (Policía Nacional); Britt Koelman and Ivan Minguez Guillem (Open Line); Carlos Andreu Llaneras and Patricia Gómez Campos (AITANA)
+
+Clara Martínez Fuentes's contemporary account names Juan Delfín Peláez among the speakers. An attendee dates the event to 7 March and Virgilio Pérez Giménez's reproduced account describes his remarks on NIS2 and employee cybersecurity training. The formal presentation title has not been recovered.
+
+[Organiser Clara Martínez Fuentes's post-event account](https://es.linkedin.com/posts/clara-martinez-fuentes_hoy-hemos-disfrutado-con-el-i-encuentro-activity-7171538379694563330-m2zR) · [Attendee account confirming 7 March](https://es.linkedin.com/posts/maria-yu-garcia_bia-bia-economiadatatech-activity-7178527084695220226-XOUn) · [Virgilio Pérez Giménez's account reproduced on LinkedIn](https://es.linkedin.com/in/german-escobar-lluch)
+
 ## 2024-02-20 · SHIFT, Commvault
 
 Cybersecurity trends in Spanish businesses (topic)
