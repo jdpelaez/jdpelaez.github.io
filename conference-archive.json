@@ -1846,6 +1846,28 @@
     "selected": false
   },
   {
+    "date": "2019-06-17",
+    "year": "2019",
+    "event": "IES Beatriz Ossorio de Fabero — charla de ciberseguridad",
+    "session": "Charla sobre ciberseguridad (topic)",
+    "city": "Fabero",
+    "country": "Spain",
+    "organizer": "IES Beatriz Ossorio",
+    "type": "Speaker",
+    "role": "Experto en ciberseguridad de INCIBE",
+    "topic": "Cybersecurity education",
+    "evidence": "Documented participation",
+    "people": "",
+    "sources": [
+      [
+        "Contemporary local press report and event photograph",
+        "https://www.bierzotv.com/el-ies-beatriz-ossorio-de-fabero-abre-el-plazo-de-inscripcion-para-el-nuevo-ciclo-de-sistemas-microinformaticos-y-redes/"
+      ]
+    ],
+    "summary": "BierzoTV's report dated 19 June 2019 explicitly identifies Juan Delfín Peláez of INCIBE as the speaker at the cybersecurity talk held on 17 June for fourth-year ESO and first-year Bachillerato pupils, marking the introduction of the Sistemas Microinformáticos y Redes vocational programme. The exact formal talk title is not stated.",
+    "selected": false
+  },
+  {
     "date": "2019-04-26",
     "year": "2019",
     "event": "UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad",
