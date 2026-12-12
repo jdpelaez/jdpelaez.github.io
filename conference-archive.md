@@ -371,13 +371,15 @@ The event listing identifies 12 March 2024 at El Beatriz Madrid. Cyberzaintza's 
 
 [Source](https://ciberseguridad.euskadi.eus/impulso-empresas/presencia-congresos/cybersecurity-bank-insurance-finance-summit-2024/webcyb00-contevento/es/) · [Event date and speaker listing](https://app.qwoted.com/opportunities/event-cybersecurity-bank-insurance-finance-summit-2024)
 
-## 2024-02 · SHIFT, Commvault
+## 2024-02-20 · SHIFT, Commvault
 
 Cybersecurity trends in Spanish businesses (topic)
 
-Spain · Commvault · Speaker · Responsable del Sector Estratégico Financiero y TIC en INCIBE-CERT · Cyber risk · Documented participation
+Madrid · Spain · Commvault · Speaker · Responsable del Sector Estratégico Financiero y TIC en INCIBE-CERT · Cyber risk · Documented participation
 
-[Source](https://noticias.ai/ia-toma-protagonismo-shift-evento-commvault-sobre-ciberresiliencia/)
+La crónica de TAI Price Book (marzo de 2024, p. 46) confirma que el evento se celebró el 20 de febrero en Green Patio, Madrid, y documenta la intervención sobre las tendencias de ciberseguridad y la madurez de la ciberresiliencia en distintos sectores empresariales. El título formal de la sesión no se ha recuperado.
+
+[Source](https://noticias.ai/ia-toma-protagonismo-shift-evento-commvault-sobre-ciberresiliencia/) · [Independent magazine report — TAI Price Book, March 2024, p. 46](https://taipricebook.es/wp-content/uploads/2024/03/Revista-Digital-Tai-Pricebook-Marzo-2024-1.pdf#page=46)
 
 ## 2024-01-30 · I Cyber Resilience Forum
 
