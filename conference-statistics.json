@@ -1,10 +1,11 @@
 {
   "as_of": "2026-12-12",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.",
-  "contributions": 94,
-  "distinct_event_series_and_editions": 84,
+  "contributions": 95,
+  "distinct_event_series_and_editions": 85,
   "selected": 9,
   "by_year": {
+    "2007": 1,
     "2008": 1,
     "2014": 1,
     "2015": 2,
@@ -22,7 +23,7 @@
   },
   "by_evidence": {
     "Announced programme in contemporary press": 1,
-    "Archived organiser speaker biography": 1,
+    "Archived organiser speaker biography": 2,
     "Documented participation": 53,
     "Original dated presentation + organiser recap": 1,
     "Original presentation and historical CV": 1,
@@ -33,7 +34,7 @@
   "by_type": {
     "Guest lecturer": 4,
     "Institutional opening": 4,
-    "Listed speaker": 3,
+    "Listed speaker": 4,
     "Media interview": 6,
     "Moderator": 2,
     "Opening speaker": 5,
@@ -42,14 +43,14 @@
     "Workshop instructor": 9
   },
   "by_country": {
-    "Spain": 94
+    "Spain": 95
   },
   "by_topic": {
     "Artificial intelligence": 2,
     "Awareness and skills": 18,
     "Critical infrastructure": 1,
     "Cyber risk": 10,
-    "Cybersecurity education": 22,
+    "Cybersecurity education": 23,
     "Digital forensics and threat analysis": 2,
     "Digital operational resilience": 6,
     "Financial cybersecurity": 14,
