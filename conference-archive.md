@@ -625,7 +625,7 @@ Online · Spain · Universidad de León / Ministerio de Defensa · Guest lecture
 
 La ficha institucional del curso concluido incluye a Juan Delfín Peláez en el profesorado. La duración global fue de 212,5 horas, sin desglose individual de docencia ni asignación nominal de módulos.
 
-[Ficha institucional ULE](https://actividadesextensionuniversitaria.unileon.es/curso.aspx?id=1909)
+[Ficha institucional ULE / FGULEM](https://fgulem.unileon.es/euniversitaria/curso.aspx?id=1909)
 
 ## 2020-02-07 · Cyberworking Academy 2020
 
@@ -813,11 +813,11 @@ La prensa local del 29/06/2017 anunció una primera intervención de Juan D. Pel
 
 Están atacándonos: ¿cómo gestionar la ciberdelincuencia?
 
-A Coruña · Spain · Fundación Inade · Speaker · Ponente de INCIBE; diapositivas originales fechadas y firmadas · Incident response · Original presentation and historical CV
+A Coruña · Spain · Fundación Inade · Speaker · Ponente de INCIBE; diapositivas originales fechadas y firmadas · Incident response · Documented participation
 
-La presentación titulada «Están atacándonos: ¿cómo gestionar la ciberdelincuencia?» lleva el nombre completo del ponente, la indicación «FORO INADE», A Coruña y la fecha 4 de mayo de 2017. El CV histórico recoge la misma participación. La copia consultable está alojada en un espejo de terceros, no en la web actual del organizador.
+La presentación original identifica al ponente, el título, A Coruña y el 4 de mayo de 2017. La crónica de PymeSeguros confirma expresamente la intervención de Juan Peláez, consultor de INCIBE, en la jornada organizada por Fundación Inade y la Cámara de Comercio de A Coruña. Ambas fuentes se complementan.
 
-[Presentación de la ponencia conservada en Scribd](https://es.scribd.com/document/583566272/01-presentacion-incibe)
+[Presentación de la ponencia conservada en Scribd](https://es.scribd.com/document/583566272/01-presentacion-incibe) · [Crónica contemporánea — PymeSeguros, mayo de 2017, p. 50](https://pymeseguros.com/sites/default/files/pymeseguros_mayo.pdf#page=50)
 
 ## 2017-05 · Transformación digital: retos y amenazas para ti y tu negocio
 
