@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
 
-94 entries. Updated 12 December 2026.
+93 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -463,11 +463,13 @@ Recorded interview at the ninth edition of Revolution Banking, held on 25 May 20
 
 ## 2023-05-05/2023-05-07 · Hackén 2023
 
-Individual session title unavailable.
+Listed speaker (specific session title not recovered)
 
-Jaén · Spain · Hackén · Speaker · Experto en Ciberseguridad en INCIBE · Cyber risk · Documented participation
+Jaén · Spain · Hackén · Listed speaker · Experto en Ciberseguridad en INCIBE · Cyber risk · Published programme
 
-[Source](https://hacken.es/edicion/2023)
+The official Hackén 2023 speaker roster lists Juan Delfín as an INCIBE cybersecurity expert and links directly to his LinkedIn profile. The precise session and its delivery are not independently established.
+
+[Official speaker roster with linked professional profile](https://hacken.es/edicion/2023)
 
 ## 2023-04-26 · Nodo Seguridad de la Información de Asturias
 
@@ -606,16 +608,6 @@ Individual session title unavailable.
 Navarra · Spain · Veridas · Panellist · Experto en ciberseguridad en INCIBE · Cyber risk · Documented participation
 
 [Source](https://veridas.com/es/segunda-edicion-challenge-ctf-ciberseguridad/)
-
-## 2021-11-12 · VII Congreso HoneyCON 2021
-
-flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE
-
-Guadalajara · Spain · HoneySEC y UNED Guadalajara · Speaker · Ponencia de INCIBE; diapositivas originales fechadas y firmadas por Juan Delfín Peláez · Cybersecurity education · Original dated presentation + organiser recap
-
-La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y creada el 11 de noviembre de 2021, identifica a Juan Delfín Peláez como ponente y trata sobre el programa Academia Hacker. La crónica oficial de HoneySEC documenta que INCIBE abrió las charlas técnicas de HoneyCON el viernes 12 de noviembre de 2021 para presentar Academia Hacker. La correspondencia entre ambos documentos permite identificar la sesión con un respaldo más sólido que la referencia genérica en el CV de 2022. El programa público consultado no atribuye nominalmente esa charla, por lo que la vinculación personal se apoya en las diapositivas originales del ponente.
-
-[Crónica del organizador](https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html)
 
 ## 2020-11/2020-12 · Entrevista APIEM — Luces y Ondas
 
@@ -837,7 +829,7 @@ Session participants: María Luisa Lagunilla Ruiloba; Fernando García Andrés
 
 El Colegio de Economistas de Cantabria documentó una conferencia específica de Juan Delfín Peláez titulada «Incidentes de Ciberseguridad en empresas: situación actual». La revista reproduce una fotografía con los participantes identificados. El CV histórico la sitúa en mayo de 2017, sin especificar día.
 
-[Revista Economistas Cantabria nº 54 (2016–2017), p. 20](https://economistascantabria.com/wp-content/uploads/2021/02/REVISTA-No-54-1.pdf#page=20) · [Revista Economistas nº 28 (noviembre 2017), p. 55](https://www.economistas.es/Contenido/Consejo/Revistas/Economistas28.pdf#page=57)
+[Revista Economistas Cantabria nº 54 (2016–2017), p. 20](https://economistascantabria.com/wp-content/uploads/2021/02/REVISTA-No-54-1.pdf#page=20) · [Revista Economistas nº 28 (noviembre 2017), p. 55](https://economistas.es/Contenido/Consejo/Revistas/economistas/Economistas28.pdf#page=57)
 
 ## 2016-11-04 · II Edición LexDatum — Derecho para profesionales de la informática
 
