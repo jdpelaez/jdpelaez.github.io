@@ -304,9 +304,9 @@
     "type": "Speaker",
     "role": "INCIBE",
     "topic": "Financial cybersecurity",
-    "evidence": "Published programme",
+    "evidence": "Documented participation",
     "people": "",
-    "summary": "El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista.",
+    "summary": "El programa de la séptima edición de Data Bank, publicado por OPPLUS, identifica a Juan Delfín como responsable de ciberseguridad del sector financiero de INCIBE y ponente de la sesión de las 09:15. El programa acredita su participación prevista. La crónica posterior de Revolution Banking, reproducida por Marisa Pascual Alonso, confirma su intervención y resume sus aportaciones sobre fraude habilitado por IA, DORA, intercambio de inteligencia y resiliencia coordinada.",
     "sources": [
       [
         "Programa de OPPLUS",
@@ -315,6 +315,10 @@
       [
         "Ponentes iKN",
         "https://www.revolutionbanking.es/data-bank-speakers-2025/"
+      ],
+      [
+        "Organiser's post-event report shared by Marisa Pascual Alonso",
+        "https://es.linkedin.com/posts/marisapascualalonso_databank2025-activity-7399457750424039424-1QQ0"
       ]
     ],
     "selected": false
@@ -566,15 +570,19 @@
     "type": "Panellist",
     "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
     "topic": "Artificial intelligence",
-    "evidence": "Published programme",
-    "people": "",
+    "evidence": "Documented participation",
+    "people": "Rafael Guerrero Paunero (Grupo Entrepinares); Enrique Celma Alonso (Intel); Sergio Torres Alonso (Inetum)",
     "sources": [
       [
         "Source",
         "https://www.castillayleoneconomica.es/inetum-castilla-leon-economica-organizan-26-noviembre-entic-castilla-leon/"
+      ],
+      [
+        "Inetum post-event report shared by Carlos Junquera Cachero",
+        "https://es.linkedin.com/posts/cachero_inetum-digitalimpact-entic-activity-7267446260465356800-vdvX"
       ]
     ],
-    "summary": "",
+    "summary": "La crónica posterior de Inetum confirma la celebración de la séptima edición en el Museo Nacional de Escultura de Valladolid y la participación nominal de Juan Delfín Peláez en la primera mesa redonda sobre IA en el puesto de trabajo.",
     "selected": false
   },
   {
