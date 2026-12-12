@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
 
-94 entries. Updated 12 December 2026.
+95 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -901,4 +901,15 @@ León · Spain · INTECO — II Encuentro Nacional de la Industria de Seguridad 
 
 El archivo oficial de II ENISE conserva una página individual de Juan Delfín Peláez Álvarez entre los ponentes. Identifica que desde mayo de 2007 era consultor del Centro Demostrador de Seguridad para la Pyme de INTECO y responsable del Catálogo de Empresas y Soluciones de Seguridad TIC. No se ha recuperado el título de la sesión que pudo impartir. El lanzamiento del catálogo del 21 de octubre fue presentado institucionalmente por Enrique Martínez Marín; no debe atribuirse esa presentación a Juan.
 
-[Ficha original de ponente de II ENISE (Wayback Machine)](https://web.archive.org/web/20091213190839/https://2enise.inteco.es/component/content/article/31-juan-delfin-pelaez-alvarez) · [Acto histórico de presentación del catálogo, 21 octubre 2008](https://web.archive.org/web/20091115165105/http://2enise.inteco.es/lang-es/presentacion-catalogo)
+[Ficha original de ponente de II ENISE (Wayback Machine)](https://web.archive.org/web/20091213190839/https://2enise.inteco.es/component/content/article/31-juan-delfin-pelaez-alvarez) · [Acto histórico de presentación del catálogo, 21 octubre 2008](https://web.archive.org/web/20091115165105/http://2enise.inteco.es/lang-es/presentacion-catalogo) · [Official archived list of 152 speakers](https://web.archive.org/web/20091213170603/http://2enise.inteco.es/lang-es/ponentes)
+
+## 2007-11-21/2007-11-23 · I ENISE — ficha histórica de ponente
+
+Listed speaker (specific session title not recovered)
+
+León · Spain · INTECO — I Encuentro Nacional de la Industria de Seguridad en España · Listed speaker · Consultor del Centro Demostrador de Seguridad para la Pyme, INTECO · Cybersecurity education · Archived organiser speaker biography
+
+The official archived website of the first ENISE contains an individual speaker biography for Juan Delfín Peláez Álvarez, linked from its roster of 157 speakers. It identifies him as a consultant at INTECO's Centro Demostrador de Seguridad para la Pyme. The specific session and actual delivery have not been independently recovered.
+
+[Official archived individual speaker biography](https://web.archive.org/web/20091211024650/https://1enise.inteco.es/juan-delfin-pelaez-alvarez) · [Official archived speaker roster](https://web.archive.org/web/20091211013044/https://1enise.inteco.es/ponentes) · [Official archived programme](https://web.archive.org/web/20091211014152/https://1enise.inteco.es/agenda-de-enise)
+
