@@ -48,6 +48,32 @@
     ]
   },
   {
+    "date": "2026-08-09",
+    "year": "2026",
+    "event": "RTPA — Los ciberataques aumentan y la banca refuerza su protección",
+    "session": "Expert contribution on collaborative cyber defence and AI in banking",
+    "city": "",
+    "country": "Spain",
+    "organizer": "Radiotelevisión del Principado de Asturias (RTPA)",
+    "type": "Media contribution",
+    "role": "Responsable de banca de INCIBE",
+    "topic": "Financial cybersecurity",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "RTPA attributes comments about CECA's AI observatory and collaborative defence initiative to Juan Delfín Peláez. The article was published on 9 August 2026 and updated on 10 August. The date refers to publication; an individual interview or television appearance has not been independently established.",
+    "sources": [
+      [
+        "RTPA — original report in Asturian",
+        "https://www.rtpa.es/noticias-ciencia-ast/2026-08-09/Los-ciberataques-medren-y-la-banca-refuerza-la-so-proteccion_111786269232.html"
+      ],
+      [
+        "RTPA — AMP edition",
+        "https://www.rtpa.es/noticias-ciencia-ast-amp/2026-08-09/Los-ciberataques-medren-y-la-banca-refuerza-la-so-proteccion_111786269232.html"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2026-06-16",
     "year": "2026",
     "event": "CyberSecurity Bank & Government España 2026",
@@ -2181,6 +2207,28 @@
       ]
     ],
     "summary": "",
+    "selected": false
+  },
+  {
+    "date": "2015",
+    "year": "2015",
+    "event": "MIT Technology Review en español — mobile cybersecurity",
+    "session": "Cómo evitar que hackeen a tu empresa el próximo lunes por culpa de tu móvil",
+    "city": "",
+    "country": "Spain",
+    "organizer": "MIT Technology Review en español",
+    "type": "Media contribution",
+    "role": "Experto en ciberseguridad de INCIBE",
+    "topic": "Cyber risk",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "The 2015 article attributes direct expert statements on isolated backups, incident response and ransom payments to Juan Delfín, an INCIBE cybersecurity expert. Attribution uses the shortened name and matching professional affiliation. The exact publication day has not been recovered; this is a press contribution, not an authored article or conference.",
+    "sources": [
+      [
+        "MIT Technology Review en español — article",
+        "https://www.technologyreview.es/article/como-evitar-que-hackeen-tu-empresa-el-proximo-lunes-por-culpa-de-tu-movil"
+      ]
+    ],
     "selected": false
   },
   {
