@@ -161,7 +161,7 @@ Session participants: Jorge Hernández (AEECF)
 
 The organiser's report published Tuesday 24 June 2025 describes the congress as having taken place the preceding Thursday, 19 June. The official recording confirms the institutional opening. Event date inferred from the retrospective, not the publication date.
 
-[Source](https://asociacioncontraelfraude.com/exito-rotundo-del-i-congreso-de-fraude-digital-y-lucha-contra-la-ciberestafa/) · [Official recording of the institutional welcome](https://www.youtube.com/watch?v=8In6ZKzYDUE) · [Independent press report](https://www.elconfidencialdigital.com/articulo/eca-an/aeecf-celebra-exito-i-congreso-fraude-digital-lucha-ciberestafa-madrid/202506301002211282518.html)
+[Source](https://asociacioncontraelfraude.com/exito-rotundo-del-i-congreso-de-fraude-digital-y-lucha-contra-la-ciberestafa/) · [Official recording of the institutional welcome](https://www.youtube.com/watch?v=8In6ZKzYDUE) · [Independent press report](https://www.elconfidencialdigital.com/articulo/eca-an/aeecf-celebra-exito-i-congreso-fraude-digital-lucha-ciberestafa-madrid/202506301002211282518.html) · [Additional contemporary report — Hotel Emperador](https://www.elconfidencialdigital.com/articulo/an/aeecf-celebra-exito-i-congreso-fraude-digital-lucha-ciberestafa-madrid/20250630100216970723.html)
 
 ## 2025-03-13 · Cybersecurity: Bank, Insurance & Finance Summit 2025
 
@@ -475,7 +475,7 @@ Session participants: Javier Candau (CCN), Álvaro de Lossada (OCC)
 
 Revista SIC's post-event report confirms that Juan Delfín Peláez participated in the ransomware debate alongside Javier Candau (CCN) and Álvaro de Lossada (OCC), moderated by Luis Fernández. The original programme and subsequent report support the same panel, counted only once.
 
-[Source](https://revistasic.es/espacio-tisec/programa-junio-2023/) · [Revista SIC — post-event report](https://revistasic.es/espacio-tisec/cronica-junio2023/)
+[Source](https://revistasic.es/espacio-tisec/programa-junio-2023/) · [Revista SIC — post-event report](https://revistasic.es/espacio-tisec/cronica-junio2023/) · [Original Revista SIC issue 156, printed page 141](https://revistasic.es/sic156/revistasic156.pdf#page=139)
 
 ## 2023-06-08 · XXVI Foro de Gestión de Corredurías, ADECOSE
 
