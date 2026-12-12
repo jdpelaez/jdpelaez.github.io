@@ -647,6 +647,16 @@ The contemporaneous programme published by Palencia en la Red identifies Juan De
 
 [Contemporary programme — Palencia en la Red](https://www.palenciaenlared.es/v-ciberday-en-palencia/) · [Event date — Cadena SER](https://cadenaser.com/castillayleon/2022/10/04/palencia-acoge-el-v-ciberday-bajo-el-lema-gestionar-la-ciberseguridad-supera-el-reto-radio-palencia/)
 
+## 2022-06-21 · C1b3rWall 2022
+
+Iniciación a retos de ciberseguridad CTF de la Academia Hacker INCIBE
+
+Ávila · Spain · Policía Nacional — Escuela Nacional de Policía · Workshop instructor · INCIBE · Cybersecurity education · Speaker’s public account
+
+The speaker’s public post published on 21 June 2022 at 17:35 UTC thanks the attendees of his completed CTF workshop and shares its materials. The official congress page confirms that the event took place from 21 to 23 June in Ávila. The first-day session date is inferred from the contemporary post; no independent session timetable has been recovered.
+
+[Speaker’s contemporary post-event account](https://es.linkedin.com/posts/juan-pelaez-alvarez_c1b3rwall2022-incibe-incibe-activity-6945066687549349888-tUD-) · [Official congress dates](https://c1b3rwall.policia.es/congreso_2022) · [Ministry of Interior opening report](https://www.interior.gob.es/opencms/eu/detalle/articulo/El-director-general-de-la-Policia-inaugura-la-II-edicion-de-C1b3rWall/)
+
 ## 2022-05-21 · OSINTomático Conference 2022
 
 Academia Hacker INCIBE
