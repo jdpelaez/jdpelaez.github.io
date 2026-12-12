@@ -532,6 +532,32 @@
   {
     "date": "2024-11-14",
     "year": "2024",
+    "event": "I Congreso de Hackers",
+    "session": "Clausura del Congreso",
+    "city": "Segovia",
+    "country": "Spain",
+    "organizer": "CIBERSEGURA (Grupo Quick Click Spain)",
+    "type": "Speaker",
+    "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
+    "topic": "Awareness and skills",
+    "evidence": "Documented participation",
+    "people": "",
+    "summary": "The Federación Empresarial Segoviana's contemporary report explicitly acknowledges his remarks at the closing of the congress. The official agenda separately lists his 17:00 presentation; the closing remarks are recorded as a distinct contribution, not a separate event.",
+    "sources": [
+      [
+        "Contemporary report — Federación Empresarial Segoviana",
+        "https://www.fessegovia.es/cerca-de-300-inscritos-en-el-i-congreso-de-hackers-de-segovia/"
+      ],
+      [
+        "Official congress agenda",
+        "https://congresodehackers.es/congreso-de-hackers-2024/"
+      ]
+    ],
+    "selected": false
+  },
+  {
+    "date": "2024-11-14",
+    "year": "2024",
     "event": "VII Congreso de Educación Financiera de Edufinet",
     "session": "Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable online",
     "city": "Málaga",
