@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
 
-92 entries. Updated 12 December 2026.
+93 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -214,6 +214,16 @@ Segovia · Spain · CIBERSEGURA (Grupo Quick Click Spain) · Speaker · Responsa
 I gave the closing talk at the first Congreso de Hackers in Segovia. I outlined the main cybersecurity risks confronting organisations and explained what assistance INCIBE provides. The conference also brought together practitioners working on digital fraud and online crime. My session provided an institutional perspective for an audience that had spent the day hearing technical and investigative accounts. The organiser’s retrospective includes a description of the talk and its original gallery.
 
 [Organizer retrospective and gallery](https://congresodehackers.es/resumen-congreso-de-hackers-2024/)
+
+## 2024-11-14 · I Congreso de Hackers
+
+Clausura del Congreso
+
+Segovia · Spain · CIBERSEGURA (Grupo Quick Click Spain) · Speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Awareness and skills · Documented participation
+
+The Federación Empresarial Segoviana's contemporary report explicitly acknowledges his remarks at the closing of the congress. The official agenda separately lists his 17:00 presentation; the closing remarks are recorded as a distinct contribution, not a separate event.
+
+[Contemporary report — Federación Empresarial Segoviana](https://www.fessegovia.es/cerca-de-300-inscritos-en-el-i-congreso-de-hackers-de-segovia/) · [Official congress agenda](https://congresodehackers.es/congreso-de-hackers-2024/)
 
 ## 2024-11-14 · VII Congreso de Educación Financiera de Edufinet
 
