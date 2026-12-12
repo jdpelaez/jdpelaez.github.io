@@ -1145,22 +1145,22 @@
     "date": "2023-05-05/2023-05-07",
     "year": "2023",
     "event": "Hackén 2023",
-    "session": "",
+    "session": "Listed speaker (specific session title not recovered)",
     "city": "Jaén",
     "country": "Spain",
     "organizer": "Hackén",
-    "type": "Speaker",
+    "type": "Listed speaker",
     "role": "Experto en Ciberseguridad en INCIBE",
     "topic": "Cyber risk",
-    "evidence": "Documented participation",
+    "evidence": "Published programme",
     "people": "",
     "sources": [
       [
-        "Source",
+        "Official speaker roster with linked professional profile",
         "https://hacken.es/edicion/2023"
       ]
     ],
-    "summary": "",
+    "summary": "The official Hackén 2023 speaker roster lists Juan Delfín as an INCIBE cybersecurity expert and links directly to his LinkedIn profile. The precise session and its delivery are not independently established.",
     "selected": false
   },
   {
@@ -1523,28 +1523,6 @@
       ]
     ],
     "summary": "",
-    "selected": false
-  },
-  {
-    "date": "2021-11-12",
-    "year": "2021",
-    "event": "VII Congreso HoneyCON 2021",
-    "session": "flag{4c4d3m1a Hack3r 1NC1BE} — Academia Hacker INCIBE",
-    "city": "Guadalajara",
-    "country": "Spain",
-    "organizer": "HoneySEC y UNED Guadalajara",
-    "type": "Speaker",
-    "role": "Ponencia de INCIBE; diapositivas originales fechadas y firmadas por Juan Delfín Peláez",
-    "topic": "Cybersecurity education",
-    "evidence": "Original dated presentation + organiser recap",
-    "people": "",
-    "sources": [
-      [
-        "Crónica del organizador",
-        "https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html"
-      ]
-    ],
-    "summary": "La presentación original «flag{4c4d3m1a Hack3r 1NC1BE», conservada en Drive y creada el 11 de noviembre de 2021, identifica a Juan Delfín Peláez como ponente y trata sobre el programa Academia Hacker. La crónica oficial de HoneySEC documenta que INCIBE abrió las charlas técnicas de HoneyCON el viernes 12 de noviembre de 2021 para presentar Academia Hacker. La correspondencia entre ambos documentos permite identificar la sesión con un respaldo más sólido que la referencia genérica en el CV de 2022. El programa público consultado no atribuye nominalmente esa charla, por lo que la vinculación personal se apoya en las diapositivas originales del ponente.",
     "selected": false
   },
   {
@@ -2103,7 +2081,7 @@
       ],
       [
         "Revista Economistas nº 28 (noviembre 2017), p. 55",
-        "https://www.economistas.es/Contenido/Consejo/Revistas/Economistas28.pdf#page=57"
+        "https://economistas.es/Contenido/Consejo/Revistas/economistas/Economistas28.pdf#page=57"
       ]
     ],
     "summary": "El Colegio de Economistas de Cantabria documentó una conferencia específica de Juan Delfín Peláez titulada «Incidentes de Ciberseguridad en empresas: situación actual». La revista reproduce una fotografía con los participantes identificados. El CV histórico la sitúa en mayo de 2017, sin especificar día.",
