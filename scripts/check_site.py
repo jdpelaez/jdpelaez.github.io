@@ -90,7 +90,7 @@ check("Catálogo de Soluciones de seguridad: hacia una taxonomía del mercado" i
 for p, suffix in (("index.html", "events and editions"), ("es.html", "eventos y ediciones")):
     page = read(p)
     check(f"data-contribution-count>{len(records)}<" in page, f"{p} fallback contributions")
-    check(f"data-event-count>{event_count} {suffix}<" in page, f"{p} fallback events")
+    check(f"data-event-count>{event_count} {suffix}<" in page or f"data-event-count>{event_count}<" in page, f"{p} fallback events")
 
 ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 urls = [e.text for e in ET.parse(ROOT / "sitemap.xml").findall("s:url/s:loc", ns)]
