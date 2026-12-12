@@ -3,7 +3,7 @@
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.",
   "contributions": 95,
   "distinct_event_series_and_editions": 85,
-  "selected": 9,
+  "selected": 10,
   "by_year": {
     "2007": 1,
     "2008": 1,
@@ -23,23 +23,23 @@
   },
   "by_evidence": {
     "Announced programme in contemporary press": 1,
-    "Archived organiser speaker biography": 2,
+    "Archived organiser speaker biography": 1,
     "Documented participation": 53,
     "Original dated presentation + organiser recap": 1,
     "Original presentation and historical CV": 1,
     "Professional journal and historical CV": 1,
-    "Published programme": 31,
+    "Published programme": 32,
     "Speaker’s public account": 5
   },
   "by_type": {
     "Guest lecturer": 4,
     "Institutional opening": 4,
-    "Listed speaker": 4,
+    "Listed speaker": 3,
     "Media interview": 6,
     "Moderator": 2,
     "Opening speaker": 5,
     "Panellist": 22,
-    "Speaker": 39,
+    "Speaker": 40,
     "Workshop instructor": 9
   },
   "by_country": {
