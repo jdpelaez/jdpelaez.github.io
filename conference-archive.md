@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
 
-95 entries. Updated 12 December 2026.
+101 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -593,9 +593,19 @@ Bermillo de Sayago (Zamora) · Spain · Revista Vive Zamora · Speaker · INCIBE
 
 Session participants: Santiago Requejo (Policía Nacional), David Martínez (Guardia Civil)
 
-The contemporary announcement assigns Juan Delfín of INCIBE the session from 10:30 to 12:30 on 11 January 2023 at Teatro Jesús Santiago Panero. The February retrospective confirms the initiative took place and names him among its experts. The related Toro session is not counted separately without a specific attribution.
+The contemporary announcement assigns Juan Delfín of INCIBE the session from 10:30 to 12:30 on 11 January 2023 at Teatro Jesús Santiago Panero. The February retrospective confirms the initiative took place and names him among its experts. A separate Toro contribution is now recorded on the basis of the retrospective report and the speaker's own confirmation.
 
 [Contemporary programme — Zamora News](https://www.zamoranews.com/provincia/revista-vive-zamora-organiza/20230109203548233065.amp.html) · [Retrospective report — Zamora News](https://www.zamoranews.com/articulo/provincia/revista-vive-zamora-regresa-quinta-edicion-ejemplo-emprendimiento-mundo-rural/20230214113247236146.html)
+
+## 2023 · Jornadas de seguridad en redes sociales — Toro
+
+Seguridad en las redes sociales (topic)
+
+Toro (Zamora) · Spain · Revista Vive Zamora · Speaker · INCIBE · Awareness and skills · Retrospective press and speaker confirmation
+
+A retrospective report published on 14 February 2023 names Juan Delfín of INCIBE among the experts in the outreach initiative held in Toro and Bermillo de Sayago. The speaker confirms his separate participation in Toro. The press account attributes the experts to the series collectively, not to an individual session. The year shown is the reporting year; the exact event date and formal session title remain unverified.
+
+[Retrospective report — Zamora News](https://www.zamoranews.com/articulo/provincia/revista-vive-zamora-regresa-quinta-edicion-ejemplo-emprendimiento-mundo-rural/20230214113247236146.html)
 
 ## 2022-11-22 · AVANTE 2022 — CEEI Asturias
 
