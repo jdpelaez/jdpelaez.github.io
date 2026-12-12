@@ -2,7 +2,7 @@
 
 Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.
 
-93 entries. Updated 12 December 2026.
+94 entries. Updated 12 December 2026.
 
 
 ## 2026-11-19 · Cybersecurity & Identification 2026
@@ -740,6 +740,16 @@ León · Spain · INCIBE and Organization of American States (OAS) · Workshop i
 The Summer BootCamp brought policy makers and cybersecurity professionals to León for international training organised by INCIBE and the Organization of American States. The detailed schedule for the Spanish-language policy group names me as the instructor for its introductory cybersecurity workshop. It identifies the group, the workshop code and the session’s place in the programme. The linked schedule is the public evidence for this teaching assignment.
 
 [Official workshop schedule (PDF)](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc18/agendas/agenda_detallada_grupo17.pdf) · [OAS programme context](https://www.oas.org/summit/sisca/themesdetails.aspx?lang=En&t=2)
+
+## 2018-07-16 · International Cybersecurity Summer BootCamp 2018
+
+Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)
+
+León · Spain · INCIBE and Organization of American States (OAS) · Workshop instructor ·  · Privacy · Published programme
+
+INCIBE's public detailed agenda names Juan Delfín Peláez as instructor for Workshop T31, Group 14 (Policy Makers, intensive level 1), Monday 16 July 2018, 10:30–13:00. This is separate from Workshop T41 on 23 July. The agenda confirms the scheduled role.
+
+[Official INCIBE programme — Group 14, p. 1](https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc18/agendas/agenda_detallada_grupo14.pdf#page=1)
 
 ## 2018-06-01 · Cyberworking 2018
 
