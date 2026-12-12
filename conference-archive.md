@@ -437,11 +437,13 @@ The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–
 
 Evolución del impacto del ransomware en ámbitos públicos y privados
 
-Madrid · Spain · Revista SIC · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Digital forensics and threat analysis · Published programme
+Madrid · Spain · Revista SIC · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Digital forensics and threat analysis · Documented participation
 
 Session participants: Javier Candau (CCN), Álvaro de Lossada (OCC)
 
-[Source](https://revistasic.es/espacio-tisec/programa-junio-2023/)
+Revista SIC's post-event report confirms that Juan Delfín Peláez participated in the ransomware debate alongside Javier Candau (CCN) and Álvaro de Lossada (OCC), moderated by Luis Fernández. The original programme and subsequent report support the same panel, counted only once.
+
+[Source](https://revistasic.es/espacio-tisec/programa-junio-2023/) · [Revista SIC — post-event report](https://revistasic.es/espacio-tisec/cronica-junio2023/)
 
 ## 2023-06-08 · XXVI Foro de Gestión de Corredurías, ADECOSE
 
