@@ -524,26 +524,7 @@
       [
         "Organizer retrospective and gallery",
         "https://congresodehackers.es/resumen-congreso-de-hackers-2024/"
-      ]
-    ],
-    "summary": "I gave the closing talk at the first Congreso de Hackers in Segovia. I outlined the main cybersecurity risks confronting organisations and explained what assistance INCIBE provides. The conference also brought together practitioners working on digital fraud and online crime. My session provided an institutional perspective for an audience that had spent the day hearing technical and investigative accounts. The organiser’s retrospective includes a description of the talk and its original gallery.",
-    "selected": true
-  },
-  {
-    "date": "2024-11-14",
-    "year": "2024",
-    "event": "I Congreso de Hackers",
-    "session": "Clausura del Congreso",
-    "city": "Segovia",
-    "country": "Spain",
-    "organizer": "CIBERSEGURA (Grupo Quick Click Spain)",
-    "type": "Speaker",
-    "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
-    "topic": "Awareness and skills",
-    "evidence": "Documented participation",
-    "people": "",
-    "summary": "The Federación Empresarial Segoviana's contemporary report explicitly acknowledges his remarks at the closing of the congress. The official agenda separately lists his 17:00 presentation; the closing remarks are recorded as a distinct contribution, not a separate event.",
-    "sources": [
+      ],
       [
         "Contemporary report — Federación Empresarial Segoviana",
         "https://www.fessegovia.es/cerca-de-300-inscritos-en-el-i-congreso-de-hackers-de-segovia/"
@@ -553,7 +534,8 @@
         "https://congresodehackers.es/congreso-de-hackers-2024/"
       ]
     ],
-    "selected": false
+    "summary": "I gave the closing talk at the first Congreso de Hackers in Segovia, outlining the main cybersecurity risks confronting organisations and explaining INCIBE's assistance. The organiser explicitly describes this presentation as the closing contribution; the Federación Empresarial Segoviana's report independently corroborates it. Both references document the same session, counted once.",
+    "selected": true
   },
   {
     "date": "2024-11-14",
