@@ -589,11 +589,11 @@
     "date": "2024-11-21",
     "year": "2024",
     "event": "Cybersecurity & Identification 2024",
-    "session": "",
+    "session": "Cumplimiento normativo y ciberseguridad: DORA y NIS2: hacia la resiliencia operacional. Cuál es el impacto de estas normativas",
     "city": "Madrid",
     "country": "Spain",
     "organizer": "iKN Spain",
-    "type": "Speaker",
+    "type": "Opening speaker",
     "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
     "topic": "Financial cybersecurity",
     "evidence": "Documented participation",
@@ -602,9 +602,13 @@
       [
         "Source",
         "https://ikn.es/cybersecurity-amp-identification-speakers-2024/"
+      ],
+      [
+        "Contemporary programme preserved on Scribd",
+        "https://es.scribd.com/document/841122434/Programa-Cybersecurity-Identification-2024"
       ]
     ],
-    "summary": "",
+    "summary": "The preserved fourth-edition programme lists Juan D. Peláez as the inaugural speaker at 09:30–09:50 on 21 November 2024 at Hotel ILUNION Atrium, Madrid. The organiser's post-event speaker roster independently lists him.",
     "selected": false
   },
   {
@@ -1210,7 +1214,7 @@
         "https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-ctf-gesti%C3%B3ndeincidentes-activity-7075394436142145536-hMLm"
       ]
     ],
-    "summary": "The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–12:40 for Retos de ciberseguridad tipo CTF de gestión de incidentes. His public announcement identifies the same session and mentions returning as a speaker. Earlier editions have not yet been individually verified.",
+    "summary": "The official Policía Nacional programme lists Juan Delfín (INCIBE) at 12:00–12:40 for Retos de ciberseguridad tipo CTF de gestión de incidentes. His public announcement identifies the same session and mentions returning as a speaker. The session is listed in Aula 2. His separate 2022 workshop is now independently recorded in this archive.",
     "selected": false
   },
   {
