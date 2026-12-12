@@ -1086,15 +1086,19 @@
     "type": "Panellist",
     "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
     "topic": "Digital forensics and threat analysis",
-    "evidence": "Published programme",
+    "evidence": "Documented participation",
     "people": "Javier Candau (CCN), Álvaro de Lossada (OCC)",
     "sources": [
       [
         "Source",
         "https://revistasic.es/espacio-tisec/programa-junio-2023/"
+      ],
+      [
+        "Revista SIC — post-event report",
+        "https://revistasic.es/espacio-tisec/cronica-junio2023/"
       ]
     ],
-    "summary": "",
+    "summary": "Revista SIC's post-event report confirms that Juan Delfín Peláez participated in the ransomware debate alongside Javier Candau (CCN) and Álvaro de Lossada (OCC), moderated by Luis Fernández. The original programme and subsequent report support the same panel, counted only once.",
     "selected": false
   },
   {
