@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-12",
   "unit": "Individual contributions. Separate sessions can belong to the same event. One four-school outreach series is grouped. Erasmus+ mobilities and associated teaching are excluded and documented separately. An event range can cover several days. Dates are ordered by the start of the activity; month- or year-only records are placed after more precise dates within that period. CyberOps courses are excluded. Only contributions with a public source supporting the individual's participation or listing as a speaker are included. Private records alone and public event references without individual attribution are excluded.",
-  "contributions": 93,
+  "contributions": 94,
   "distinct_event_series_and_editions": 84,
   "selected": 9,
   "by_year": {
@@ -10,7 +10,7 @@
     "2015": 2,
     "2016": 2,
     "2017": 5,
-    "2018": 6,
+    "2018": 7,
     "2019": 8,
     "2020": 3,
     "2021": 1,
@@ -27,7 +27,7 @@
     "Original dated presentation + organiser recap": 1,
     "Original presentation and historical CV": 1,
     "Professional journal and historical CV": 1,
-    "Published programme": 30,
+    "Published programme": 31,
     "Speaker’s public account": 5
   },
   "by_type": {
@@ -39,10 +39,10 @@
     "Opening speaker": 5,
     "Panellist": 22,
     "Speaker": 39,
-    "Workshop instructor": 8
+    "Workshop instructor": 9
   },
   "by_country": {
-    "Spain": 93
+    "Spain": 94
   },
   "by_topic": {
     "Artificial intelligence": 2,
@@ -58,7 +58,7 @@
     "Incident response": 4,
     "Industrial cybersecurity": 4,
     "National cybersecurity strategy": 1,
-    "Privacy": 1,
+    "Privacy": 2,
     "Sector cybersecurity": 2,
     "University–industry cooperation": 1
   }
