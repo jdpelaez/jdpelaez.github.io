@@ -55,9 +55,13 @@ I joined the opening panel on Spain’s national cybersecurity strategy, cyber d
 
 Opening session
 
-Palma de Mallorca · Spain · Cátedra de Ciberseguridad de las Illes Balears · Institutional opening · Responsable Estrategia Financiera, INCIBE-CERT · Sector cybersecurity · Published programme
+Palma de Mallorca · Spain · Cátedra de Ciberseguridad de las Illes Balears · Institutional opening · Responsable Estrategia Financiera, INCIBE-CERT · Sector cybersecurity · Documented participation
 
-[University event page](https://fueib.org/es/ciberseguretat/902/eventos/281/jornada-ciberseguridad-en-la-transformacion-digital-del-sector-turistico) · [Programme shared by the chair director](https://es.linkedin.com/posts/lloren%C3%A7-huguet-i-rotger-83352661_jornada-ciberseguridad-en-la-transformaci%C3%B3n-activity-7452013784593805312-vUpS)
+Session participants: Llorenç Huguet i Rotger; Sebastián González
+
+Grace García Santos's public account identifies Llorenç Huguet i Rotger, Sebastián González and Juan Delfín Peláez welcoming attendees. It corroborates actual participation in the institutional opening.
+
+[University event page](https://fueib.org/es/ciberseguretat/902/eventos/281/jornada-ciberseguridad-en-la-transformacion-digital-del-sector-turistico) · [Programme shared by the chair director](https://es.linkedin.com/posts/lloren%C3%A7-huguet-i-rotger-83352661_jornada-ciberseguridad-en-la-transformaci%C3%B3n-activity-7452013784593805312-vUpS) · [Attendee account of institutional welcome](https://es.linkedin.com/posts/grace-garc%C3%ADa-santos-51b01960_lloren%C3%A7-huguet-i-rotger-sebasti%C3%A1n-gonz%C3%A1lez-activity-7453365856845176832-BoLB)
 
 ## 2026-04-24 · Ciberseguridad en la transformación digital del sector turístico
 
