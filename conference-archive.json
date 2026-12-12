@@ -1862,6 +1862,28 @@
     "selected": true
   },
   {
+    "date": "2018-07-16",
+    "year": "2018",
+    "event": "International Cybersecurity Summer BootCamp 2018",
+    "session": "Taller T31: Introducción CS + Caso Práctico (Privacidad en la Red)",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "INCIBE and Organization of American States (OAS)",
+    "type": "Workshop instructor",
+    "role": "",
+    "topic": "Privacy",
+    "evidence": "Published programme",
+    "people": "",
+    "summary": "INCIBE's public detailed agenda names Juan Delfín Peláez as instructor for Workshop T31, Group 14 (Policy Makers, intensive level 1), Monday 16 July 2018, 10:30–13:00. This is separate from Workshop T41 on 23 July. The agenda confirms the scheduled role.",
+    "sources": [
+      [
+        "Official INCIBE programme — Group 14, p. 1",
+        "https://www.incibe.es/sites/default/files/paginas/summer-bootcamp/sbc18/agendas/agenda_detallada_grupo14.pdf#page=1"
+      ]
+    ],
+    "selected": false
+  },
+  {
     "date": "2018-06-01",
     "year": "2018",
     "event": "Cyberworking 2018",
