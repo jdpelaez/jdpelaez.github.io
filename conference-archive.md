@@ -131,15 +131,15 @@ Online · Spain · CSIC postgraduate training · Guest lecturer · Experto en Ci
 
 ## 2025-06-26 · XXX Foro de Gestión de Corredurías ADECOSE
 
-Ciberseguridad en el sector asegurador
+La problemática de la ciberseguridad en el sector asegurador
 
 Madrid · Spain · ADECOSE · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Financial cybersecurity · Documented participation
 
-Session participants: Félix de Andrés (Deloitte); Francisco Javier Baena Álvarez de Quevedo (DGSFP)
+Session participants: Félix de Andrés (Deloitte); Francisco Javier Baena Álvarez de Quevedo (DGSFP); Carmina Homs Ferret (ADECOSE, moderator)
 
-La crónica posterior del organizador confirma nominalmente su participación en la mesa de ciberseguridad del sector asegurador, junto a representantes de Deloitte y la DGSFP.
+La crónica posterior del organizador confirma nominalmente su participación en la mesa de ciberseguridad del sector asegurador, junto a representantes de Deloitte y la DGSFP. La publicación del ponente precisa el título de la mesa y su moderadora.
 
-[Programme](https://www.adecose.com/wp-content/uploads/2025/06/Programa-XXX-Foro.pdf) · [Announcement](https://pymeseguros.com/adecose-celebrar%C3%A1-el-xxx-foro-de-gesti%C3%B3n-de-corredur%C3%ADas-y-la-cena-anual-2025-el-26-de-junio) · [Organiser post-event report](https://www.adecose.com/eu/adecose-celebra-la-xxx-edicion-del-foro-de-gestion-de-corredurias-y-la-cena-anual-2025/)
+[Programme](https://www.adecose.com/wp-content/uploads/2025/06/Programa-XXX-Foro.pdf) · [Announcement](https://pymeseguros.com/adecose-celebrar%C3%A1-el-xxx-foro-de-gesti%C3%B3n-de-corredur%C3%ADas-y-la-cena-anual-2025-el-26-de-junio) · [Organiser post-event report](https://www.adecose.com/eu/adecose-celebra-la-xxx-edicion-del-foro-de-gestion-de-corredurias-y-la-cena-anual-2025/) · [Independent trade press report](https://www.muysegura.com/adecose-celebra-la-xxx-edicion-del-foro-de-gestion-de-corredurias-y-la-cena-anual-2025/) · [Speaker’s public account](https://es.linkedin.com/posts/juan-pelaez-alvarez_phishing-fraudebec-ransomware-activity-7344462593400397824-nTMY)
 
 ## 2025-06-19 · I Congreso de Fraude Digital y Lucha contra la Ciberestafa
 
@@ -157,11 +157,13 @@ The organiser's report published Tuesday 24 June 2025 describes the congress as 
 
 Panel 8 — cumplimiento normativo DORA y NIS2 y entornos multicloud/híbridos
 
-Spain · Spain · MICE Global Solutions · Panellist · INCIBE · Financial cybersecurity · Documented participation
+Madrid · Spain · MICE Global Solutions · Panellist · INCIBE · Financial cybersecurity · Documented participation
 
-La publicación del ponente y la crónica de otro participante confirman su intervención en el panel 8. El moderador Luis Battistello y GMV confirman la fecha del 13 de marzo de 2025.
+Session participants: Eva Cañete (Unicaja); Jesús González Álvarez (Mutualidad); Luis Alfonso Rodríguez de Trío Pérez Rodríguez de Trío (BNY); Luis Battistello (iC Consult, moderator)
 
-[Crónica del participante Luis Alfonso Rodríguez](https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO) · [Moderador del panel](https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY) · [Fecha — GMV](https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance)
+La publicación del ponente y la crónica de otro participante confirman su intervención en el panel 8. El moderador Luis Battistello y GMV confirman la fecha del 13 de marzo de 2025. El anuncio oficial identifica el auditorio El Beatriz Madrid como sede y la publicación del ponente identifica nominalmente a los participantes.
+
+[Crónica del participante Luis Alfonso Rodríguez](https://es.linkedin.com/posts/lardt_dora-nis2-bny-activity-7306600585158389760-n6GO) · [Moderador del panel](https://es.linkedin.com/posts/luisbattistello_iamexcellence-cbif25-activity-7302988499203350528-Hcpk) · [Publicación del ponente](https://es.linkedin.com/posts/juan-pelaez-alvarez_dora-nis2-ciberseguridad-activity-7305995670379728896-WuBY) · [Fecha — GMV](https://www.gmv.com/es/comunicacion/eventos/cybersecurity-bank-insurance-finance) · [Organiser announcement — venue](https://es.linkedin.com/posts/cybersecurity-bank-finance_cybersecurity-bank-insurance-activity-7255141022857367552-NIMn)
 
 ## 2025-01-22 · Jornada de Ciberseguridad en el Sector Financiero
 
@@ -169,7 +171,9 @@ DORA, fortaleciendo un marco sólido de resiliencia
 
 Madrid · Spain · Fundación Borredá and Red Seguridad · Opening speaker · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Digital operational resilience · Documented participation
 
-[Source](https://www.seguritecnia.es/actualidad/reglamento-dora-una-cuestion-estrategica-para-las-entidades-financieras_20250123.html)
+La grabación publicada el 28 de enero de 2025 incluye la intervención inaugural a partir del minuto 7:31. La crónica del organizador confirma la fecha del 22 de enero y el contenido sobre compartición de inteligencia de ciberamenazas.
+
+[Source](https://www.seguritecnia.es/actualidad/reglamento-dora-una-cuestion-estrategica-para-las-entidades-financieras_20250123.html) · [Event video — opening at 07:31](https://www.youtube.com/watch?v=KTpEAaT93sM&t=451s) · [Organiser report](https://www.redseguridad.com/sectores/financiero/reglamento-dora-una-cuestion-estrategica-para-las-entidades-financieras_20250123.html)
 
 ## 2025-01-17 · INVERCO — DORA: día 1. Listos para el reto
 
