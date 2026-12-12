@@ -2262,9 +2262,43 @@
       [
         "Acto histórico de presentación del catálogo, 21 octubre 2008",
         "https://web.archive.org/web/20091115165105/http://2enise.inteco.es/lang-es/presentacion-catalogo"
+      ],
+      [
+        "Official archived list of 152 speakers",
+        "https://web.archive.org/web/20091213170603/http://2enise.inteco.es/lang-es/ponentes"
       ]
     ],
     "summary": "El archivo oficial de II ENISE conserva una página individual de Juan Delfín Peláez Álvarez entre los ponentes. Identifica que desde mayo de 2007 era consultor del Centro Demostrador de Seguridad para la Pyme de INTECO y responsable del Catálogo de Empresas y Soluciones de Seguridad TIC. No se ha recuperado el título de la sesión que pudo impartir. El lanzamiento del catálogo del 21 de octubre fue presentado institucionalmente por Enrique Martínez Marín; no debe atribuirse esa presentación a Juan.",
+    "selected": false
+  },
+  {
+    "date": "2007-11-21/2007-11-23",
+    "year": "2007",
+    "event": "I ENISE — ficha histórica de ponente",
+    "session": "Listed speaker (specific session title not recovered)",
+    "city": "León",
+    "country": "Spain",
+    "organizer": "INTECO — I Encuentro Nacional de la Industria de Seguridad en España",
+    "type": "Listed speaker",
+    "role": "Consultor del Centro Demostrador de Seguridad para la Pyme, INTECO",
+    "topic": "Cybersecurity education",
+    "evidence": "Archived organiser speaker biography",
+    "people": "",
+    "summary": "The official archived website of the first ENISE contains an individual speaker biography for Juan Delfín Peláez Álvarez, linked from its roster of 157 speakers. It identifies him as a consultant at INTECO's Centro Demostrador de Seguridad para la Pyme. The specific session and actual delivery have not been independently recovered.",
+    "sources": [
+      [
+        "Official archived individual speaker biography",
+        "https://web.archive.org/web/20091211024650/https://1enise.inteco.es/juan-delfin-pelaez-alvarez"
+      ],
+      [
+        "Official archived speaker roster",
+        "https://web.archive.org/web/20091211013044/https://1enise.inteco.es/ponentes"
+      ],
+      [
+        "Official archived programme",
+        "https://web.archive.org/web/20091211014152/https://1enise.inteco.es/agenda-de-enise"
+      ]
+    ],
     "selected": false
   }
 ]
