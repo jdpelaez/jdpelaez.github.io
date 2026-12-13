@@ -1,0 +1,853 @@
+[
+  {
+    "type": "event",
+    "title": "Cybersecurity & Identification 2026",
+    "date": "2026-11-19",
+    "illustration": "/assets/portfolio-media/event-001.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Los nuevos desafíos de la seguridad digital — Ethic y Meta",
+    "date": "2026-10-09",
+    "illustration": "/assets/portfolio-media/event-002.svg",
+    "kind": "source-image",
+    "source": "https://ethic.es/nuevos-desafios-seguridad-digital"
+  },
+  {
+    "type": "event",
+    "title": "RTPA — Los ciberataques aumentan y la banca refuerza su protección",
+    "date": "2026-08-09",
+    "illustration": "/assets/portfolio-media/event-003.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "CyberSecurity Bank & Government España 2026",
+    "date": "2026-06-16",
+    "illustration": "/assets/portfolio-media/event-004.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Ciberseguridad en la transformación digital del sector turístico",
+    "date": "2026-04-24",
+    "illustration": "/assets/portfolio-media/event-005.svg",
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-competitividad-ciberresiliencia-activity-7453412657501696000-uejP"
+  },
+  {
+    "type": "event",
+    "title": "Ciberseguridad en la transformación digital del sector turístico",
+    "date": "2026-04-24",
+    "illustration": "/assets/portfolio-media/event-006.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Proyecto +Ciberseguridad",
+    "date": "2026-04-23",
+    "illustration": "/assets/portfolio-media/event-007.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Jornada de presentación de la CiberComandancia de la Guardia Civil",
+    "date": "2026-03-24",
+    "illustration": "/assets/portfolio-media/event-008.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "C1B3R5E6UR0S 2026",
+    "date": "2026-02-25",
+    "illustration": "/assets/portfolio-media/event-009.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "II Jornada DORA",
+    "date": "2026-01-21",
+    "illustration": "/assets/portfolio-media/event-010.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "I Semiconductor Security Forum",
+    "date": "2026-01-16",
+    "illustration": "/assets/portfolio-media/event-011.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Data Bank 2025",
+    "date": "2025-11-26",
+    "illustration": "/assets/portfolio-media/event-012.svg",
+    "kind": "source-image",
+    "source": "https://www.opplus.es/data-bank-ia-generativa-agentes-inteligentes/"
+  },
+  {
+    "type": "event",
+    "title": "Open Class, CSIC postgraduate training",
+    "date": "2025-11-25",
+    "illustration": "/assets/portfolio-media/event-013.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "XXX Foro de Gestión de Corredurías ADECOSE",
+    "date": "2025-06-26",
+    "illustration": "/assets/portfolio-media/event-014.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "I Congreso de Fraude Digital y Lucha contra la Ciberestafa",
+    "date": "2025-06-19",
+    "illustration": "/assets/portfolio-media/event-015.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Cybersecurity: Bank, Insurance & Finance Summit 2025",
+    "date": "2025-03-13",
+    "illustration": "/assets/portfolio-media/event-016.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Jornada de Ciberseguridad en el Sector Financiero",
+    "date": "2025-01-22",
+    "illustration": "/assets/portfolio-media/event-017.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "INVERCO — DORA: día 1. Listos para el reto",
+    "date": "2025-01-17",
+    "illustration": "/assets/portfolio-media/event-018.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Informe DORA — Afi y Kyndryl",
+    "date": "2025-01",
+    "illustration": "/assets/portfolio-media/event-019.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "XI Congreso de Protección de Infraestructuras Críticas y Servicios Esenciales",
+    "date": "2024-12-18",
+    "illustration": "/assets/portfolio-media/event-020.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "ENTIC Castilla y León",
+    "date": "2024-11-26",
+    "illustration": "/assets/portfolio-media/event-021.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cybersecurity & Identification 2024",
+    "date": "2024-11-21",
+    "illustration": "/assets/portfolio-media/event-022.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I Congreso de Hackers",
+    "date": "2024-11-14",
+    "illustration": "/assets/portfolio-media/event-023.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "VII Congreso de Educación Financiera de Edufinet",
+    "date": "2024-11-14",
+    "illustration": "/assets/portfolio-media/event-024.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "I Jornada de Regulación Financiera (elEconomista)",
+    "date": "2024-10-17",
+    "illustration": "/assets/portfolio-media/event-025.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Asturias Data Center — Impulsando el futuro digital de Asturias",
+    "date": "2024-10-09",
+    "illustration": "/assets/portfolio-media/event-026.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Apertura de los convenios de colaboración INCIBE–Universidad de Zaragoza",
+    "date": "2024-09-13",
+    "illustration": "/assets/portfolio-media/event-027.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "BlackWall Zaragoza",
+    "date": "2024-09-13",
+    "illustration": "/assets/portfolio-media/event-028.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Jornada de Tarlogic sobre DORA y TLPT",
+    "date": "2024-09",
+    "illustration": "/assets/portfolio-media/event-029.svg",
+    "kind": "source-image",
+    "source": "https://www.tarlogic.com/es/actualidad/bancos-aseguradoras-pruebas-externas-estructuras-ciberseguridad/"
+  },
+  {
+    "type": "event",
+    "title": "Seminario de ciberseguridad universitaria",
+    "date": "2024-07-08",
+    "illustration": "/assets/portfolio-media/event-030.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Webinar Economist & Jurist",
+    "date": "2024-07-04",
+    "illustration": "/assets/portfolio-media/event-031.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cuenta atrás para el Reglamento DORA: cómo ayudar a las entidades a estar preparadas",
+    "date": "2024-06-24",
+    "illustration": "/assets/portfolio-media/event-032.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "C1b3rWall 2024",
+    "date": "2024-06-18",
+    "illustration": "/assets/portfolio-media/event-033.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "El Mundo — Finanzas para no financieros",
+    "date": "2024-04-29",
+    "illustration": "/assets/portfolio-media/event-034.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Proyecto ATHENEA",
+    "date": "2024-04-24",
+    "illustration": "/assets/portfolio-media/event-035.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I Encuentro de Académicos sobre Ciberseguridad y Derecho",
+    "date": "2024-04-05",
+    "illustration": "/assets/portfolio-media/event-036.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Proyecto ATHENEA — jornada técnica inaugural",
+    "date": "2024-03-21",
+    "illustration": "/assets/portfolio-media/event-037.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cybersecurity: Bank, Insurance & Finance Summit 2024",
+    "date": "2024-03-12",
+    "illustration": "/assets/portfolio-media/event-038.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I Encuentro Hablemos de datos e inteligencia artificial — Economia DataTech",
+    "date": "2024-03-07",
+    "illustration": "/assets/portfolio-media/event-039.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "SHIFT, Commvault",
+    "date": "2024-02-20",
+    "illustration": "/assets/portfolio-media/event-040.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I Cyber Resilience Forum",
+    "date": "2024-01-30",
+    "illustration": "/assets/portfolio-media/event-041.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Ciberseguridad: protegiendo nuestro futuro digital (EL PAÍS / BBVA)",
+    "date": "2023-11-29",
+    "illustration": "/assets/portfolio-media/event-042.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "AsturCON.tech 2023",
+    "date": "2023-11-10",
+    "illustration": "/assets/portfolio-media/event-043.svg",
+    "kind": "source-image",
+    "source": "https://www.conectaindustria.es/articulo/innovacion/asturcon-tech-cierra-segunda-edicion-participacion-250-profesionales-ciberseguridad/20231114182026010775.html"
+  },
+  {
+    "type": "event",
+    "title": "HoneyCON 2023",
+    "date": "2023-11-03",
+    "illustration": "/assets/portfolio-media/event-044.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "AsturCON.tech 2023",
+    "date": "2023-11",
+    "illustration": "/assets/portfolio-media/event-045.svg",
+    "kind": "source-image",
+    "source": "https://www.conectaindustria.es/articulo/innovacion/asturcon-tech-cierra-segunda-edicion-participacion-250-profesionales-ciberseguridad/20231114182026010775.html"
+  },
+  {
+    "type": "event",
+    "title": "Proactivanet Day 2023",
+    "date": "2023-06-28",
+    "illustration": "/assets/portfolio-media/event-046.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "C1b3rWall 2023",
+    "date": "2023-06-21",
+    "illustration": "/assets/portfolio-media/event-047.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Espacio tiSec, Revista SIC",
+    "date": "2023-06-13",
+    "illustration": "/assets/portfolio-media/event-048.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "XXVI Foro de Gestión de Corredurías, ADECOSE",
+    "date": "2023-06-08",
+    "illustration": "/assets/portfolio-media/event-049.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Revolution Banking 2023",
+    "date": "2023-05-25",
+    "illustration": "/assets/portfolio-media/event-050.svg",
+    "kind": "source-image",
+    "source": "https://www.youtube.com/watch?v=HJ2FPtVGzpY"
+  },
+  {
+    "type": "event",
+    "title": "Revolution Banking 2023",
+    "date": "2023-05-25",
+    "illustration": "/assets/portfolio-media/event-051.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Hackén 2023",
+    "date": "2023-05-05/2023-05-07",
+    "illustration": "/assets/portfolio-media/event-052.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Nodo Seguridad de la Información de Asturias",
+    "date": "2023-04-26",
+    "illustration": "/assets/portfolio-media/event-053.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Diálogos TIC 2023 — Espionaje y cibervigilancia",
+    "date": "2023-04-26",
+    "illustration": "/assets/portfolio-media/event-054.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Taller de hacking ético — EPS Linares, Universidad de Jaén",
+    "date": "2023-02-23",
+    "illustration": "/assets/portfolio-media/event-055.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking 2023",
+    "date": "2023-01-13",
+    "illustration": "/assets/portfolio-media/event-056.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking 2023",
+    "date": "2023-01-12",
+    "illustration": "/assets/portfolio-media/event-057.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I Jornadas de seguridad en redes sociales — Bermillo de Sayago",
+    "date": "2023-01-11",
+    "illustration": "/assets/portfolio-media/event-058.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Jornadas de seguridad en redes sociales — Toro",
+    "date": "2023",
+    "illustration": "/assets/portfolio-media/event-059.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "AVANTE 2022 — CEEI Asturias",
+    "date": "2022-11-22",
+    "illustration": "/assets/portfolio-media/event-060.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Presentación Nodo Seguridad de la Información de Asturias",
+    "date": "2022-11-15",
+    "illustration": "/assets/portfolio-media/event-061.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Presentación Nodo Seguridad de la Información de Asturias",
+    "date": "2022-11-15",
+    "illustration": "/assets/portfolio-media/event-062.svg",
+    "kind": "source-image",
+    "source": "https://www.youtube.com/watch?v=VO95hfl4IQo"
+  },
+  {
+    "type": "event",
+    "title": "V Congreso Nacional Antifraude",
+    "date": "2022-11-07",
+    "illustration": "/assets/portfolio-media/event-063.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Universidad Pyme Navarra — Ciberseguridad y digitalización",
+    "date": "2022-11",
+    "illustration": "/assets/portfolio-media/event-064.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "V Ciberday Palencia",
+    "date": "2022-10-06",
+    "illustration": "/assets/portfolio-media/event-065.svg",
+    "kind": "source-image",
+    "source": "https://www.palenciaenlared.es/v-ciberday-en-palencia/"
+  },
+  {
+    "type": "event",
+    "title": "C1b3rWall 2022",
+    "date": "2022-06-21",
+    "illustration": "/assets/portfolio-media/event-066.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "OSINTomático Conference 2022",
+    "date": "2022-05-21",
+    "illustration": "/assets/portfolio-media/event-067.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "CIFP Juan de Colonia — curso de especialización CETI",
+    "date": "2022-05-05",
+    "illustration": "/assets/portfolio-media/event-068.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Challenge CTF Ciberseguridad Veridas",
+    "date": "2022",
+    "illustration": "/assets/portfolio-media/event-069.svg",
+    "kind": "source-image",
+    "source": "https://veridas.com/es/segunda-edicion-challenge-ctf-ciberseguridad/"
+  },
+  {
+    "type": "event",
+    "title": "HoneyCON 2021",
+    "date": "2021-11-12",
+    "illustration": "/assets/portfolio-media/event-070.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Entrevista APIEM — Luces y Ondas",
+    "date": "2020-11/2020-12",
+    "illustration": "/assets/portfolio-media/event-071.svg",
+    "kind": "source-image",
+    "source": "https://www.apiem.org/entrevista-a-juan-pelaez-tecnico-de-talento-en-ciberseguridad-del-instituto-nacional-de-ciberseguridad-incibe/"
+  },
+  {
+    "type": "event",
+    "title": "Curso técnico especialista en Ciberseguridad",
+    "date": "2020-02-17/2020-06-17",
+    "illustration": "/assets/portfolio-media/event-072.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking Academy 2020",
+    "date": "2020-02-07",
+    "illustration": "/assets/portfolio-media/event-073.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — UAM",
+    "date": "2019-11-07",
+    "illustration": "/assets/portfolio-media/event-074.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Jornadas Técnicas del sector IT",
+    "date": "2019-07-04",
+    "illustration": "/assets/portfolio-media/event-075.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "IES Beatriz Ossorio de Fabero — charla de ciberseguridad",
+    "date": "2019-06-17",
+    "illustration": "/assets/portfolio-media/event-076.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "UNIR Openclass — Descubre las oportunidades profesionales en Ciberseguridad",
+    "date": "2019-04-26",
+    "illustration": "/assets/portfolio-media/event-077.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "CITECH — Foro tecnológico",
+    "date": "2019-03-29",
+    "illustration": "/assets/portfolio-media/event-078.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "IMF Business School — Retos y oportunidades de la ciberseguridad en España",
+    "date": "2019-03-21",
+    "illustration": "/assets/portfolio-media/event-079.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Jornada Universidad de Valladolid",
+    "date": "2019-03-11",
+    "illustration": "/assets/portfolio-media/event-080.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Universitat de Lleida outreach to four secondary schools",
+    "date": "2019-02-18/2019-02-20",
+    "illustration": "/assets/portfolio-media/event-081.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking Academy 2019",
+    "date": "2019-01-25",
+    "illustration": "/assets/portfolio-media/event-082.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "International Cybersecurity Summer BootCamp 2018",
+    "date": "2018-07-23",
+    "illustration": "/assets/portfolio-media/event-083.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "International Cybersecurity Summer BootCamp 2018",
+    "date": "2018-07-16",
+    "illustration": "/assets/portfolio-media/event-084.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking 2018",
+    "date": "2018-06-01",
+    "illustration": "/assets/portfolio-media/event-085.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking 2018",
+    "date": "2018-06-01",
+    "illustration": "/assets/portfolio-media/event-086.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking 2018",
+    "date": "2018-05-31",
+    "illustration": "/assets/portfolio-media/event-087.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Cyberworking 2018",
+    "date": "2018-05-31",
+    "illustration": "/assets/portfolio-media/event-088.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Oportunidades profesionales en Ciberseguridad en el Sector Público",
+    "date": "2018-03-08",
+    "illustration": "/assets/portfolio-media/event-089.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Taller de ciberseguridad industrial para empresas de Navarra (AIN)",
+    "date": "2017-11/2017-12",
+    "illustration": "/assets/portfolio-media/event-090.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Jornada de Ciberseguridad en El Bierzo",
+    "date": "2017-06-29",
+    "illustration": "/assets/portfolio-media/event-091.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Jornada de Ciberseguridad en El Bierzo",
+    "date": "2017-06-29",
+    "illustration": "/assets/portfolio-media/event-092.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Foro Inade — Están atacándonos: ¿cómo gestionar la ciberdelincuencia?",
+    "date": "2017-05-04",
+    "illustration": "/assets/portfolio-media/event-093.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Transformación digital: retos y amenazas para ti y tu negocio",
+    "date": "2017-05",
+    "illustration": "/assets/portfolio-media/event-094.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "II Edición LexDatum — Derecho para profesionales de la informática",
+    "date": "2016-11-04",
+    "illustration": "/assets/portfolio-media/event-095.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "VII Congreso Internacional de Ciberseguridad Industrial",
+    "date": "2016-10-05",
+    "illustration": "/assets/portfolio-media/event-096.svg",
+    "kind": "existing"
+  },
+  {
+    "type": "event",
+    "title": "Encuentro La Voz de la Industria 2015",
+    "date": "2015-12-16",
+    "illustration": "/assets/portfolio-media/event-097.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "Encuentro La Voz de la Industria 2015",
+    "date": "2015-12-16",
+    "illustration": "/assets/portfolio-media/event-098.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "MIT Technology Review en español — mobile cybersecurity",
+    "date": "2015",
+    "illustration": "/assets/portfolio-media/event-099.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "XI Jornadas Técnicas de Informática Sanitaria",
+    "date": "2014-02-21",
+    "illustration": "/assets/portfolio-media/event-100.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "II ENISE — ficha histórica de ponente y Catálogo STIC",
+    "date": "2008-10-22/2008-10-24",
+    "illustration": "/assets/portfolio-media/event-101.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "event",
+    "title": "I ENISE — El mercado de la seguridad. Nuevas oportunidades de negocio",
+    "date": "2007-11-23",
+    "illustration": "/assets/portfolio-media/event-102.svg",
+    "kind": "editorial-graphic"
+  },
+  {
+    "type": "publication",
+    "title": "Claves de ciberseguridad y de educación financiera para realizar un consumo seguro y responsable «online»",
+    "illustration": "/assets/portfolio-media/publication-01.svg",
+    "kind": "existing",
+    "source": "/publications/edufinet-2026.html"
+  },
+  {
+    "type": "publication",
+    "title": "Ciber-resiliencia: aproximación a un marco de medición",
+    "illustration": "/assets/portfolio-media/publication-02.svg",
+    "kind": "editorial-graphic",
+    "source": "/publications/ciber-resiliencia-2014.html"
+  },
+  {
+    "type": "publication",
+    "title": "Ciberseguridad en comercio electrónico. Una guía de aproximación para el empresario",
+    "illustration": "/assets/portfolio-media/publication-03.svg",
+    "kind": "editorial-graphic",
+    "source": "/publications/e-commerce-security.html"
+  },
+  {
+    "type": "publication",
+    "title": "Responsable del Catálogo de Empresas y Soluciones de Seguridad TIC de INTECO (desde 2007)",
+    "illustration": "/assets/portfolio-media/publication-04.svg",
+    "kind": "existing",
+    "source": "/projects/catalogo-stic-inteco.html"
+  },
+  {
+    "type": "publication",
+    "title": "DORA ya es obligatorio: ¿estás preparado para notificar incidentes graves?",
+    "illustration": "/assets/portfolio-media/publication-05.svg",
+    "kind": "existing",
+    "source": "https://www.incibe.es/empresas/blog/dora-ya-es-obligatorio-estas-preparado-para-notificar-incidentes-graves"
+  },
+  {
+    "type": "publication",
+    "title": "¿Qué es el reglamento DORA?",
+    "illustration": "/assets/portfolio-media/publication-06.svg",
+    "kind": "existing",
+    "source": "https://www.incibe.es/empresas/blog/que-es-el-reglamento-dora"
+  },
+  {
+    "type": "publication",
+    "title": "Cyber Resilience Act para dispositivos IoT. Ciberseguridad",
+    "illustration": "/assets/portfolio-media/publication-07.svg",
+    "kind": "editorial-graphic",
+    "source": "https://eadic.com/blog/entrada/cyber-resilience-act-para-dispositivos-iot-ciberseguridad/"
+  },
+  {
+    "type": "publication",
+    "title": "¿Cómo actuar ante un incidente de ciberseguridad en una organización?",
+    "illustration": "/assets/portfolio-media/publication-08.svg",
+    "kind": "editorial-graphic",
+    "source": "https://eadic.com/blog/entrada/como-actuar-ante-un-incidente-de-ciberseguridad-en-una-organizacion/"
+  },
+  {
+    "type": "publication",
+    "title": "Auditoría de ciberseguridad de hacking ético. Como se hace",
+    "illustration": "/assets/portfolio-media/publication-09.svg",
+    "kind": "editorial-graphic",
+    "source": "https://eadic.com/blog/entrada/como-hacer-una-auditoria-de-ciberseguridad-de-hacking-etico-3/"
+  },
+  {
+    "type": "publication",
+    "title": "Greatest hits 2017: De aquellos barros vienen estos lodos",
+    "illustration": "/assets/portfolio-media/publication-10.svg",
+    "kind": "source-image",
+    "source": "https://www.incibe.es/incibe-cert/blog/greatest-hits-2017-aquellos-barros-vienen-estos-lodos"
+  },
+  {
+    "type": "publication",
+    "title": "46 métricas para mejorar la ciberresiliencia en un servicio esencial",
+    "illustration": "/assets/portfolio-media/publication-11.svg",
+    "kind": "existing",
+    "source": "https://www.incibe.es/incibe-cert/blog/46-metricas-para-mejorar-la-ciberresiliencia-en-un-servicio-esencial"
+  },
+  {
+    "type": "publication",
+    "title": "Catálogo de Ciberseguridad: un escaparate para empresas",
+    "illustration": "/assets/portfolio-media/publication-12.svg",
+    "kind": "editorial-graphic",
+    "source": "https://aprenderly.com/doc/3447152/un-an%C3%A1lisis-de-sangre-para-predecir-la-esquizofrenia"
+  },
+  {
+    "type": "publication",
+    "title": "Principales retos de ciberseguridad en drones (Parte I)",
+    "illustration": "/assets/portfolio-media/publication-13.svg",
+    "kind": "editorial-graphic",
+    "source": "https://web.archive.org/web/20200918074745/https://www.incibe.es/protege-tu-empresa/blog/ciberseguridad-drones"
+  },
+  {
+    "type": "publication",
+    "title": "Móviles personales y otros «wearables» en la empresa: los riesgos del BYOD",
+    "illustration": "/assets/portfolio-media/publication-14.svg",
+    "kind": "editorial-graphic",
+    "source": "https://www.incibe.es/protege-tu-empresa/blog/moviles-personales-wearalbes-empresa-riesgos-byod"
+  },
+  {
+    "type": "publication",
+    "title": "La seguridad ante la rotación de personal en la empresa",
+    "illustration": "/assets/portfolio-media/publication-15.svg",
+    "kind": "editorial-graphic",
+    "source": "https://www.incibe.es/protege-tu-empresa/blog/seguridad-rotacion-personal-empresa"
+  },
+  {
+    "type": "publication",
+    "title": "Borrado y destrucción segura de soportes de información",
+    "illustration": "/assets/portfolio-media/publication-16.svg",
+    "kind": "editorial-graphic",
+    "source": "https://web.archive.org/web/20190823173303/https://www.incibe.es/protege-tu-empresa/blog/borrado-destruccion-segura-soportes"
+  },
+  {
+    "type": "publication",
+    "title": "Los Metadatos en las webs de empresas",
+    "illustration": "/assets/portfolio-media/publication-17.svg",
+    "kind": "editorial-graphic",
+    "source": "https://www.incibe.es/protege-tu-empresa/blog/metadatos-webs-empresas"
+  },
+  {
+    "type": "publication",
+    "title": "Malware2CTI",
+    "illustration": "/assets/portfolio-media/publication-18.svg",
+    "kind": "existing",
+    "source": "/malware2cti/"
+  }
+]

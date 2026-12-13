@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 root=Path(__file__).resolve().parents[1]
 paths=["index.html","es.html","academic-cv.html","academic-preview/index.html","academic-preview/es.html","talks.html","publications.html","media.html","projects/catalogo-stic-inteco.html","publications/ciber-resiliencia-2014.html","publications/e-commerce-security.html","publications/edufinet-2026.html"]
 errors=[]
-IMAGE_HOSTS=["congresodehackers.es","i.ytimg.com","media.licdn.com","web.archive.org","www.cci-es.org","www.fundacionceoe.es","www.incibe.es","www.marcialpons.es","www.redseguridad.com","www.seguritecnia.es"]
+IMAGE_HOSTS=["congresodehackers.es","i.ytimg.com","media.licdn.com","web.archive.org","www.cci-es.org","www.fundacionceoe.es","www.incibe.es","www.marcialpons.es","www.redseguridad.com","www.seguritecnia.es","ethic.es","www.opplus.es","www.tarlogic.com","www.conectaindustria.es","static.merca2.es","www.palenciaenlared.es","veridas.com","www.apiem.org"]
 def check(ok,p,message):
     if not ok: errors.append(f"{p}: {message}")
 class Page(HTMLParser):

@@ -136,6 +136,17 @@ check(f"version: \"{version}\"" in read("malware2cti/CITATION.cff"), "CFF versio
 check(f"version {version}" in read("malware2cti/CITATION.bib"), "BibTeX version mismatch")
 check(f"const VERSION='{version}'" in read("malware2cti/v2/src/model.js"), "Model version mismatch")
 
+# Each portfolio entry must include an image; remote images have a local fallback.
+for label, blocks in (("conference", re.findall(r"<details\b[^>]*>[\s\S]*?</details>", talks)), ("highlight", re.findall(r'<article class="talk\b[^>]*>[\s\S]*?</article>', highlight)), ("publication", re.findall(r"<article\b[^>]*>[\s\S]*?</article>", read("publications.html")))):
+    for number, block in enumerate(blocks, 1):
+        images = re.findall(r"<img\b[^>]*>", block)
+        check(bool(images), f"{label} {number}: missing image")
+        for image in images:
+            if re.search(r'\ssrc="https://', image):
+                fallback = re.search(r'\sdata-fallback-src="([^"]+)"', image)
+                check(bool(fallback) and (ROOT / fallback.group(1).lstrip("/")).is_file(), f"{label} {number}: missing local image fallback")
+print("Visual coverage:", len(records), "conference records,", len(selected), "highlights,", len(re.findall(r"<article\b", read("publications.html"))), "publication/project cards.")
+
 if ERRORS:
     raise SystemExit("\n".join(ERRORS))
 print(f"Verified {len(records)} contributions, {event_count} events, {len(selected)} highlights, {len(urls)} sitemap pages and frontend parity.")
