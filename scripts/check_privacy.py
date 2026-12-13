@@ -3,9 +3,11 @@
 from pathlib import Path
 from html.parser import HTMLParser
 import re
+from urllib.parse import urlsplit
 root=Path(__file__).resolve().parents[1]
 paths=["index.html","es.html","academic-cv.html","academic-preview/index.html","academic-preview/es.html","talks.html","publications.html","media.html","projects/catalogo-stic-inteco.html","publications/ciber-resiliencia-2014.html","publications/e-commerce-security.html","publications/edufinet-2026.html"]
 errors=[]
+IMAGE_HOSTS=["congresodehackers.es","i.ytimg.com","media.licdn.com","web.archive.org","www.cci-es.org","www.fundacionceoe.es","www.incibe.es","www.marcialpons.es","www.redseguridad.com","www.seguritecnia.es"]
 def check(ok,p,message):
     if not ok: errors.append(f"{p}: {message}")
 class Page(HTMLParser):
@@ -25,7 +27,12 @@ class Page(HTMLParser):
         if tag=="script":
             check(a.get("type")=="application/ld+json" or bool(a.get("src","").startswith("/assets/")),self.p,"unapproved script")
         if tag=="img":
-            check(not a.get("src","").startswith(("http://","https://","//")),self.p,"automatic external image")
+            src=a.get("src","")
+            if src.startswith(("http://","https://","//")):
+                url=urlsplit(src)
+                check(url.scheme=="https" and url.hostname in IMAGE_HOSTS and not url.username and not url.password,self.p,"unapproved external image host")
+                check(a.get("referrerpolicy")=="no-referrer",self.p,"external image missing no-referrer")
+                check(a.get("loading")=="lazy",self.p,"external image missing lazy loading")
             check("srcset" not in a,self.p,"review responsive image sources")
         if tag=="form":
             check(a.get("action")=="#",self.p,"unapproved form destination")
