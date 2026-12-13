@@ -12,14 +12,21 @@
     "date": "2026-10-09",
     "illustration": "/assets/portfolio-media/event-002.svg",
     "kind": "source-image",
-    "source": "https://ethic.es/nuevos-desafios-seguridad-digital"
+    "source": "https://ethic.es/nuevos-desafios-seguridad-digital",
+    "image": "https://ethic.es/wp-content/uploads/2026/10/juan-delfin-pelaez-responsable-de-ciberseguridad-para-el-sector-financiero-y-privado-en-incibe.jpg",
+    "imageType": "photo",
+    "credit": "Ethic · fotografía de Juan Delfín Peláez en la mesa redonda"
   },
   {
     "type": "event",
     "title": "RTPA — Los ciberataques aumentan y la banca refuerza su protección",
     "date": "2026-08-09",
     "illustration": "/assets/portfolio-media/event-003.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.rtpa.es/noticias-ciencia-ast/2026-08-09/Los-ciberataques-medren-y-la-banca-refuerza-la-so-proteccion_111786269232.html",
+    "image": "https://www.rtpa.es/fotos//26/08/20260809115434_RTPA8463306.webp",
+    "imageType": "report-image",
+    "credit": "RTPA · imagen del reportaje"
   },
   {
     "type": "event",
@@ -147,14 +154,22 @@
     "title": "ENTIC Castilla y León",
     "date": "2024-11-26",
     "illustration": "/assets/portfolio-media/event-021.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/cachero_inetum-digitalimpact-entic-activity-7267446260465356800-vdvX",
+    "image": "https://media.licdn.com/dms/image/v2/D4D22AQEca80EegHlAg/feedshare-shrink_800/feedshare-shrink_800/0/1732636776391?e=2147483647&v=beta&t=LBFGbM4E07tigOSLYZtFfYLPZELGjfhXgrig8TZDMp8",
+    "imageType": "post-image",
+    "credit": "Carlos Junquera Cachero / Inetum · publicación del evento"
   },
   {
     "type": "event",
     "title": "Cybersecurity & Identification 2024",
     "date": "2024-11-21",
     "illustration": "/assets/portfolio-media/event-022.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://ikn.es/cybersecurity-amp-identification-speakers-2024/",
+    "image": "https://ikn.es/wp-content/uploads/2024/09/speakers-ID-Cyber-1024x600.jpg",
+    "imageType": "programme-image",
+    "credit": "iKN Spain · imagen oficial de ponentes de la edición 2024"
   },
   {
     "type": "event",
@@ -182,7 +197,11 @@
     "title": "Asturias Data Center — Impulsando el futuro digital de Asturias",
     "date": "2024-10-09",
     "illustration": "/assets/portfolio-media/event-026.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/seresco_seresco-cies-gruposeresco-activity-7249074653321715712-pqTC",
+    "image": "https://media.licdn.com/dms/image/v2/D4D22AQH0-CloGNPM-g/feedshare-shrink_800/feedshare-shrink_800/0/1728314077241?e=2147483647&v=beta&t=MBR8-7a3rWk-uPpVwDSlOtBRKXIoKl5FnDfovVOWCYo",
+    "imageType": "post-image",
+    "credit": "Seresco · publicación oficial de la jornada"
   },
   {
     "type": "event",
@@ -211,7 +230,11 @@
     "title": "Seminario de ciberseguridad universitaria",
     "date": "2024-07-08",
     "illustration": "/assets/portfolio-media/event-030.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://fiscalizacion.es/2024/07/13/ciberseguriad-esperanza/",
+    "image": "https://fiscalizacion.es/wp-content/uploads/2024/07/img_0201-e1720729186345.jpg",
+    "imageType": "photo",
+    "credit": "Fiscalizacion.es / Antonio Arias Rodríguez · fotografía de la crónica"
   },
   {
     "type": "event",
@@ -225,14 +248,22 @@
     "title": "Cuenta atrás para el Reglamento DORA: cómo ayudar a las entidades a estar preparadas",
     "date": "2024-06-24",
     "illustration": "/assets/portfolio-media/event-032.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.izertis.com/es/w/noticias/dora-una-gran-oportunidad-para-garantizar-la-resiliencia-operativa-digital-en-el-sector-financiero",
+    "image": "https://www.izertis.com/documents/d/asset-library-35912/incibe1-jpg",
+    "imageType": "photo",
+    "credit": "Izertis · fotografía de la crónica de la jornada DORA"
   },
   {
     "type": "event",
     "title": "C1b3rWall 2024",
     "date": "2024-06-18",
     "illustration": "/assets/portfolio-media/event-033.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://c1b3rwall.policia.es/congreso_2024",
+    "image": "https://c1b3rwall.policia.es/img/gallery_2024/1_2024.jpg",
+    "imageType": "photo",
+    "credit": "Policía Nacional · galería oficial de C1b3rWall 2024"
   },
   {
     "type": "event",
@@ -246,14 +277,22 @@
     "title": "Proyecto ATHENEA",
     "date": "2024-04-24",
     "illustration": "/assets/portfolio-media/event-035.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.irisnavarra.com/es/agenda/proyecto-athenea-taller-formativo-sobre-ciberseguridad",
+    "image": "https://www.irisnavarra.com/sites/default/files/assets/images/events/age_proyecto-athenea-taller-formativo-sobre-ciberseguridad.jpg",
+    "imageType": "programme-image",
+    "credit": "IRIS Navarra · imagen oficial del taller ATHENEA"
   },
   {
     "type": "event",
     "title": "I Encuentro de Académicos sobre Ciberseguridad y Derecho",
     "date": "2024-04-05",
     "illustration": "/assets/portfolio-media/event-036.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.youtube.com/watch?v=flJKOybjAOc",
+    "image": "https://i.ytimg.com/vi/flJKOybjAOc/hqdefault.jpg",
+    "imageType": "video",
+    "credit": "INCIBE · miniatura de la grabación oficial del 5 de abril de 2024"
   },
   {
     "type": "event",
@@ -274,21 +313,33 @@
     "title": "I Encuentro Hablemos de datos e inteligencia artificial — Economia DataTech",
     "date": "2024-03-07",
     "illustration": "/assets/portfolio-media/event-039.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/clara-martinez-fuentes_hoy-hemos-disfrutado-con-el-i-encuentro-activity-7171538379694563330-m2zR",
+    "image": "https://media.licdn.com/dms/image/v2/D4D22AQGdhKG_opyPBQ/feedshare-image-high-res/feedshare-image-high-res/0/1709827988431?e=2147483647&v=beta&t=lqIu-_--oCF4Qe3_DoO-D1vg3Ru87VkcxTj5Q5AQgVY",
+    "imageType": "post-image",
+    "credit": "Clara Martínez Fuentes · publicación de Economía DataTech"
   },
   {
     "type": "event",
     "title": "SHIFT, Commvault",
     "date": "2024-02-20",
     "illustration": "/assets/portfolio-media/event-040.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://noticias.ai/ia-toma-protagonismo-shift-evento-commvault-sobre-ciberresiliencia/",
+    "image": "https://noticias.ai/wp-content/uploads/2024/02/SHIFTMadrid1-1024x683.jpg",
+    "imageType": "photo",
+    "credit": "Noticias.ai · fotografía de SHIFT Madrid"
   },
   {
     "type": "event",
     "title": "I Cyber Resilience Forum",
     "date": "2024-01-30",
     "illustration": "/assets/portfolio-media/event-041.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://master.ismsforum.es/evento/i-cyber-resilience-forum/",
+    "image": "https://master.ismsforum.es/wp-content/uploads/2024/10/juanpjunio20231706521319.png",
+    "imageType": "speaker-portrait",
+    "credit": "ISMS Forum · retrato de Juan Peláez en la ficha oficial de ponentes"
   },
   {
     "type": "event",
@@ -368,7 +419,11 @@
     "title": "Hackén 2023",
     "date": "2023-05-05/2023-05-07",
     "illustration": "/assets/portfolio-media/event-052.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://hacken.es/edicion/2023",
+    "image": "https://hacken.hacken.es/wp-content/uploads/2025/06/WhatsApp-Image-2023-05-08-at-16.55.02-2-1.jpeg",
+    "imageType": "photo",
+    "credit": "Hackén · galería de la edición 2023"
   },
   {
     "type": "event",
@@ -382,7 +437,11 @@
     "title": "Diálogos TIC 2023 — Espionaje y cibervigilancia",
     "date": "2023-04-26",
     "illustration": "/assets/portfolio-media/event-054.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/alfonso-orviz-gago-7ba264236_esta-tarde-asistimos-a-los-di%C3%A1logos-tic-activity-7057095717290487808-uNvB",
+    "image": "https://media.licdn.com/dms/image/v2/D4D22AQEAgAsH4S2cTQ/feedshare-shrink_800/feedshare-shrink_800/0/1682523945294?e=2147483647&v=beta&t=3JI837f6h_lsIyJcmjzWYcEjgW_E-YpII91VvxWloR0",
+    "imageType": "post-image",
+    "credit": "Alfonso Orviz Gago · publicación de Diálogos TIC"
   },
   {
     "type": "event",
@@ -396,14 +455,22 @@
     "title": "Cyberworking 2023",
     "date": "2023-01-13",
     "illustration": "/assets/portfolio-media/event-056.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.elbierzodigital.com/uned-ponferrada-potencia-formacion-materia-ciberseguridad-evento-cyberworking/",
+    "image": "https://www.elbierzodigital.com/wp-content/uploads/2023/01/10MAX202301589621-700x398.jpg",
+    "imageType": "photo",
+    "credit": "El Bierzo Digital · fotografía de la edición CyberWorking 2023"
   },
   {
     "type": "event",
     "title": "Cyberworking 2023",
     "date": "2023-01-12",
     "illustration": "/assets/portfolio-media/event-057.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.elbierzodigital.com/uned-ponferrada-potencia-formacion-materia-ciberseguridad-evento-cyberworking/",
+    "image": "https://www.elbierzodigital.com/wp-content/uploads/2023/01/10MAX202301589621-700x398.jpg",
+    "imageType": "photo",
+    "credit": "El Bierzo Digital · fotografía de la edición CyberWorking 2023"
   },
   {
     "type": "event",
@@ -475,7 +542,11 @@
     "title": "OSINTomático Conference 2022",
     "date": "2022-05-21",
     "illustration": "/assets/portfolio-media/event-067.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/pinopenillamarquinez_osint-osintomaticon22-activity-6933833334380769280-e2yN",
+    "image": "https://media.licdn.com/dms/image/v2/C4E22AQEztTT-E5uBiQ/feedshare-image-high-res/feedshare-image-high-res/0/1653154689775?e=2147483647&v=beta&t=ME_ZpC0cIMT7Bk8EpZeQxwALQzKHVabl2qMyFLjFXx8",
+    "imageType": "post-image",
+    "credit": "Pino Penilla Marquínez · publicación de OSINTomático 2022"
   },
   {
     "type": "event",
@@ -497,7 +568,11 @@
     "title": "HoneyCON 2021",
     "date": "2021-11-12",
     "illustration": "/assets/portfolio-media/event-070.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://honeysec.blogspot.com/2021/11/honeycon-21-una-edicion-hibrida-para.html",
+    "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_FHLBdZGoWedsaoyM_xpd7psvWNHl-3NbqTbIWsfqaDMmVyn7UrMLxFEayn1TeCCHmPc8uPVwY9ywjUYHf4QDMYFxmktaPQnDFV7wXQMjKDFP0xLshb0LSeOgxf4khp3hGzZeSXyRgagy/w1200-h630-p-k-no-nu/_SVE0041_150.jpg",
+    "imageType": "photo",
+    "credit": "HoneySEC · fotografía de la crónica de HoneyCON 2021"
   },
   {
     "type": "event",
@@ -526,7 +601,11 @@
     "title": "I Liga Nacional Interuniversitaria de Retos en el Ciberespacio — UAM",
     "date": "2019-11-07",
     "illustration": "/assets/portfolio-media/event-074.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.icfs-uam.es/la-i-liga-nacional-interuniversitaria-de-retos-en-el-ciberespacio-de-la-guardia-civil-llega-a-la-uam-el-7-de-noviembre/",
+    "image": "https://www.icfs-uam.es/wp-content/uploads/2019/11/NCL-UAM-620x321.jpg",
+    "imageType": "programme-image",
+    "credit": "ICFS-UAM · imagen oficial de la jornada"
   },
   {
     "type": "event",
@@ -540,7 +619,11 @@
     "title": "IES Beatriz Ossorio de Fabero — charla de ciberseguridad",
     "date": "2019-06-17",
     "illustration": "/assets/portfolio-media/event-076.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.bierzotv.com/el-ies-beatriz-ossorio-de-fabero-abre-el-plazo-de-inscripcion-para-el-nuevo-ciclo-de-sistemas-microinformaticos-y-redes/",
+    "image": "https://www.bierzotv.com/wp-content/uploads/2019/06/charla-ciberseguridad-ies-fabero.jpg",
+    "imageType": "photo",
+    "credit": "BierzoTV · fotografía de la charla de ciberseguridad en Fabero"
   },
   {
     "type": "event",
@@ -575,7 +658,11 @@
     "title": "Universitat de Lleida outreach to four secondary schools",
     "date": "2019-02-18/2019-02-20",
     "illustration": "/assets/portfolio-media/event-081.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.udl.cat/ca/serveis/oficina/Noticies/Consells-i-eines-per-a-joves-per-navegar-amb-seguretat-a-la-xarxa/",
+    "image": "https://www.udl.cat/export/sites/universitat-lleida/ca/serveis/oficina/.galleries/images/imatges-premsa3/sessionsformatives.JPG",
+    "imageType": "photo",
+    "credit": "Universitat de Lleida · fotografía de las sesiones formativas"
   },
   {
     "type": "event",
@@ -589,14 +676,22 @@
     "title": "International Cybersecurity Summer BootCamp 2018",
     "date": "2018-07-23",
     "illustration": "/assets/portfolio-media/event-083.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.unileon.es/noticias/la-ule-colabora-con-el-incibe-en-la-reunion-internacional-de-expertos-en-ciberseguridad",
+    "image": "https://www.unileon.es/files/styles/width_720/public/images/2018-07-17%20Summer%20BootCamp-08.jpg?itok=-plP0jL4",
+    "imageType": "photo",
+    "credit": "Universidad de León · fotografía de la edición Summer BootCamp 2018"
   },
   {
     "type": "event",
     "title": "International Cybersecurity Summer BootCamp 2018",
     "date": "2018-07-16",
     "illustration": "/assets/portfolio-media/event-084.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.unileon.es/noticias/la-ule-colabora-con-el-incibe-en-la-reunion-internacional-de-expertos-en-ciberseguridad",
+    "image": "https://www.unileon.es/files/styles/width_720/public/images/2018-07-17%20Summer%20BootCamp-08.jpg?itok=-plP0jL4",
+    "imageType": "photo",
+    "credit": "Universidad de León · fotografía de la edición Summer BootCamp 2018"
   },
   {
     "type": "event",
@@ -645,14 +740,22 @@
     "title": "Jornada de Ciberseguridad en El Bierzo",
     "date": "2017-06-29",
     "illustration": "/assets/portfolio-media/event-091.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html",
+    "image": "https://imagenes.diariodeleon.es/files/image_media_main_desktop/uploads/2024/01/21/65acae7530a0a.jpeg",
+    "imageType": "photo",
+    "credit": "Diario de León · fotografía de la jornada del 29 de junio de 2017"
   },
   {
     "type": "event",
     "title": "Jornada de Ciberseguridad en El Bierzo",
     "date": "2017-06-29",
     "illustration": "/assets/portfolio-media/event-092.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://www.diariodeleon.es/bierzo/170630/1383216/bierzo-registra-media-39-incidentes-ciberseguridad-dia.html",
+    "image": "https://imagenes.diariodeleon.es/files/image_media_main_desktop/uploads/2024/01/21/65acae7530a0a.jpeg",
+    "imageType": "photo",
+    "credit": "Diario de León · fotografía de la jornada del 29 de junio de 2017"
   },
   {
     "type": "event",
@@ -715,14 +818,22 @@
     "title": "II ENISE — ficha histórica de ponente y Catálogo STIC",
     "date": "2008-10-22/2008-10-24",
     "illustration": "/assets/portfolio-media/event-101.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://web.archive.org/web/20091213190839/https://2enise.inteco.es/component/content/article/31-juan-delfin-pelaez-alvarez",
+    "image": "https://web.archive.org/web/20100618183732im_/http://2enise.inteco.es/images/stories/ImagenesEnise/Ponentes/juan.delfin.png",
+    "imageType": "speaker-portrait",
+    "credit": "INTECO · retrato original de la ficha de ponente del II ENISE"
   },
   {
     "type": "event",
     "title": "I ENISE — El mercado de la seguridad. Nuevas oportunidades de negocio",
     "date": "2007-11-23",
     "illustration": "/assets/portfolio-media/event-102.svg",
-    "kind": "editorial-graphic"
+    "kind": "source-image",
+    "source": "https://es.linkedin.com/posts/juan-pelaez-alvarez_enise-inteco-enise-activity-7519302279632527360-EZoO",
+    "image": "https://media.licdn.com/dms/image/v2/D4E22AQH_U60PN0JHjg/feedshare-shrink_1280/B4EaFntkt_G8AM-/0/1792741362805?e=2147483647&v=beta&t=1r8oWyTEqXwhIiPWN8gFzH7tUZq27JX350TWcoah4iw",
+    "imageType": "programme-image",
+    "credit": "Juan Delfín Peláez · publicación del programa original del I ENISE de 2007"
   },
   {
     "type": "publication",
