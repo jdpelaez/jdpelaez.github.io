@@ -543,11 +543,13 @@ The official 2023 speaker roster lists Juan Delfín as an INCIBE cybersecurity e
 
 La gestión integral de un ciberincidente de seguridad
 
-Spain · Cluster TIC Asturias and Gobierno del Principado de Asturias · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Incident response · Published programme
+Gijón · Spain · Cluster TIC Asturias and Gobierno del Principado de Asturias · Panellist · Responsable del Sector Estratégico Financiero y TIC de INCIBE · Incident response · Published programme
 
-Session participants: Miguel A. Lubián (moderator), Cristina Muñoz-Aycuens
+Session participants: Miguel Ángel Lubián (moderator), Cristina Muñoz-Aycuens
 
-[Source](https://clustertic.net/evento/oportunidades-de-financiacion-de-empresas-tic-copy/)
+Morning panel at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias.
+
+[Source](https://clustertic.net/evento/oportunidades-de-financiacion-de-empresas-tic-copy/) · [Anniversary programme](https://www.clustertic.net/inscripciones/) · [Government of Asturias agenda](https://www.asturias.es/ast/w/agenda-de-actos-del-gobierno-para-el-mi%C3%A9rcoles-26-de-abril-de-2023)
 
 ## 2023-04-26 · Diálogos TIC 2023 — Espionaje y cibervigilancia
 
@@ -555,9 +557,9 @@ Espionaje y cibervigilancia
 
 Gijón · Spain · Cluster TIC Asturias, with INCIBE, COIIPA and CITIPA · Workshop instructor · Gabinete de Dirección de INCIBE · Cybersecurity education · Documented participation
 
-Session participants: Modesto Álvarez (separate workshop in the same afternoon)
+Session participants: Modesto Álvarez Rodríguez (cibercrisis workshop)
 
-Afternoon workshop at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias. The organiser confirms the date and session title; a contemporary attendee post confirms the activity. This is separate from the morning Nodo Seguridad de la Información panel.
+Afternoon workshop on espionage and cyber surveillance at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias.
 
 [Official event](https://clustertic.net/evento/espionaje-y-cibervigilancia-taller-de-cibercrisis-elige-tu-propia-aventura/) · [Official anniversary programme](https://mrplan.io/experiencias/modulos/TImageS3/get_file.php?fichero=16354%2F3_4.pdf&tipo=2&tipo_elemento=8#page=2) · [Attendee account](https://es.linkedin.com/posts/alfonso-orviz-gago-7ba264236_esta-tarde-asistimos-a-los-di%C3%A1logos-tic-activity-7057095717290487808-uNvB)
 

@@ -1348,21 +1348,29 @@
     "year": "2023",
     "event": "Nodo Seguridad de la Información de Asturias",
     "session": "La gestión integral de un ciberincidente de seguridad",
-    "city": "",
+    "city": "Gijón",
     "country": "Spain",
     "organizer": "Cluster TIC Asturias and Gobierno del Principado de Asturias",
     "type": "Panellist",
     "role": "Responsable del Sector Estratégico Financiero y TIC de INCIBE",
     "topic": "Incident response",
     "evidence": "Published programme",
-    "people": "Miguel A. Lubián (moderator), Cristina Muñoz-Aycuens",
+    "people": "Miguel Ángel Lubián (moderator), Cristina Muñoz-Aycuens",
     "sources": [
       [
         "Source",
         "https://clustertic.net/evento/oportunidades-de-financiacion-de-empresas-tic-copy/"
+      ],
+      [
+        "Anniversary programme",
+        "https://www.clustertic.net/inscripciones/"
+      ],
+      [
+        "Government of Asturias agenda",
+        "https://www.asturias.es/ast/w/agenda-de-actos-del-gobierno-para-el-mi%C3%A9rcoles-26-de-abril-de-2023"
       ]
     ],
-    "summary": "",
+    "summary": "Morning panel at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias.",
     "selected": false
   },
   {
@@ -1377,8 +1385,8 @@
     "role": "Gabinete de Dirección de INCIBE",
     "topic": "Cybersecurity education",
     "evidence": "Documented participation",
-    "people": "Modesto Álvarez (separate workshop in the same afternoon)",
-    "summary": "Afternoon workshop at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias. The organiser confirms the date and session title; a contemporary attendee post confirms the activity. This is separate from the morning Nodo Seguridad de la Información panel.",
+    "people": "Modesto Álvarez Rodríguez (cibercrisis workshop)",
+    "summary": "Afternoon workshop on espionage and cyber surveillance at the Acuario de Gijón, during the 20th anniversary of Cluster TIC Asturias.",
     "sources": [
       [
         "Official event",
