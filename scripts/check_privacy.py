@@ -50,7 +50,7 @@ for p in paths:
         check(email.lower()=="juan.pelaez@unileon.es",p,"unapproved email")
     if p in ("index.html","es.html"):
         names=re.findall(r'<p class="sup-author">([^<]+)</p>',h)
-        check(set(names)<=set(["Óscar Calvo Pintado","Diego Pastrana Crespo","Javier Martín Gallego"]),p,"review student publication source/permission")
+        check(set(names)<=set(["Raúl González Martínez","María Rodríguez Rodríguez","Yosif Nikolaev Radoev","Pablo González González del Rey","Sergio del Ser Muñoz","Aitor González Fernández","Óscar Calvo Pintado","Diego Pastrana Crespo","Kevin Álvarez Gregores","César García Fernández","Saúl Corrales Fernández","Alberto Miguel Diez","Andrea Fernández González","Raúl Bayón Martínez","Roberto Viejo","Javier Martín Gallego"]),p,"review student publication source/permission")
 contact=(root/"assets/academic-contact.js").read_text(encoding="utf-8")
 check(not re.search(r"\b(?:fetch|XMLHttpRequest|localStorage|sessionStorage|sendBeacon|indexedDB)\b",contact),"contact","network/storage operation")
 check("encodeURIComponent(subject)" in contact and "encodeURIComponent(body)" in contact,"contact","missing URL encoding")
