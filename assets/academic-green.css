@@ -50,3 +50,5 @@ footer{color:var(--muted);border-color:var(--line)}
 
 /* Compact image control: no page-wide notification. */
 .media-image-button{display:inline-block;margin:5px 0 7px;padding:4px 9px;border:1px solid var(--line);border-radius:5px;background:white;color:var(--accent);font:inherit;font-size:12px;cursor:pointer}.media-image-button:hover{border-color:var(--accent)}.media-image-button[hidden]{display:none!important}.media-image-button:disabled{opacity:.6;cursor:default}.contact-actions button:disabled{opacity:.65;cursor:default}.publication-image:has(img[data-external-src][hidden])::after{content:"";display:none}.pub-cover:has(img[data-external-src][hidden])::after{content:"";display:none}
+
+.publication-preview-wrap{display:flex;flex-direction:column;min-width:0}.publication-preview-wrap>.publication-preview{flex:1}.publication-preview-wrap>.media-image-button{align-self:flex-start;margin-left:10px}

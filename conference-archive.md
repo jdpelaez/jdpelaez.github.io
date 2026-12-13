@@ -61,7 +61,7 @@ Session participants: Llorenç Huguet i Rotger; Sebastián González
 
 Grace García Santos's public account identifies Llorenç Huguet i Rotger, Sebastián González and Juan Delfín Peláez welcoming attendees. It corroborates actual participation in the institutional opening.
 
-[University event page](https://fueib.org/es/ciberseguretat/902/eventos/281/jornada-ciberseguridad-en-la-transformacion-digital-del-sector-turistico) · [Programme shared by the chair director](https://es.linkedin.com/posts/lloren%C3%A7-huguet-i-rotger-83352661_jornada-ciberseguridad-en-la-transformaci%C3%B3n-activity-7452013784593805312-vUpS) · [Attendee account of institutional welcome](https://es.linkedin.com/posts/grace-garc%C3%ADa-santos-51b01960_lloren%C3%A7-huguet-i-rotger-sebasti%C3%A1n-gonz%C3%A1lez-activity-7453365856845176832-BoLB)
+[Programme of the College of Economists of the Balearic Islands](https://economistes.org/ciberseguridad-en-la-transformacion-digital-del-sector-turistico/) · [Programme shared by the chair director](https://es.linkedin.com/posts/lloren%C3%A7-huguet-i-rotger-83352661_jornada-ciberseguridad-en-la-transformaci%C3%B3n-activity-7452013784593805312-vUpS) · [Attendee account of institutional welcome](https://es.linkedin.com/posts/grace-garc%C3%ADa-santos-51b01960_lloren%C3%A7-huguet-i-rotger-sebasti%C3%A1n-gonz%C3%A1lez-activity-7453365856845176832-BoLB)
 
 ## 2026-04-24 · Ciberseguridad en la transformación digital del sector turístico
 
@@ -71,7 +71,7 @@ Palma de Mallorca · Spain · Cátedra de Ciberseguridad de las Illes Balears ·
 
 The official university programme separately lists the opening session and a technical presentation by Juan D. Peláez, with a link to the presentation. Hosteltur reproduces the programme. The speaker's post confirms attendance and participation in the event, but does not individually confirm delivery of each session; the technical presentation is therefore classified as a published programme.
 
-[University programme and presentation listing](https://fueib.org/es/ciberseguretat/902/eventos/281/jornada-ciberseguridad-en-la-transformacion-digital-del-sector-turistico) · [Programme reproduced in Hosteltur](https://www.hosteltur.com/175357_la-uib-aborda-los-retos-de-la-ciberseguridad-en-la-transformacion-digital-del-sector-turistico.html) · [Programme shared by the chair director](https://es.linkedin.com/posts/lloren%C3%A7-huguet-i-rotger-83352661_jornada-ciberseguridad-en-la-transformaci%C3%B3n-activity-7452013784593805312-vUpS) · [Speaker’s public post after the event](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-competitividad-ciberresiliencia-activity-7453412657501696000-uejP)
+[Programme of the College of Economists of the Balearic Islands](https://economistes.org/ciberseguridad-en-la-transformacion-digital-del-sector-turistico/) · [Programme reproduced in Hosteltur](https://www.hosteltur.com/175357_la-uib-aborda-los-retos-de-la-ciberseguridad-en-la-transformacion-digital-del-sector-turistico.html) · [Programme shared by the chair director](https://es.linkedin.com/posts/lloren%C3%A7-huguet-i-rotger-83352661_jornada-ciberseguridad-en-la-transformaci%C3%B3n-activity-7452013784593805312-vUpS) · [Speaker’s public post after the event](https://es.linkedin.com/posts/juan-pelaez-alvarez_ciberseguridad-competitividad-ciberresiliencia-activity-7453412657501696000-uejP)
 
 ## 2026-04-23 · Proyecto +Ciberseguridad
 
