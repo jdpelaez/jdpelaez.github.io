@@ -127,7 +127,9 @@ for url in urls:
             pages[target] = Page(target)
 
 app = ROOT / "malware2cti"
-bundle = "'use strict';\n" + "\n".join((app / "v2/src" / file).read_text(encoding="utf-8") for file in ("catalog.js","model.js","adapters.js","engine.js","view.js","app.js"))
+catalog = json.dumps(load("malware2cti/v2/kb/catalog.json"), ensure_ascii=False, separators=(",", ":"))
+catalog_js = "const KB=" + catalog.replace("<", r"\u003c") + ";\n"
+bundle = "'use strict';\n" + catalog_js + "\n".join((app / "v2/src" / file).read_text(encoding="utf-8") for file in ("catalog.js","model.js","adapters.js","engine.js","view.js","app.js"))
 generated = (app / "v2/src/template.html").read_text(encoding="utf-8").replace("/* BUNDLE */", bundle, 1)
 check(generated == (app / "v2/index.html").read_text(encoding="utf-8"), "Generated v2 frontend out of date")
 check((app / "index.html").read_bytes() == (app / "v2/index.html").read_bytes(), "Public frontend differs from v2")
