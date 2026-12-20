@@ -2,20 +2,20 @@
 
 [Academic profile](https://jdpelaez.github.io/) · [Academic CV](https://jdpelaez.github.io/academic-cv.html) · [Conference archive](https://jdpelaez.github.io/talks.html) · [ORCID](https://orcid.org/0000-0002-6372-4159)
 
-[Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://jdpelaez.github.io/malware2cti/es.html)
+[Perfil académico en español](https://jdpelaez.github.io/es.html) · [Malware2CTI en español](https://malware2cti.com/es.html)
 
 ## Malware2CTI
 
-[Launch Malware2CTI](https://jdpelaez.github.io/malware2cti/) · [Documentation and citation](https://jdpelaez.github.io/malware2cti/about.html) · [Research guide](https://jdpelaez.github.io/malware2cti/research-guide.html)
+[Launch Malware2CTI](https://malware2cti.com/) · [Documentation and citation](https://malware2cti.com/about.html) · [Research guide](https://malware2cti.com/research-guide.html)
 
-Personal research software for multi-source malware intelligence discovery by family or exact file hash, supporting cybersecurity research, digital forensics and evidence review.
+Software developed within my doctoral research at the University of León for multi-source malware intelligence discovery by family or exact file hash, supporting cybersecurity research, digital forensics and evidence review.
 
-- [Project README](malware2cti/README.md)
-- [Canonical frontend source](malware2cti/v2/src/)
-- [Citation file](malware2cti/CITATION.cff)
-- [CodeMeta metadata](malware2cti/codemeta.json)
-- [Version history](malware2cti/CHANGELOG.md)
-- [Software license](malware2cti/LICENSE)
+- [Project README](https://github.com/jdpelaez/malware2cti/blob/main/README.md)
+- [Canonical frontend source](https://github.com/jdpelaez/malware2cti/tree/main/v2/src)
+- [Citation file](https://github.com/jdpelaez/malware2cti/blob/main/CITATION.cff)
+- [CodeMeta metadata](https://github.com/jdpelaez/malware2cti/blob/main/codemeta.json)
+- [Version history](https://github.com/jdpelaez/malware2cti/blob/main/CHANGELOG.md)
+- [Software license](https://github.com/jdpelaez/malware2cti/blob/main/LICENSE)
 
 The software license is scoped to the Malware2CTI project. This repository also hosts personal academic web content.
 
@@ -31,9 +31,9 @@ The software license is scoped to the Malware2CTI project. This repository also 
 | Curriculum, publications and transfer | `academic-cv.html`, `publications.html`, `publications/`, `media.html` |
 | Conferences | `conference-archive.json` (source of truth), `talks.html`, CSV/Markdown exports and statistics |
 | Historical professional projects | `projects/` |
-| Research software | `malware2cti/v2/src/` (canonical source); generated HTML at `malware2cti/index.html` and `malware2cti/v2/index.html` |
+| Research software | [Dedicated Malware2CTI repository](https://github.com/jdpelaez/malware2cti); local copy retained for historical compatibility |
 | Historical software versions | `malware2cti/v1/`, `preview/`, `legacy/`, and earlier `src/`; retained for continuity, not current development |
-| Backend source | `malware2cti/backend/`; deployment and credentials managed separately |
+| Backend source | [Current backend source](https://github.com/jdpelaez/malware2cti/tree/main/backend); local backend copy is historical |
 
 Conference records require a public source naming the individual or otherwise establishing the scheduled or documented contribution. Distinct sessions, not multiple reports of a single session, are counted separately. Keep the four archive formats and home-page fallback counts consistent; the highlighted section contains ten entries, including the first ENISE in 2007.
 
